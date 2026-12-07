@@ -17,18 +17,18 @@
 #
 
 list(APPEND SOURCE_BASE_LEGACY
-    legacy_authenticator.cc
-    legacy_authenticator.h
-    legacy_channel.cc
-    legacy_channel.h
-    legacy_cipher.cc
-    legacy_cipher.h
-    legacy_server.cc
-    legacy_server.h
-    legacy_server_authenticator.cc
-    legacy_server_authenticator.h
-    legacy_stream_cryptor.cc
-    legacy_stream_cryptor.h
-    legacy_stream_cryptor_decryptor.cc
-    legacy_tcp_channel.cc
+    legacy/legacy_authenticator.cc
+    legacy/legacy_authenticator.h
+    legacy/legacy_channel.cc
+    legacy/legacy_channel.h
+    legacy/legacy_cipher.cc
+    legacy/legacy_cipher.h
+    legacy/legacy_server.cc
+    legacy/legacy_server.h
+    legacy/legacy_server_authenticator.cc
+    legacy/legacy_server_authenticator.h
+    legacy/legacy_stream_cryptor.cc
+    legacy/legacy_stream_cryptor.h
+    legacy/legacy_stream_cryptor_decryptor.cc
+    legacy/legacy_tcp_channel.cc
     legacy_tcp_channel.h)

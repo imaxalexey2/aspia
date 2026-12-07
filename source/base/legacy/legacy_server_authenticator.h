@@ -16,8 +16,8 @@
 // along with this program. If not, see <https://www.gnu.org/licenses/>.
 //
 
-#ifndef BASE_PEER_SERVER_AUTHENTICATOR_LEGACY_H
-#define BASE_PEER_SERVER_AUTHENTICATOR_LEGACY_H
+#ifndef BASE_LEGACY_SERVER_AUTHENTICATOR_H
+#define BASE_LEGACY_SERVER_AUTHENTICATOR_H
 
 #include "base/shared_pointer.h"
 #include "base/crypto/big_num.h"
@@ -93,4 +93,4 @@ private:
     Q_DISABLE_COPY_MOVE(LegacyServerAuthenticator)
 };
 
-#endif // BASE_PEER_SERVER_AUTHENTICATOR_LEGACY_H
+#endif // BASE_LEGACY_SERVER_AUTHENTICATOR_H

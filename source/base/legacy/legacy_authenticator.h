@@ -16,8 +16,8 @@
 // along with this program. If not, see <https://www.gnu.org/licenses/>.
 //
 
-#ifndef BASE_PEER_AUTHENTICATOR_H
-#define BASE_PEER_AUTHENTICATOR_H
+#ifndef BASE_LEGACY_AUTHENTICATOR_H
+#define BASE_LEGACY_AUTHENTICATOR_H
 
 #include <QObject>
 #include <QVersionNumber>
@@ -167,4 +167,4 @@ private:
 
 Q_DECLARE_METATYPE(LegacyAuthenticator::ErrorCode)
 
-#endif // BASE_PEER_AUTHENTICATOR_H
+#endif // BASE_LEGACY_AUTHENTICATOR_H

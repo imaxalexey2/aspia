@@ -16,8 +16,8 @@
 // along with this program. If not, see <https://www.gnu.org/licenses/>.
 //
 
-#ifndef BASE_NET_TCP_SERVER_LEGACY_H
-#define BASE_NET_TCP_SERVER_LEGACY_H
+#ifndef BASE_LEGACY_SERVER_H
+#define BASE_LEGACY_SERVER_H
 
 #include <QQueue>
 #include <QObject>
@@ -113,4 +113,4 @@ private:
     Q_DISABLE_COPY_MOVE(LegacyServer)
 };
 
-#endif // BASE_NET_TCP_SERVER_LEGACY_H
+#endif // BASE_LEGACY_SERVER_H
