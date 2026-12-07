@@ -74,7 +74,7 @@ public:
     void tick(TimePoint now) final;
 
 protected:
-    friend class TcpServerLegacy;
+    friend class LegacyServer;
     friend class RelayPeer;
 
     // Constructor available for server. An already connected socket is being moved.
