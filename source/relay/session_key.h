@@ -39,7 +39,8 @@ public:
     QByteArray publicKey() const;
 
     // For the AES-256-GCM variant: the key is bound to both public keys.
-    SecureByteArray sessionKey(const std::string& peer_public_key) const;
+    // The legacy variant (Aspia 2.x) is BLAKE2s of the shared secret, the old wire format.
+    SecureByteArray sessionKey(const std::string& peer_public_key, bool legacy = false) const;
 
     QByteArray iv() const;
 

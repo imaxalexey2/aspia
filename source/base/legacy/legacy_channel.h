@@ -31,9 +31,9 @@
 
 class Location;
 class RelayPeer;
-class StreamDecryptor;
-class StreamEncryptor;
-class TcpServer;
+class LegacyStreamDecryptor;
+class LegacyStreamEncryptor;
+class LegacyServer;
 
 class LegacyChannel final : public LegacyTcpChannel
 {
@@ -41,7 +41,7 @@ class LegacyChannel final : public LegacyTcpChannel
 
 public:
     // Constructor available for client.
-    LegacyChannel(Authenticator* authenticator, QObject* parent = nullptr);
+    LegacyChannel(LegacyAuthenticator* authenticator, QObject* parent = nullptr);
     ~LegacyChannel() final;
 
     // Connects to a host at the specified address and port.
@@ -78,10 +78,10 @@ protected:
     friend class RelayPeer;
 
     // Constructor available for server. An already connected socket is being moved.
-    LegacyChannel(Type type, asio::ip::tcp::socket&& socket, Authenticator* authenticator, QObject* parent);
+    LegacyChannel(Type type, asio::ip::tcp::socket&& socket, LegacyAuthenticator* authenticator, QObject* parent);
 
     // Starts authentication. In the client channel, it starts automatically when a connection is
-    // established. In the server channel, it is started by the RelayPeer or TcpServer.
+    // established. In the server channel, it is started by the RelayPeer or LegacyServer.
     void doAuthentication() final;
 
     // Disconnects to remote host. The method is not available for an external call.
@@ -206,7 +206,7 @@ private:
 
     void onKeyChanged();
     void onAuthenticatorMessage(const QByteArray& data, bool encrypted);
-    void onAuthenticatorFinished(Authenticator::ErrorCode error_code);
+    void onAuthenticatorFinished(LegacyAuthenticator::ErrorCode error_code);
 
     void onErrorOccurred(const Location& location, const std::error_code& error_code);
     void onErrorOccurred(const Location& location, ErrorCode error_code);
@@ -236,9 +236,9 @@ private:
     bool authenticated_ = false;
     bool paused_ = true;
 
-    ScopedQPointer<Authenticator> authenticator_;
-    std::unique_ptr<StreamEncryptor> encryptor_;
-    std::unique_ptr<StreamDecryptor> decryptor_;
+    ScopedQPointer<LegacyAuthenticator> authenticator_;
+    std::unique_ptr<LegacyStreamEncryptor> encryptor_;
+    std::unique_ptr<LegacyStreamDecryptor> decryptor_;
 
     QQueue<WriteTask> write_queue_;
     int queued_service_tasks_ = 0;

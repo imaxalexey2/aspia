@@ -135,6 +135,7 @@ bool Settings::hasError() const
 void Settings::reset()
 {
     setHostPort(kDefaultRouterHostTcpPort);
+    setLegacyHostPort(kDefaultRouterLegacyHostTcpPort);
     setClientPort(kDefaultRouterClientTcpPort);
     setRelayPort(kDefaultRouterRelayTcpPort);
     setClientListenInterface(QString());
@@ -176,6 +177,18 @@ void Settings::setHostPort(quint16 port)
 quint16 Settings::hostPort() const
 {
     return ini_.uint16Value(kHostSection, "port", kDefaultRouterHostTcpPort);
+}
+
+//--------------------------------------------------------------------------------------------------
+void Settings::setLegacyHostPort(quint16 port)
+{
+    ini_.setUInt16Value(kHostSection, "legacy_port", port);
+}
+
+//--------------------------------------------------------------------------------------------------
+quint16 Settings::legacyHostPort() const
+{
+    return ini_.uint16Value(kHostSection, "legacy_port", kDefaultRouterLegacyHostTcpPort);
 }
 
 //--------------------------------------------------------------------------------------------------

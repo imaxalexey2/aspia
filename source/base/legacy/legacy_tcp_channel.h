@@ -132,7 +132,7 @@ protected:
     LOG_DECLARE_CONTEXT(LegacyTcpChannel);
 
     friend class TcpServerLegacy;
-    friend class TcpServer;
+    friend class LegacyServer;
     friend class RelayPeer;
 
     virtual void doAuthentication() = 0;

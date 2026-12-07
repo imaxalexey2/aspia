@@ -81,7 +81,7 @@ void resizeBuffer(QByteArray* buffer, qint64 new_size)
 } // namespace
 
 //--------------------------------------------------------------------------------------------------
-LegacyChannel::LegacyChannel(Authenticator* authenticator, QObject* parent)
+LegacyChannel::LegacyChannel(LegacyAuthenticator* authenticator, QObject* parent)
     : LegacyTcpChannel(Type::DIRECT, parent),
       io_context_(AsioEventDispatcher::ioContext()),
       socket_(io_context_),
@@ -93,7 +93,7 @@ LegacyChannel::LegacyChannel(Authenticator* authenticator, QObject* parent)
 
 //--------------------------------------------------------------------------------------------------
 LegacyChannel::LegacyChannel(
-    Type type, asio::ip::tcp::socket&& socket, Authenticator* authenticator, QObject* parent)
+    Type type, asio::ip::tcp::socket&& socket, LegacyAuthenticator* authenticator, QObject* parent)
     : LegacyTcpChannel(type, parent),
       io_context_(AsioEventDispatcher::ioContext()),
       socket_(std::move(socket)),
@@ -414,9 +414,9 @@ void LegacyChannel::init()
     if (authenticator_)
     {
         authenticator_->setParent(this);
-        connect(authenticator_, &Authenticator::sig_outgoingMessage, this, &LegacyChannel::onAuthenticatorMessage);
-        connect(authenticator_, &Authenticator::sig_keyChanged, this, &LegacyChannel::onKeyChanged);
-        connect(authenticator_, &Authenticator::sig_finished, this, &LegacyChannel::onAuthenticatorFinished);
+        connect(authenticator_, &LegacyAuthenticator::sig_outgoingMessage, this, &LegacyChannel::onAuthenticatorMessage);
+        connect(authenticator_, &LegacyAuthenticator::sig_keyChanged, this, &LegacyChannel::onKeyChanged);
+        connect(authenticator_, &LegacyAuthenticator::sig_finished, this, &LegacyChannel::onAuthenticatorFinished);
     }
 }
 
@@ -513,22 +513,22 @@ void LegacyChannel::onKeyChanged()
     if (authenticator_->encryption() == proto::key_exchange::ENCRYPTION_AES256_GCM)
     {
         encryptor_ = LegacyStreamEncryptor::createForAes256Gcm(
-            authenticator_->sessionKey(Authenticator::Direction::ENCRYPT),
-            authenticator_->iv(Authenticator::Direction::ENCRYPT), kRatchet);
+            authenticator_->sessionKey(LegacyAuthenticator::Direction::ENCRYPT),
+            authenticator_->iv(LegacyAuthenticator::Direction::ENCRYPT), kRatchet);
         decryptor_ = LegacyStreamDecryptor::createForAes256Gcm(
-            authenticator_->sessionKey(Authenticator::Direction::DECRYPT),
-            authenticator_->iv(Authenticator::Direction::DECRYPT), kRatchet);
+            authenticator_->sessionKey(LegacyAuthenticator::Direction::DECRYPT),
+            authenticator_->iv(LegacyAuthenticator::Direction::DECRYPT), kRatchet);
     }
     else
     {
         CDCHECK_EQ(authenticator_->encryption(), proto::key_exchange::ENCRYPTION_CHACHA20_POLY1305);
 
         encryptor_ = LegacyStreamEncryptor::createForChaCha20Poly1305(
-            authenticator_->sessionKey(Authenticator::Direction::ENCRYPT),
-            authenticator_->iv(Authenticator::Direction::ENCRYPT), kRatchet);
+            authenticator_->sessionKey(LegacyAuthenticator::Direction::ENCRYPT),
+            authenticator_->iv(LegacyAuthenticator::Direction::ENCRYPT), kRatchet);
         decryptor_ = LegacyStreamDecryptor::createForChaCha20Poly1305(
-            authenticator_->sessionKey(Authenticator::Direction::DECRYPT),
-            authenticator_->iv(Authenticator::Direction::DECRYPT), kRatchet);
+            authenticator_->sessionKey(LegacyAuthenticator::Direction::DECRYPT),
+            authenticator_->iv(LegacyAuthenticator::Direction::DECRYPT), kRatchet);
     }
 
     if (!encryptor_ || !decryptor_)
@@ -545,7 +545,7 @@ void LegacyChannel::onAuthenticatorMessage(const QByteArray& data, bool encrypte
 }
 
 //--------------------------------------------------------------------------------------------------
-void LegacyChannel::onAuthenticatorFinished(Authenticator::ErrorCode error_code)
+void LegacyChannel::onAuthenticatorFinished(LegacyAuthenticator::ErrorCode error_code)
 {
     setPaused(true);
 
@@ -557,22 +557,22 @@ void LegacyChannel::onAuthenticatorFinished(Authenticator::ErrorCode error_code)
 
     switch (error_code)
     {
-        case Authenticator::ErrorCode::SUCCESS:
+        case LegacyAuthenticator::ErrorCode::SUCCESS:
             break;
 
-        case Authenticator::ErrorCode::PROTOCOL_ERROR:
+        case LegacyAuthenticator::ErrorCode::PROTOCOL_ERROR:
             onErrorOccurred(FROM_HERE, ErrorCode::INVALID_PROTOCOL);
             return;
 
-        case Authenticator::ErrorCode::SESSION_DENIED:
+        case LegacyAuthenticator::ErrorCode::SESSION_DENIED:
             onErrorOccurred(FROM_HERE, ErrorCode::SESSION_DENIED);
             return;
 
-        case Authenticator::ErrorCode::VERSION_ERROR:
+        case LegacyAuthenticator::ErrorCode::VERSION_ERROR:
             onErrorOccurred(FROM_HERE, ErrorCode::VERSION_ERROR);
             return;
 
-        case Authenticator::ErrorCode::ACCESS_DENIED:
+        case LegacyAuthenticator::ErrorCode::ACCESS_DENIED:
             onErrorOccurred(FROM_HERE, ErrorCode::ACCESS_DENIED);
             return;
 

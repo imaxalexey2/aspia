@@ -34,7 +34,7 @@
 #include "base/legacy/legacy_server_authenticator.h"
 
 class FloodGuard;
-class TcpChannel;
+class LegacyTcpChannel;
 
 class LegacyServer final : public QObject
 {
@@ -51,7 +51,7 @@ public:
     const SecureByteArray& privateKey() const { return private_key_; }
 
     void setAnonymousAccess(
-        ServerAuthenticatorLegacy::AnonymousAccess anonymous_access, quint32 session_types);
+        LegacyServerAuthenticator::AnonymousAccess anonymous_access, quint32 session_types);
 
     // Maximum number of handshakes that may be in progress simultaneously. New TCP connections
     // are accepted and immediately closed once the cap is reached. Defaults to 32 - tuned for a
@@ -71,7 +71,7 @@ public:
     bool start(quint16 port, const QString& iface = QString());
 
     bool hasReadyConnections();
-    TcpChannel* nextReadyConnection();
+    LegacyTcpChannel* nextReadyConnection();
 
 signals:
     void sig_newConnection();
@@ -81,11 +81,11 @@ private slots:
 
 private:
     void doAccept();
-    void removePendingChannel(TcpChannel* channel);
+    void removePendingChannel(LegacyTcpChannel* channel);
 
     struct PendingConnection
     {
-        TcpChannel* channel;
+        LegacyTcpChannel* channel;
         TimePoint accept_time;
     };
 
@@ -95,8 +95,8 @@ private:
     SharedPointer<UserList> user_list_;
     SecureByteArray private_key_;
 
-    ServerAuthenticatorLegacy::AnonymousAccess anonymous_access_ =
-        ServerAuthenticatorLegacy::AnonymousAccess::DISABLE;
+    LegacyServerAuthenticator::AnonymousAccess anonymous_access_ =
+        LegacyServerAuthenticator::AnonymousAccess::DISABLE;
 
     quint32 anonymous_session_types_ = 0;
 
@@ -108,7 +108,7 @@ private:
     std::unique_ptr<FloodGuard> flood_guard_;
 
     QQueue<PendingConnection> pending_;
-    QQueue<TcpChannel*> ready_;
+    QQueue<LegacyTcpChannel*> ready_;
 
     Q_DISABLE_COPY_MOVE(LegacyServer)
 };

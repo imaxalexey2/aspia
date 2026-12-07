@@ -89,11 +89,14 @@ QByteArray SessionKey::publicKey() const
 }
 
 //--------------------------------------------------------------------------------------------------
-SecureByteArray SessionKey::sessionKey(const std::string& peer_public_key) const
+SecureByteArray SessionKey::sessionKey(const std::string& peer_public_key, bool legacy) const
 {
     SecureByteArray shared_secret = key_pair_.sessionKey(QByteArray::fromStdString(peer_public_key));
     if (shared_secret.isEmpty())
         return SecureByteArray();
+
+    if (legacy)
+        return SecureByteArray(GenericHash::hash(GenericHash::Type::BLAKE2s256, shared_secret.toByteArray()));
 
     GenericHash hash(GenericHash::Type::SHA256);
 

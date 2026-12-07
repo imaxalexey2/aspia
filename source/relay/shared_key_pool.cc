@@ -58,7 +58,7 @@ bool SharedKeyPool::remove(quint32 key_id)
 
 //--------------------------------------------------------------------------------------------------
 std::optional<SharedKeyPool::Key> SharedKeyPool::find(
-    quint32 key_id, const std::string& peer_public_key) const
+    quint32 key_id, const std::string& peer_public_key, bool legacy) const
 {
     std::shared_lock lock(lock_);
 
@@ -67,7 +67,7 @@ std::optional<SharedKeyPool::Key> SharedKeyPool::find(
         return std::nullopt;
 
     const SessionKey& session_key = result->second;
-    return std::make_pair(session_key.sessionKey(peer_public_key), session_key.iv());
+    return std::make_pair(session_key.sessionKey(peer_public_key, legacy), session_key.iv());
 }
 
 //--------------------------------------------------------------------------------------------------

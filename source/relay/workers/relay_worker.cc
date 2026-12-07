@@ -22,6 +22,7 @@
 
 #include "base/logging.h"
 #include "base/crypto/stream_decryptor.h"
+#include "base/legacy/legacy_stream_cryptor.h"
 #include "base/net/flood_guard.h"
 #include "base/threading/asio_event_dispatcher.h"
 #include "proto/relay_peer.h"
@@ -59,16 +60,33 @@ QByteArray decryptSecret(const proto::relay::PeerToRelay& message, const SharedK
         return QByteArray();
     }
 
-    if (message.encryption() != proto::relay::PeerToRelay::ENCRYPTION_AES256_GCM)
+    std::unique_ptr<StreamDecryptor> decryptor;
+    std::unique_ptr<LegacyStreamDecryptor> legacy_decryptor;
+
+    if (message.encryption() == proto::relay::PeerToRelay::ENCRYPTION_AES256_GCM)
+    {
+        decryptor = StreamDecryptor::create(key.first, key.second);
+        if (!decryptor)
+        {
+            LOG(ERROR) << "Decryptor not created";
+            return QByteArray();
+        }
+    }
+    else if (message.encryption() == proto::relay::PeerToRelay::ENCRYPTION_CHACHA20_POLY1305 ||
+             message.encryption() == proto::relay::PeerToRelay::ENCRYPTION_UNKNOWN)
+    {
+        // Aspia 2.x peers leave the field unset (UNKNOWN) and use ChaCha20-Poly1305.
+        legacy_decryptor = LegacyStreamDecryptor::createForChaCha20Poly1305(
+            key.first, key.second, false);
+        if (!legacy_decryptor)
+        {
+            LOG(ERROR) << "Legacy decryptor not created";
+            return QByteArray();
+        }
+    }
+    else
     {
         LOG(ERROR) << "Unsupported encryption:" << message.encryption();
-        return QByteArray();
-    }
-
-    std::unique_ptr<StreamDecryptor> decryptor = StreamDecryptor::create(key.first, key.second);
-    if (!decryptor)
-    {
-        LOG(ERROR) << "Decryptor not created";
         return QByteArray();
     }
 
@@ -80,9 +98,14 @@ QByteArray decryptSecret(const proto::relay::PeerToRelay& message, const SharedK
     }
 
     QByteArray target;
-    target.resize(static_cast<qsizetype>(decryptor->decryptedDataSize(source.size())));
+    const qint64 target_size = decryptor ? decryptor->decryptedDataSize(source.size()) :
+        legacy_decryptor->decryptedDataSize(source.size());
+    target.resize(static_cast<qsizetype>(target_size));
 
-    if (!decryptor->decrypt(source.data(), source.size(), target.data()))
+    const bool decrypted = decryptor ?
+        decryptor->decrypt(source.data(), source.size(), target.data()) :
+        legacy_decryptor->decrypt(source.data(), source.size(), target.data());
+    if (!decrypted)
     {
         LOG(ERROR) << "Failed to decrypt shared secret";
         return QByteArray();
@@ -363,8 +386,10 @@ void RelayWorker::onPendingSessionReady(const proto::relay::PeerToRelay& message
     CHECK(pending_session);
 
     // Looking for a key with the specified identifier.
+    const bool legacy_key =
+        message.encryption() != proto::relay::PeerToRelay::ENCRYPTION_AES256_GCM;
     std::optional<SharedKeyPool::Key> key =
-        SharedKeyPool::instance().find(message.key_id(), message.public_key());
+        SharedKeyPool::instance().find(message.key_id(), message.public_key(), legacy_key);
     if (!key.has_value())
     {
         LOG(ERROR) << "Key with id" << message.key_id() << "is NOT found!";

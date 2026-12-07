@@ -27,10 +27,15 @@
 #include "base/net/net_utils.h"
 #include "base/net/tcp_channel.h"
 #include "base/net/tcp_server.h"
+#include "base/legacy/legacy_channel.h"
+#include "base/legacy/legacy_server.h"
+#include "base/legacy/legacy_server_authenticator.h"
 #include "proto/key_exchange.h"
 #include "proto/router.h"
 #include "proto/router_constants.h"
+#include "proto/router_legacy_host.h"
 #include "router/host.h"
+#include "router/legacy_host.h"
 #include "router/settings.h"
 #include "router/shared_hosts.h"
 #include "router/storage/host_store.h"
@@ -100,6 +105,17 @@ void HostWorker::sendConnectionOffer(HostId host_id, const proto::router::Connec
 {
     post([this, host_id, offer]()
     {
+        if (LegacyHost* legacy_host = legacyHostByHostId(host_id))
+        {
+            proto::router::legacy::ConnectionOffer legacy_offer;
+            legacy_offer.set_peer_role(proto::router::legacy::ConnectionOffer::HOST);
+            legacy_offer.set_error_code(proto::router::legacy::ConnectionOffer::SUCCESS);
+            legacy_offer.mutable_relay()->CopyFrom(offer.relay());
+            legacy_offer.mutable_host_data()->set_host_id(host_id);
+            legacy_host->sendConnectionOffer(legacy_offer);
+            return;
+        }
+
         Host* host = hostByHostId(host_id);
         if (!host)
         {
@@ -170,6 +186,30 @@ void HostWorker::onPrepare()
     server_->setMaxPendingConnections(kMaxPendingConnections);
     server_->setMaxConnectionsPerMinute(kMaxConnectionsPerMinute);
     server_->setWhiteList(host_white_list);
+
+    // The 2.x hosts speak a completely different protocol on their own port. It is served only
+    // when the port is configured: 0 disables the legacy listener.
+    const quint16 legacy_port = settings.legacyHostPort();
+    if (!legacy_port)
+    {
+        LOG(INFO) << "Legacy host listener is disabled";
+        return;
+    }
+
+    if (!private_key.has_value())
+    {
+        LOG(WARNING) << "No host X25519 key: hosts of version 2.x are not accepted";
+        return;
+    }
+
+    legacy_server_ = new LegacyServer();
+    connect(legacy_server_, &LegacyServer::sig_newConnection, this, &HostWorker::onNewLegacyConnection);
+    legacy_server_->setPrivateKey(*private_key);
+    legacy_server_->setAnonymousAccess(
+        LegacyServerAuthenticator::AnonymousAccess::ENABLE, proto::router::SESSION_TYPE_HOST);
+    legacy_server_->setMaxPendingConnections(kMaxPendingConnections);
+    legacy_server_->setMaxConnectionsPerMinute(kMaxConnectionsPerMinute);
+    legacy_server_->setWhiteList(host_white_list);
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -183,7 +223,13 @@ void HostWorker::onStart()
     {
         LOG(ERROR) << "Unable to start host listener";
         server_.reset();
-        return;
+    }
+
+    if (legacy_server_ &&
+        !legacy_server_->start(settings.legacyHostPort(), settings.hostListenInterface()))
+    {
+        LOG(ERROR) << "Unable to start legacy host listener";
+        legacy_server_.reset();
     }
 
     Database& database = Database::instance();
@@ -198,6 +244,7 @@ void HostWorker::onStop()
 {
     const bool listening = server_ != nullptr;
     server_.reset();
+    legacy_server_.reset();
 
     for (auto* host : std::as_const(hosts_))
     {
@@ -207,6 +254,15 @@ void HostWorker::onStop()
 
     hosts_.clear();
     hosts_by_id_.clear();
+
+    for (auto* host : std::as_const(legacy_hosts_))
+    {
+        host->disconnect();
+        delete host;
+    }
+
+    legacy_hosts_.clear();
+    legacy_hosts_by_id_.clear();
     offline_hosts_.clear();
     SharedHosts::instance().clear();
 
@@ -240,6 +296,22 @@ void HostWorker::onTimer(TimePoint now)
         removeHostSession(host);
     }
 
+    std::vector<LegacyHost*> silent_legacy;
+    for (LegacyHost* host : std::as_const(legacy_hosts_))
+    {
+        if (now - host->startTime() < kIdentifyTimeout)
+            continue;
+
+        if (host->primaryHostId() == kInvalidHostId)
+            silent_legacy.emplace_back(host);
+    }
+
+    for (LegacyHost* host : std::as_const(silent_legacy))
+    {
+        LOG(WARNING) << "Legacy connection without a host id dropped (id" << host->sessionId() << ")";
+        removeLegacyHostSession(host);
+    }
+
     flushOfflineHosts();
 
     if (now < next_removal_sweep_)
@@ -265,6 +337,26 @@ void HostWorker::onNewHostConnection()
         connect(host, &Host::sig_hostIdAssigned, this, &HostWorker::onHostIdAssigned);
         connect(host, &Host::sig_finished, this, &HostWorker::onHostFinished);
         connect(host, &Host::sig_notifyChanged, this, &HostWorker::sig_notify);
+        host->start();
+    }
+}
+
+//--------------------------------------------------------------------------------------------------
+void HostWorker::onNewLegacyConnection()
+{
+    CHECK(legacy_server_);
+    while (legacy_server_->hasReadyConnections())
+    {
+        LegacyTcpChannel* channel = legacy_server_->nextReadyConnection();
+        LOG(INFO) << "New legacy host:" << channel->peerAddress();
+
+        auto* host = new LegacyHost(Database::instance(), static_cast<LegacyChannel*>(channel), this);
+        legacy_hosts_.emplace_back(host);
+        connect(host, &LegacyHost::sig_hostIdAssigned, this, &HostWorker::onLegacyHostIdAssigned);
+        connect(host, &LegacyHost::sig_hostIdRemoved, this,
+                [this](HostId host_id) { publishLegacyHostState(host_id); });
+        connect(host, &LegacyHost::sig_finished, this, &HostWorker::onLegacyFinished);
+        connect(host, &LegacyHost::sig_notifyChanged, this, &HostWorker::sig_notify);
         host->start();
     }
 }
@@ -297,6 +389,82 @@ void HostWorker::onHostIdAssigned(HostId host_id)
     }
 
     publishHostState(host_id);
+}
+
+//--------------------------------------------------------------------------------------------------
+void HostWorker::onLegacyFinished()
+{
+    LegacyHost* host = dynamic_cast<LegacyHost*>(sender());
+    CHECK(host);
+    removeLegacyHostSession(host);
+}
+
+//--------------------------------------------------------------------------------------------------
+void HostWorker::onLegacyHostIdAssigned(HostId host_id)
+{
+    LegacyHost* host = dynamic_cast<LegacyHost*>(sender());
+    CHECK(host);
+
+    LegacyHost* stale_host = legacyHostByHostId(host_id);
+    legacy_hosts_by_id_[host_id] = host;
+
+    if (stale_host && stale_host != host && !stale_host->holdsHostId(host_id))
+    {
+        LOG(INFO) << "Duplicate legacy host ID" << host_id << "detected. Disconnecting stale predecessor";
+        removeLegacyHostSession(stale_host);
+    }
+
+    publishLegacyHostState(host_id);
+}
+
+//--------------------------------------------------------------------------------------------------
+void HostWorker::removeLegacyHostSession(LegacyHost* host)
+{
+    const std::vector<HostId> host_ids = host->hostIds();
+
+    host->stop();
+    host->deleteLater();
+    std::erase(legacy_hosts_, host);
+
+    for (HostId host_id : host_ids)
+    {
+        if (legacyHostByHostId(host_id) == host)
+            legacy_hosts_by_id_.erase(host_id);
+
+        publishLegacyHostState(host_id);
+    }
+
+    emit sig_notify(ClientWorker::NOTIFY_HOSTS);
+}
+
+//--------------------------------------------------------------------------------------------------
+LegacyHost* HostWorker::legacyHostByHostId(HostId host_id)
+{
+    const auto it = legacy_hosts_by_id_.find(host_id);
+    return it != legacy_hosts_by_id_.end() ? it->second : nullptr;
+}
+
+//--------------------------------------------------------------------------------------------------
+void HostWorker::publishLegacyHostState(HostId host_id)
+{
+    LegacyHost* host = legacyHostByHostId(host_id);
+
+    // A host that was told to remove itself is not announced, whatever it does with the command.
+    if (host && host->hasPendingRemoval())
+        host = nullptr;
+
+    if (host)
+    {
+        SharedHosts::instance().add(host_id, host->version(), host->address(), host->computerName());
+        offline_hosts_.erase(host_id);
+    }
+    else
+    {
+        SharedHosts::instance().remove(host_id);
+
+        if (!isTempHostId(host_id))
+            offline_hosts_.insert(host_id);
+    }
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -440,14 +608,24 @@ bool HostWorker::doDisconnectHost(HostId host_id)
     {
         while (!hosts_.empty())
             removeHostSession(hosts_.front());
+
+        while (!legacy_hosts_.empty())
+            removeLegacyHostSession(legacy_hosts_.front());
     }
     else
     {
-        Host* host = hostByHostId(host_id);
-        if (!host)
+        if (Host* host = hostByHostId(host_id))
+        {
+            removeHostSession(host);
+        }
+        else if (LegacyHost* host = legacyHostByHostId(host_id))
+        {
+            removeLegacyHostSession(host);
+        }
+        else
+        {
             return false;
-
-        removeHostSession(host);
+        }
     }
 
     flushOfflineHosts();
@@ -520,6 +698,14 @@ HostWorker::RemoveHostResult HostWorker::doRemoveHost(HostId host_id)
         publishHostState(host_id);
     }
 
+    // The 2.x protocol has no remove command: the legacy host is disconnected and the pending row
+    // is finalized when its session ends.
+    if (LegacyHost* legacy_host = legacyHostByHostId(host_id))
+    {
+        result.online = true;
+        removeLegacyHostSession(legacy_host);
+    }
+
     emit sig_notify(ClientWorker::NOTIFY_HOSTS);
     return result;
 }
@@ -527,6 +713,10 @@ HostWorker::RemoveHostResult HostWorker::doRemoveHost(HostId host_id)
 //--------------------------------------------------------------------------------------------------
 bool HostWorker::doUpdateHost(HostId host_id)
 {
+    // The 2.x protocol has no update command.
+    if (legacyHostByHostId(host_id))
+        return false;
+
     Host* host = hostByHostId(host_id);
     if (!host)
         return false;
@@ -543,7 +733,6 @@ std::string_view HostWorker::doApproveHost(HostId host_id)
         LOG(ERROR) << "Attempt to approve a permanent host id:" << host_id;
         return proto::router::kErrorInvalidEntryId;
     }
-
     Host* host = hostByHostId(host_id);
     if (!host || host->isRemoveCommandSent())
         return proto::router::kErrorInvalidEntryId;

@@ -47,6 +47,10 @@ public:
     void setHostPort(quint16 port);
     quint16 hostPort() const;
 
+    // Port of the Aspia 2.x host listener; 0 disables it.
+    void setLegacyHostPort(quint16 port);
+    quint16 legacyHostPort() const;
+
     void setClientPort(quint16 port);
     quint16 clientPort() const;
 

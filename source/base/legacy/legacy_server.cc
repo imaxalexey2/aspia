@@ -73,7 +73,7 @@ void LegacyServer::setPrivateKey(const SecureByteArray& private_key)
 
 //--------------------------------------------------------------------------------------------------
 void LegacyServer::setAnonymousAccess(
-    ServerAuthenticatorLegacy::AnonymousAccess anonymous_access, quint32 session_types)
+    LegacyServerAuthenticator::AnonymousAccess anonymous_access, quint32 session_types)
 {
     anonymous_access_ = anonymous_access;
     anonymous_session_types_ = session_types;
@@ -146,7 +146,7 @@ bool LegacyServer::start(quint16 port, const QString& iface)
         return false;
     }
 
-    // Why the option differs per platform is explained in TcpServer::start.
+    // Why the option differs per platform is explained in LegacyServer::start.
 #if defined(Q_OS_WINDOWS)
     acceptor_.set_option(
         asio::detail::socket_option::boolean<SOL_SOCKET, SO_EXCLUSIVEADDRUSE>(true), error_code);
@@ -190,12 +190,12 @@ bool LegacyServer::hasReadyConnections()
 }
 
 //--------------------------------------------------------------------------------------------------
-TcpChannel* LegacyServer::nextReadyConnection()
+LegacyTcpChannel* LegacyServer::nextReadyConnection()
 {
     if (ready_.isEmpty())
         return nullptr;
 
-    TcpChannel* channel = ready_.front();
+    LegacyTcpChannel* channel = ready_.front();
     channel->setParent(nullptr);
 
     ready_.pop_front();
@@ -205,7 +205,7 @@ TcpChannel* LegacyServer::nextReadyConnection()
 //--------------------------------------------------------------------------------------------------
 void LegacyServer::onTimer(TimePoint now)
 {
-    QList<TcpChannel*> expired;
+    QList<LegacyTcpChannel*> expired;
 
     for (const PendingConnection& connection : std::as_const(pending_))
     {
@@ -218,7 +218,7 @@ void LegacyServer::onTimer(TimePoint now)
 
     LOG(WARNING) << "Dropped stale pending connections:" << expired.size();
 
-    for (TcpChannel* channel : std::as_const(expired))
+    for (LegacyTcpChannel* channel : std::as_const(expired))
     {
         removePendingChannel(channel);
         channel->deleteLater();
@@ -274,7 +274,7 @@ void LegacyServer::doAccept()
                 }
             }
 
-            ScopedQPointer<ServerAuthenticatorLegacy> authenticator(new ServerAuthenticatorLegacy());
+            ScopedQPointer<LegacyServerAuthenticator> authenticator(new LegacyServerAuthenticator());
             authenticator->setUserList(user_list_);
 
             if (!private_key_.isEmpty())
@@ -294,10 +294,10 @@ void LegacyServer::doAccept()
                 }
             }
 
-            QPointer<TcpChannel> channel = new LegacyChannel(
-                TcpChannel::Type::DIRECT, std::move(socket), authenticator.release(), this);
+            QPointer<LegacyTcpChannel> channel = new LegacyChannel(
+                LegacyTcpChannel::Type::DIRECT, std::move(socket), authenticator.release(), this);
 
-            connect(channel, &TcpChannel::sig_authenticated, this, [this, channel]()
+            connect(channel, &LegacyTcpChannel::sig_authenticated, this, [this, channel]()
             {
                 if (!channel)
                     return;
@@ -307,8 +307,8 @@ void LegacyServer::doAccept()
                 emit sig_newConnection();
             });
 
-            connect(channel, &TcpChannel::sig_errorOccurred,
-                    this, [this, channel](TcpChannel::ErrorCode error_code)
+            connect(channel, &LegacyTcpChannel::sig_errorOccurred,
+                    this, [this, channel](LegacyTcpChannel::ErrorCode error_code)
             {
                 if (!channel)
                     return;
@@ -330,7 +330,7 @@ void LegacyServer::doAccept()
 }
 
 //--------------------------------------------------------------------------------------------------
-void LegacyServer::removePendingChannel(TcpChannel* channel)
+void LegacyServer::removePendingChannel(LegacyTcpChannel* channel)
 {
     // Disconnect all connected signals between the server and channel.
     disconnect(channel, nullptr, this, nullptr);

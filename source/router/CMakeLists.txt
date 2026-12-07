@@ -29,6 +29,8 @@ list(APPEND SOURCE_ROUTER_CORE
     email_messages.h
     host.cc
     host.h
+    legacy_host.cc
+    legacy_host.h
     migration_utils.cc
     migration_utils.h
     relay.cc

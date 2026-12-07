@@ -35,6 +35,8 @@
 #include "proto/router_peer.h"
 
 class Host;
+class LegacyHost;
+class LegacyServer;
 class TcpServer;
 
 class HostWorker final : public Worker
@@ -102,11 +104,17 @@ private slots:
     void onNewHostConnection();
     void onHostFinished();
     void onHostIdAssigned(HostId host_id);
+    void onNewLegacyConnection();
+    void onLegacyFinished();
+    void onLegacyHostIdAssigned(HostId host_id);
 
 private:
     void removeHostSession(Host* host);
     Host* hostByHostId(HostId host_id);
     void publishHostState(HostId host_id);
+    void removeLegacyHostSession(LegacyHost* host);
+    LegacyHost* legacyHostByHostId(HostId host_id);
+    void publishLegacyHostState(HostId host_id);
     void flushOfflineHosts();
     proto::router::TempHostList doTempHostList(bool portable, qint64 offset, qint64 count) const;
     bool doDisconnectHost(HostId host_id);
@@ -115,12 +123,15 @@ private:
     std::string_view doApproveHost(HostId host_id);
 
     ScopedQPointer<TcpServer> server_;
+    ScopedQPointer<LegacyServer> legacy_server_;
     std::vector<Host*> hosts_;
+    std::vector<LegacyHost*> legacy_hosts_;
 
     // The holder of each assigned host id. At most one holder per id at any moment; a reconnecting
     // host displaces its stale predecessor. Kept next to |hosts_| so that lookups and duplicate
     // detection stay O(1) when thousands of hosts reconnect at once.
     std::unordered_map<HostId, Host*> hosts_by_id_;
+    std::unordered_map<HostId, LegacyHost*> legacy_hosts_by_id_;
 
     // The hosts that went away and are still marked online in the database. A storm of dropped
     // connections is written as one transaction instead of one per host.

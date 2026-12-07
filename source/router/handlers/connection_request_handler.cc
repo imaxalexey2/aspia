@@ -18,6 +18,9 @@
 
 #include "router/handlers/connection_request_handler.h"
 
+#include <QString>
+#include <QVersionNumber>
+
 #include "base/logging.h"
 #include "base/crypto/random.h"
 #include "proto/relay_peer.h"
@@ -55,6 +58,15 @@ ConnectionRequestResult handleConnectionRequest(
 
     result.offer.set_error_code(proto::router::kErrorOk);
 
+    // Aspia 2.x hosts (and 2.x clients) speak the legacy protocol end-to-end through the relay:
+    // the client has to be told to use it.
+    const QVersionNumber host_version = host_info->version;
+    const QVersionNumber client_version =
+        QVersionNumber::fromString(QString::fromStdString(client.version));
+    const QVersionNumber version_3_0_0(3, 0, 0);
+
+    result.offer.mutable_peer_info()->set_is_legacy(host_version < version_3_0_0);
+
     if (client.stun_port)
     {
         // An empty host string means that the client should use the router's address as the
@@ -70,7 +82,13 @@ ConnectionRequestResult handleConnectionRequest(
     offer_credentials->set_host(credentials->peer_host);
     offer_credentials->set_port(credentials->peer_port);
     offer_credentials->mutable_key()->Swap(&credentials->key);
-    offer_credentials->mutable_key()->set_encryption(proto::router::RelayKey::ENCRYPTION_AES256_GCM);
+
+    // AES-256-GCM is used only when both peers support it; legacy peers (and their relay code)
+    // only understand ChaCha20-Poly1305. The key material itself is algorithm-agnostic.
+    const bool aes = host_version >= version_3_0_0 && client_version >= version_3_0_0;
+    offer_credentials->mutable_key()->set_encryption(aes ?
+        proto::router::RelayKey::ENCRYPTION_AES256_GCM :
+        proto::router::RelayKey::ENCRYPTION_CHACHA20_POLY1305);
 
     // What the relay is told about the pair it is about to serve. Both peers hand it the same
     // blob, which is how the relay matches them; the addresses let it refuse a stranger that
