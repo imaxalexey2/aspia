@@ -69,8 +69,9 @@ enum HandshakeVersion
 
 enum Encryption
 {
-    ENCRYPTION_UNKNOWN    = 0;
-    ENCRYPTION_AES256_GCM = 2;
+    ENCRYPTION_UNKNOWN           = 0;
+    ENCRYPTION_CHACHA20_POLY1305 = 1;
+    ENCRYPTION_AES256_GCM        = 2;
 }
 
 // Client to server.
@@ -80,7 +81,8 @@ message ClientHello
     Identify identify                  = 2;
     bytes x25519_public_key            = 3;
     bytes iv                           = 4;
-    reserved 5;
+    // Legacy (Aspia 2.x) peers carry their version here; 3.x peers ignore the field.
+    peer.Version version               = 5;
     HandshakeVersion handshake_version = 6;
     bytes mlkem_public_key             = 7;
     bytes mlkem_ciphertext             = 8;
@@ -95,6 +97,16 @@ message ServerHello
     HandshakeVersion handshake_version = 4;
     bytes mlkem_ciphertext             = 5;
     bytes mlkem_public_key_hash        = 6;
+}
+
+// Server to client (legacy protocol). Peers older than 3.0.0 require the server version in this
+// message; the field takes the number that now carries x25519_public_key, the two share the wire
+// type.
+message ServerHelloLegacy
+{
+    Encryption encryption = 1;
+    bytes iv              = 2;
+    peer.Version version  = 3;
 }
 
 // Client to server.

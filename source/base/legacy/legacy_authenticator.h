@@ -1,0 +1,170 @@
+//
+// Aspia Project
+// Copyright (C) 2016-2026 Dmitry Chapyshev <dmitry@aspia.ru>
+//
+// This program is free software: you can redistribute it and/or modify
+// it under the terms of the GNU General Public License as published by
+// the Free Software Foundation, either version 3 of the License, or
+// (at your option) any later version.
+//
+// This program is distributed in the hope that it will be useful,
+// but WITHOUT ANY WARRANTY; without even the implied warranty of
+// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+// GNU General Public License for more details.
+//
+// You should have received a copy of the GNU General Public License
+// along with this program. If not, see <https://www.gnu.org/licenses/>.
+//
+
+#ifndef BASE_PEER_AUTHENTICATOR_H
+#define BASE_PEER_AUTHENTICATOR_H
+
+#include <QObject>
+#include <QVersionNumber>
+
+#include "base/logging.h"
+#include "base/crypto/generic_hash.h"
+
+class Location;
+class QTimer;
+class SecureByteArray;
+
+namespace proto::key_exchange {
+enum Encryption : int;
+enum Identify : int;
+} // namespace proto::key_exchange
+
+namespace proto::peer {
+class Version;
+} // namespace proto::peer
+
+class LegacyAuthenticator : public QObject
+{
+    Q_OBJECT
+
+public:
+    enum class Protocol
+    {
+        LEGACY,
+        NG
+    };
+    Q_ENUM(Protocol)
+
+    LegacyAuthenticator(Protocol protocol, QObject* parent);
+    virtual ~LegacyAuthenticator() override;
+
+    enum class State
+    {
+        STOPPED, // The authenticator has not been started yet.
+        PENDING, // The authenticator is waiting for completion.
+        FAILED,  // The authenticator failed.
+        SUCCESS  // The authenticator completed successfully.
+    };
+    Q_ENUM(State)
+
+    enum class ErrorCode
+    {
+        SUCCESS,
+        UNKNOWN_ERROR,
+        PROTOCOL_ERROR,
+        VERSION_ERROR,
+        ACCESS_DENIED,
+        SESSION_DENIED
+    };
+    Q_ENUM(ErrorCode)
+
+    enum class Direction
+    {
+        ENCRYPT,
+        DECRYPT
+    };
+    Q_ENUM(Direction)
+
+    void start();
+
+    [[nodiscard]] proto::key_exchange::Identify identify() const { return identify_; }
+    [[nodiscard]] proto::key_exchange::Encryption encryption() const { return encryption_; }
+    [[nodiscard]] const QVersionNumber& peerVersion() const { return peer_version_; }
+    [[nodiscard]] const std::string& peerOsName() const { return peer_os_name_; }
+    [[nodiscard]] const std::string& peerComputerName() const { return peer_computer_name_; }
+    [[nodiscard]] const std::string& peerArch() const { return peer_arch_; }
+    [[nodiscard]] const std::string& peerDisplayName() const { return peer_display_name_; }
+    [[nodiscard]] quint32 sessionType() const { return session_type_; }
+    [[nodiscard]] const std::string& userName() const { return user_name_; }
+    [[nodiscard]] qint64 userId() const { return user_id_; }
+    [[nodiscard]] bool isProbe() const { return is_probe_; }
+
+    // Returns the current state.
+    [[nodiscard]] State state() const { return state_; }
+
+    // Key for the requested direction. Channels read it after sig_keyChanged(). Returns an empty
+    // array until setSessionKeyReady() has been called, so accidental reads before the handshake
+    // has finalized the master fail early instead of silently producing a partial-state digest.
+    //
+    // If the derived class returns an empty keyLabel() for the direction, the raw master is
+    // returned (legacy wire-compatible mode). Otherwise the key is BLAKE2s(master || label),
+    // which gives cryptographically independent c2s and s2c keys.
+    [[nodiscard]] SecureByteArray sessionKey(Direction direction) const;
+    [[nodiscard]] const QByteArray& iv(Direction direction) const;
+
+public slots:
+    void onIncomingMessage(const QByteArray& data);
+
+signals:
+    void sig_outgoingMessage(const QByteArray& data, bool encrypted);
+    void sig_keyChanged();
+    void sig_finished(LegacyAuthenticator::ErrorCode error_code);
+
+protected:
+    LOG_DECLARE_CONTEXT(LegacyAuthenticator);
+
+    [[nodiscard]] virtual bool onStarted() = 0;
+    virtual void onReceived(const QByteArray& buffer) = 0;
+
+    // Returns a per-direction label that gets mixed with the master to produce direction-specific
+    // keys. Return empty to use the raw master (legacy wire-compatible mode).
+    [[nodiscard]] virtual QByteArray keyLabel(Direction direction) const = 0;
+
+    // Feeds key material (handshake bytes and/or raw shared secrets) into the running transcript
+    // accumulator that produces the session key. Order must match on both peers. Subclasses that
+    // bind the full transcript feed handshake messages plus secrets; legacy subclasses feed only
+    // raw secrets so that the resulting key matches pre-transcript-binding wire compatibility.
+    void appendTranscript(const QByteArray& data);
+
+    // Marks the transcript as finalized: subsequent sessionKey() calls return real keys, and the
+    // sig_keyChanged signal is emitted so channels can install their encryptor/decryptor.
+    void setSessionKeyReady();
+
+    void finish(const Location& location, ErrorCode error_code);
+
+    [[nodiscard]] bool setPeerVersion(const proto::peer::Version& version);
+    [[nodiscard]] bool setPeerOsName(std::string_view name);
+    [[nodiscard]] bool setPeerComputerName(std::string_view name);
+    [[nodiscard]] bool setPeerArch(std::string_view arch);
+    [[nodiscard]] bool setPeerDisplayName(std::string_view display_name);
+
+    proto::key_exchange::Encryption encryption_;
+    proto::key_exchange::Identify identify_;
+    QByteArray encrypt_iv_;
+    QByteArray decrypt_iv_;
+
+    quint32 session_type_ = 0; // Selected session type.
+    std::string user_name_;
+    qint64 user_id_ = 0; // Database id of the authenticated user (server-side only).
+    bool is_probe_ = false;
+
+private:
+    GenericHash transcript_hash_;
+    bool key_ready_ = false;
+    QTimer* timer_ = nullptr;
+    State state_ = State::STOPPED;
+    QVersionNumber peer_version_; // Remote peer version.
+    std::string peer_os_name_;
+    std::string peer_computer_name_;
+    std::string peer_arch_;
+    std::string peer_display_name_;
+};
+
+Q_DECLARE_METATYPE(LegacyAuthenticator::ErrorCode)
+
+#endif // BASE_PEER_AUTHENTICATOR_H

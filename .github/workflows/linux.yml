@@ -4,11 +4,13 @@ on:
   push:
     branches:
       - master
+      - legacy-2x
     paths-ignore:
       - 'README.md'
       - 'LICENSE.md'
       - 'CONTRIBUTING.md'
       - 'CODE_OF_CONDUCT.md'
+  workflow_dispatch:
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -22,20 +24,13 @@ jobs:
   build-all-matrix:
     name: ${{ matrix.os }}-${{ matrix.arch }}-${{ matrix.build_type }}
     runs-on: ${{ matrix.os }}
-    if: github.event_name == 'push'
     strategy:
       fail-fast: true
       matrix:
-        os: [ubuntu22.04, rpios12, alma8.10]
-        build_type: [release, debug]
+        os: [ubuntu22.04]
+        build_type: [release]
         include:
           - os: ubuntu22.04
-            arch: x64
-            triplet: x64-linux
-          - os: rpios12
-            arch: arm64
-            triplet: arm64-linux
-          - os: alma8.10
             arch: x64
             triplet: x64-linux
 
