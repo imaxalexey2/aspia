@@ -41,11 +41,28 @@ jobs:
       - name: Use HTTPS for submodules
         run: git config --global url."https://github.com/".insteadOf "git@github.com:"
 
+      # vcpkg ports run autoreconf and friends while building; a hosted image does not ship
+      # everything they list as required.
+      - name: Install host build tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq autoconf automake libtool pkg-config m4 bison flex gperf
+
       # Step 1
       - name: Checkout
         uses: actions/checkout@v6
         with:
           submodules: true
+
+      - name: Restore vcpkg cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            vcpkg-bincache
+            vcpkg-downloads
+          key: vcpkg-${{ runner.os }}-${{ matrix.triplet }}-${{ github.sha }}
+          restore-keys: |
+            vcpkg-${{ runner.os }}-${{ matrix.triplet }}-
 
       # Step 2
       - name: Dependencies, Build, Tests (Linux/Bash)
