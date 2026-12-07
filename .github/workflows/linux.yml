@@ -19,6 +19,8 @@ concurrency:
 env:
   VCPKG_INSTALLED_DIR: ${{ github.workspace }}/builds/ci/vcpkg_installed
   VCPKG_BINARY_SOURCES: 'default,readwrite'
+  VCPKG_DEFAULT_BINARY_CACHE: ${{ github.workspace }}/vcpkg-bincache
+  VCPKG_DOWNLOADS: ${{ github.workspace }}/vcpkg-downloads
 
 jobs:
   build-all-matrix:
@@ -35,6 +37,10 @@ jobs:
             triplet: x64-linux
 
     steps:
+      # Submodules are recorded with SSH URLs; hosted runners have no SSH key.
+      - name: Use HTTPS for submodules
+        run: git config --global url."https://github.com/".insteadOf "git@github.com:"
+
       # Step 1
       - name: Checkout
         uses: actions/checkout@v6
@@ -45,10 +51,8 @@ jobs:
       - name: Dependencies, Build, Tests (Linux/Bash)
         env:
           # This vars used inside CMake
-          VCPKG_DEFAULT_BINARY_CACHE: /home/shared/vcpkg/bincache-${{ matrix.triplet }}
           VCPKG_TRIPLET: ${{ matrix.triplet }}
           VCPKG_DEFAULT_HOST_TRIPLET: ${{ matrix.triplet }}
-          VCPKG_DOWNLOADS: /home/shared/vcpkg/downloads
         run: |
           # AlmaLinux self-hosted runner: enable the gcc-toolset-12 compiler and the locally built
           # cmake/ninja (both newer than the system packages). No-op on the Debian/Ubuntu runners.
