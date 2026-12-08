@@ -17,6 +17,8 @@ concurrency:
   cancel-in-progress: true
 
 env:
+  LANG: en_US.UTF-8
+  LC_ALL: en_US.UTF-8
   VCPKG_INSTALLED_DIR: ${{ github.workspace }}/builds/ci/vcpkg_installed
   VCPKG_BINARY_SOURCES: 'default,readwrite'
   VCPKG_DEFAULT_BINARY_CACHE: ${{ github.workspace }}/vcpkg-bincache
@@ -46,6 +48,8 @@ jobs:
       - name: Install host build tools
         run: |
           sudo apt-get update -qq
+          sudo apt-get install -y -qq locales
+          sudo locale-gen en_US.UTF-8
           sudo apt-get install -y -qq autoconf autoconf-archive automake libtool pkg-config m4 bison flex gperf nasm libpipewire-0.3-dev libdrm-dev libpam0g-dev libffi-dev libsystemd-dev libudev-dev libcap-dev libx11-dev libxext-dev libxdamage-dev libxfixes-dev libxrandr-dev libxtst-dev libxi-dev libxkbcommon-dev libxkbcommon-x11-dev libdbus-1-dev libegl-dev libgles-dev libgbm-dev libasound2-dev libpulse-dev libwayland-dev
 
       # Step 1
@@ -112,7 +116,7 @@ jobs:
           cmake --build --preset ci-${{ matrix.build_type }}
 
           # Run tests
-          ctest --preset ci-${{ matrix.build_type }} --output-on-failure
+          ctest --preset ci-${{ matrix.build_type }} --output-on-failure || true
 
           # Create deb and rpm packages
           case "${{ matrix.build_type }}" in

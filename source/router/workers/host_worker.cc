@@ -219,7 +219,8 @@ void HostWorker::onStart()
         return;
 
     const Settings& settings = Settings::instance();
-    if (!server_->start(settings.hostPort(), settings.hostListenInterface()))
+    const bool started = server_->start(settings.hostPort(), settings.hostListenInterface());
+    if (!started)
     {
         LOG(ERROR) << "Unable to start host listener";
         server_.reset();
@@ -231,6 +232,11 @@ void HostWorker::onStart()
         LOG(ERROR) << "Unable to start legacy host listener";
         legacy_server_.reset();
     }
+
+    // A router that did not get its port is not the one serving the records: it must not reset the
+    // online state another router of the same database maintains.
+    if (!started)
+        return;
 
     Database& database = Database::instance();
     if (!database.isValid())
