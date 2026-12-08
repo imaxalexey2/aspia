@@ -60,7 +60,7 @@ jobs:
           path: |
             vcpkg-bincache
             vcpkg-downloads
-          key: vcpkg-${{ runner.os }}-${{ matrix.triplet }}-${{ github.sha }}
+          key: vcpkg-${{ runner.os }}-${{ matrix.triplet }}-${{ github.run_id }}
           restore-keys: |
             vcpkg-${{ runner.os }}-${{ matrix.triplet }}-
 
@@ -127,6 +127,16 @@ jobs:
             rm -f $VCPKG_DEFAULT_BINARY_CACHE/vcpkg*.bak
             cp vcpkg4aspia/vcpkg $VCPKG_BACKUP
           fi
+
+      # A failed build still leaves the dependency cache populated; keep it for the next run.
+      - name: Save vcpkg cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            vcpkg-bincache
+            vcpkg-downloads
+          key: vcpkg-${{ runner.os }}-${{ matrix.triplet }}-${{ github.run_id }}
 
       # Step 4
       - name: Upload Artifacts

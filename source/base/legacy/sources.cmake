@@ -31,4 +31,4 @@ list(APPEND SOURCE_BASE_LEGACY
     legacy/legacy_stream_cryptor.h
     legacy/legacy_stream_cryptor_decryptor.cc
     legacy/legacy_tcp_channel.cc
-    legacy_tcp_channel.h)
+    legacy/legacy_tcp_channel.h)
