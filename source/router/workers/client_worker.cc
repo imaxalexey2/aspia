@@ -31,6 +31,7 @@
 #include "base/net/tcp_server.h"
 #include "base/threading/worker.h"
 #include "proto/router.h"
+#include "proto/key_exchange.h"
 #include "proto/router_admin.h"
 #include "proto/router_client.h"
 #include "proto/router_constants.h"
@@ -160,6 +161,9 @@ void ClientWorker::onPrepare()
 
     server_->setUserList(user_list);
     server_->setMlkemSeed(mlkem_seed);
+    // Clients older than 3.7 (the desktop client and the browser client before the v1 handshake)
+    // still start with the v0 handshake. The host listener accepts them, and so must this one.
+    server_->setMinimumHandshakeVersion(proto::key_exchange::HANDSHAKE_VERSION_0);
     server_->setMaxPendingConnections(kMaxPendingConnections);
     server_->setMaxConnectionsPerMinute(kMaxConnectionsPerMinute);
     server_->setWhiteList(white_list);
