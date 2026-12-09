@@ -31,10 +31,10 @@ jobs:
     strategy:
       fail-fast: true
       matrix:
-        os: [ubuntu-latest]
+        os: [ubuntu-22.04]
         build_type: [release]
         include:
-          - os: ubuntu-latest
+          - os: ubuntu-22.04
             arch: x64
             triplet: x64-linux
 
@@ -50,7 +50,7 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq locales
           sudo locale-gen en_US.UTF-8
-          sudo apt-get install -y -qq autoconf autoconf-archive automake libtool pkg-config m4 bison flex gperf nasm libpipewire-0.3-dev libdrm-dev libpam0g-dev libffi-dev libsystemd-dev libudev-dev libcap-dev libx11-dev libxext-dev libxdamage-dev libxfixes-dev libxrandr-dev libxtst-dev libxi-dev libxkbcommon-dev libxkbcommon-x11-dev libdbus-1-dev libegl-dev libgles-dev libgbm-dev libasound2-dev libpulse-dev libwayland-dev
+          sudo apt-get install -y -qq autoconf autoconf-archive automake libtool pkg-config m4 bison flex gperf nasm libpipewire-0.3-dev libdrm-dev libpam0g-dev libffi-dev libsystemd-dev libudev-dev libcap-dev libx11-dev libxext-dev libxdamage-dev libxfixes-dev libxrandr-dev libxtst-dev libxi-dev libxkbcommon-dev libxkbcommon-x11-dev libdbus-1-dev libegl1-mesa-dev libgles2-mesa-dev libgbm-dev libasound2-dev libpulse-dev libwayland-dev
 
       # Step 1
       - name: Checkout
@@ -64,9 +64,9 @@ jobs:
           path: |
             vcpkg-bincache
             vcpkg-downloads
-          key: vcpkg-${{ runner.os }}-${{ matrix.triplet }}-${{ github.run_id }}
+          key: vcpkg-${{ matrix.os }}-${{ matrix.triplet }}-${{ github.run_id }}
           restore-keys: |
-            vcpkg-${{ runner.os }}-${{ matrix.triplet }}-
+            vcpkg-${{ matrix.os }}-${{ matrix.triplet }}-
 
       # Step 2
       - name: Dependencies, Build, Tests (Linux/Bash)
@@ -143,7 +143,7 @@ jobs:
           path: |
             vcpkg-bincache
             vcpkg-downloads
-          key: vcpkg-${{ runner.os }}-${{ matrix.triplet }}-${{ github.run_id }}
+          key: vcpkg-${{ matrix.os }}-${{ matrix.triplet }}-${{ github.run_id }}
 
       # Step 4
       - name: Upload Artifacts
