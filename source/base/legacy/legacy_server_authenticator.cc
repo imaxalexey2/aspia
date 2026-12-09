@@ -37,6 +37,10 @@ namespace {
 
 constexpr size_t kIvSize = 12;
 
+// The 3.7 codebase no longer knows the 2.x line, so the global minimum (3.0.0) would reject every
+// legacy host. 2.6.0 is the floor the 3.x router supported while the legacy protocol was alive.
+const QVersionNumber kMinimumLegacyVersion(2, 6, 0);
+
 } // namespace
 
 //--------------------------------------------------------------------------------------------------
@@ -563,7 +567,7 @@ void LegacyServerAuthenticator::onSessionResponse(const QByteArray& buffer)
                 << "arch:" << peerArch() << "display_name:" << peerDisplayName()
                 << "probe:" << is_probe_ << ")";
 
-    if (peerVersion() < kMinimumSupportedVersion)
+    if (peerVersion() < kMinimumLegacyVersion)
     {
         finish(FROM_HERE, ErrorCode::VERSION_ERROR);
         return;
