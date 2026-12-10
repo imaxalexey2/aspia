@@ -292,14 +292,10 @@ void ServerAuthenticator::onClientHello(const QByteArray& buffer)
 
     handshake_version_ = std::min(offered_version, kCurrentHandshakeVersion);
 
-    if (identify_ != proto::key_exchange::IDENTIFY_ANONYMOUS_V0 &&
-        handshake_version_ < proto::key_exchange::HANDSHAKE_VERSION_1)
-    {
-        CLOG(ERROR) << "Handshake version" << handshake_version_
-                    << "is accepted for ANONYMOUS_V0 only";
-        finish(FROM_HERE, ErrorCode::PROTOCOL_ERROR);
-        return;
-    }
+    // Clients 3.0-3.6 (the desktop client, the browser client of the old bundle) authenticate
+    // with SRP over the v0 handshake. Upstream 3.7 accepts v0 only for ANONYMOUS_V0 and so
+    // closes the door on them; this fork keeps the pre-3.7 behaviour. Peers that report 3.7.0
+    // or newer are still refused a v0 handshake in onSessionResponse().
 
     QByteArray client_public_key = QByteArray::fromStdString(client_hello.x25519_public_key());
     if (client_public_key.isEmpty())
