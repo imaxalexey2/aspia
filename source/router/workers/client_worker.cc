@@ -319,10 +319,13 @@ void ClientWorker::onNewConnection()
 
         LOG(INFO) << "New client session:" << session_type << "(" << channel->peerAddress() << ")";
 
-        if (kCurrentVersion > channel->peerVersion())
+        // Clients older than the router used to be refused: 3.7 wants every client on 3.7. Keep the
+        // pre-3.7 behaviour and accept any client the hosts would accept, so the desktop client and
+        // the custom builds of 3.0-3.6 keep working.
+        if (kMinimumSupportedVersion > channel->peerVersion())
         {
-            LOG(WARNING) << "Version mismatch (router:" << kCurrentVersion << "client:"
-                         << channel->peerVersion() << "). Rejected";
+            LOG(WARNING) << "Client version" << channel->peerVersion() << "is below the minimum"
+                         << kMinimumSupportedVersion << ". Rejected";
             continue;
         }
 
