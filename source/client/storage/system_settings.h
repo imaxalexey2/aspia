@@ -31,13 +31,14 @@ public:
     // Returns false when the settings did not reach the file.
     bool sync();
 
-    // Empty means the default update server.
+    bool isCheckUpdatesEnabled() const;
+    void setCheckUpdatesEnabled(bool enable);
+
     QString updateServer() const;
     void setUpdateServer(const QString& server);
 
-    // Empty means the keys the application carries.
-    QByteArray updatePublicKey() const;
-    void setUpdatePublicKey(const QByteArray& public_key);
+    QString updateChannel() const;
+    void setUpdateChannel(const QString& channel);
 
 private:
     QSettings settings_;

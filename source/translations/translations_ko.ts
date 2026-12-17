@@ -157,69 +157,74 @@
 <context>
     <name>AboutWidget</name>
     <message>
-        <location filename="../common/android/about_widget.cc" line="136"/>
-        <location filename="../common/android/about_widget.cc" line="140"/>
-        <location filename="../common/android/about_widget.cc" line="144"/>
+        <location filename="../common/android/about_widget.cc" line="137"/>
+        <location filename="../common/android/about_widget.cc" line="141"/>
+        <location filename="../common/android/about_widget.cc" line="145"/>
         <source>Logs</source>
         <translation>로그</translation>
     </message>
     <message>
-        <location filename="../common/android/about_widget.cc" line="136"/>
+        <location filename="../common/android/about_widget.cc" line="137"/>
         <source>The logs are saved to &quot;%1&quot;.</source>
         <translation>로그가 &quot;%1&quot;에 저장되었습니다.</translation>
     </message>
     <message>
-        <location filename="../common/android/about_widget.cc" line="140"/>
+        <location filename="../common/android/about_widget.cc" line="141"/>
         <source>There are no logs to save.</source>
         <translation>저장할 로그가 없습니다.</translation>
     </message>
     <message>
-        <location filename="../common/android/about_widget.cc" line="144"/>
+        <location filename="../common/android/about_widget.cc" line="145"/>
         <source>Unable to save the logs.</source>
         <translation>로그를 저장할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../common/android/about_widget.cc" line="153"/>
+        <location filename="../common/android/about_widget.cc" line="154"/>
         <source>Version: %1 (%2)</source>
         <translation>버전: %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../common/android/about_widget.cc" line="156"/>
+        <location filename="../common/android/about_widget.cc" line="157"/>
         <source>Aspia is free software released under GNU General Public License 3.</source>
         <translation>Aspia는 GNU General Public License 3에 따라 배포되는 자유 소프트웨어입니다.</translation>
     </message>
     <message>
-        <location filename="../common/android/about_widget.cc" line="157"/>
+        <location filename="../common/android/about_widget.cc" line="158"/>
         <source>You can get a copy of license here:</source>
         <translation>라이선스 사본은 여기에서 받을 수 있습니다:</translation>
     </message>
     <message>
-        <location filename="../common/android/about_widget.cc" line="160"/>
+        <location filename="../common/android/about_widget.cc" line="162"/>
         <source>Links</source>
         <translation>링크</translation>
     </message>
     <message>
-        <location filename="../common/android/about_widget.cc" line="160"/>
+        <location filename="../common/android/about_widget.cc" line="162"/>
         <source>Home page:</source>
         <translation>홈 페이지:</translation>
     </message>
     <message>
-        <location filename="../common/android/about_widget.cc" line="160"/>
+        <location filename="../common/android/about_widget.cc" line="162"/>
         <source>GitHub page:</source>
         <translation>GitHub 페이지:</translation>
     </message>
     <message>
-        <location filename="../common/android/about_widget.cc" line="167"/>
+        <location filename="../common/android/about_widget.cc" line="163"/>
+        <source>Privacy policy:</source>
+        <translation>개인정보처리방침:</translation>
+    </message>
+    <message>
+        <location filename="../common/android/about_widget.cc" line="170"/>
         <source>Developers</source>
         <translation>개발자</translation>
     </message>
     <message>
-        <location filename="../common/android/about_widget.cc" line="168"/>
+        <location filename="../common/android/about_widget.cc" line="171"/>
         <source>Translators</source>
         <translation>번역가</translation>
     </message>
     <message>
-        <location filename="../common/android/about_widget.cc" line="169"/>
+        <location filename="../common/android/about_widget.cc" line="172"/>
         <source>Third-party components</source>
         <translation>타사 구성 요소</translation>
     </message>
@@ -294,7 +299,7 @@
     <name>AddressBarModel</name>
     <message>
         <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="84"/>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="503"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="513"/>
         <source>Home Folder</source>
         <translation>홈 폴더</translation>
     </message>
@@ -325,93 +330,93 @@
     </message>
     <message>
         <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="108"/>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="524"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="534"/>
         <source>Internal Storage</source>
         <translation>내부 저장소</translation>
     </message>
     <message>
         <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="112"/>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="527"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="537"/>
         <source>SD Card</source>
         <translation>SD 카드</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="334"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="344"/>
         <source>Computer</source>
         <translation>컴퓨터</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="451"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="461"/>
         <source>Name</source>
         <translation>이름</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="454"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="464"/>
         <source>Type</source>
         <translation>유형</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="488"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="498"/>
         <source>Optical Drive</source>
         <translation>광 드라이브</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="491"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="501"/>
         <source>Removable Drive</source>
         <translation>이동식 드라이브</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="494"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="504"/>
         <source>Fixed Drive</source>
         <translation>고정 드라이브</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="497"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="507"/>
         <source>Network Drive</source>
         <translation>네트워크 드라이브</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="500"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="510"/>
         <source>RAM Drive</source>
         <translation>RAM 드라이브</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="506"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="516"/>
         <source>Desktop Folder</source>
         <translation>바탕 화면 폴더</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="509"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="519"/>
         <source>Downloads Folder</source>
         <translation>다운로드 폴더</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="512"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="522"/>
         <source>Documents Folder</source>
         <translation>문서 폴더</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="515"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="525"/>
         <source>Pictures Folder</source>
         <translation>사진 폴더</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="518"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="528"/>
         <source>Root Directory</source>
         <translation>루트 디렉터리</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="521"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="531"/>
         <source>Camera Folder</source>
         <translation>카메라 폴더</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="530"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="540"/>
         <source>Folder</source>
         <translation>폴더</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="533"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="543"/>
         <source>Unknown Drive</source>
         <translation>알 수 없는 드라이브</translation>
     </message>
@@ -419,33 +424,26 @@
 <context>
     <name>AndroidMainWindow</name>
     <message>
-        <location filename="../client/android/main_window.cc" line="149"/>
-        <location filename="../client/android/main_window.cc" line="340"/>
-        <location filename="../client/android/main_window.cc" line="388"/>
-        <source>Local</source>
-        <translation>로컬</translation>
-    </message>
-    <message>
-        <location filename="../client/android/main_window.cc" line="150"/>
+        <location filename="../client/android/main_window.cc" line="164"/>
         <location filename="../client/android/main_window.cc" line="344"/>
         <location filename="../client/android/main_window.cc" line="408"/>
         <source>Remote</source>
         <translation>원격</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="151"/>
+        <location filename="../client/android/main_window.cc" line="165"/>
         <location filename="../client/android/main_window.cc" line="348"/>
         <location filename="../client/android/main_window.cc" line="398"/>
         <source>Router</source>
         <translation>라우터</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="152"/>
+        <location filename="../client/android/main_window.cc" line="166"/>
         <location filename="../client/android/main_window.cc" line="352"/>
         <location filename="../client/android/main_window.cc" line="418"/>
-        <location filename="../host/android/main_window.cc" line="84"/>
-        <location filename="../host/android/main_window.cc" line="100"/>
-        <location filename="../host/android/main_window.cc" line="390"/>
+        <location filename="../host/android/main_window.cc" line="86"/>
+        <location filename="../host/android/main_window.cc" line="102"/>
+        <location filename="../host/android/main_window.cc" line="402"/>
         <source>Settings</source>
         <translation>설정</translation>
     </message>
@@ -455,52 +453,42 @@
         <translation>로컬 데이터베이스에서 호스트 정보를 가져오지 못했습니다.</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="751"/>
+        <location filename="../client/android/main_window.cc" line="744"/>
         <source>Router %1 presented a different key. If it was not reinstalled, someone may be intercepting the connection.</source>
         <translation>%1 라우터가 다른 키를 제시했습니다. 재설치되지 않았다면 누군가 연결을 가로채고 있을 수 있습니다.</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="754"/>
+        <location filename="../client/android/main_window.cc" line="747"/>
         <source>Router key changed</source>
         <translation>라우터 키 변경됨</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="754"/>
+        <location filename="../client/android/main_window.cc" line="747"/>
         <source>Replace</source>
         <translation>바꾸기</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="763"/>
+        <location filename="../client/android/main_window.cc" line="756"/>
         <source>Error</source>
         <translation>오류</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="763"/>
+        <location filename="../client/android/main_window.cc" line="756"/>
         <source>Failed to save the router.</source>
         <translation>라우터를 저장하지 못했습니다.</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="769"/>
-        <source>Update</source>
-        <translation>업데이트</translation>
-    </message>
-    <message>
-        <location filename="../client/android/main_window.cc" line="770"/>
-        <source>Version %1 is available.</source>
-        <translation>%1 버전을 사용할 수 있습니다.</translation>
-    </message>
-    <message>
-        <location filename="../client/android/main_window.cc" line="828"/>
+        <location filename="../client/android/main_window.cc" line="805"/>
         <source>The host is reached through a router, but no router is set. Add a router or enter the address of the host instead of its ID.</source>
         <translation>호스트에 라우터를 통해 연결하도록 되어 있지만 라우터가 설정되지 않았습니다. 라우터를 추가하거나 ID 대신 호스트 주소를 입력하십시오.</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="831"/>
+        <location filename="../client/android/main_window.cc" line="808"/>
         <source>Failed to read the router.</source>
         <translation>라우터를 읽지 못했습니다.</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="840"/>
+        <location filename="../client/android/main_window.cc" line="817"/>
         <source>The router is turned off. Turn it on in the router settings to connect to this host.</source>
         <translation>라우터가 꺼져 있습니다. 이 호스트에 연결하려면 라우터 설정에서 라우터를 켜십시오.</translation>
     </message>
@@ -510,30 +498,32 @@
         <translation>호스트의 데이터가 손상되었습니다. 호스트를 편집하여 다시 입력하십시오.</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="826"/>
+        <location filename="../client/android/main_window.cc" line="163"/>
+        <location filename="../client/android/main_window.cc" line="340"/>
+        <location filename="../client/android/main_window.cc" line="388"/>
+        <source>Personal</source>
+        <translation>개인</translation>
+    </message>
+    <message>
+        <location filename="../client/android/main_window.cc" line="803"/>
         <source>The data of the router is damaged. Edit the router and enter it again.</source>
         <translation>라우터의 데이터가 손상되었습니다. 라우터를 편집하여 다시 입력하십시오.</translation>
     </message>
     <message>
         <location filename="../client/android/main_window.cc" line="509"/>
         <location filename="../client/android/main_window.cc" line="514"/>
-        <location filename="../client/android/main_window.cc" line="833"/>
-        <location filename="../client/android/main_window.cc" line="839"/>
-        <location filename="../host/android/main_window.cc" line="83"/>
-        <location filename="../host/android/main_window.cc" line="99"/>
-        <location filename="../host/android/main_window.cc" line="388"/>
+        <location filename="../client/android/main_window.cc" line="810"/>
+        <location filename="../client/android/main_window.cc" line="816"/>
+        <location filename="../host/android/main_window.cc" line="85"/>
+        <location filename="../host/android/main_window.cc" line="101"/>
+        <location filename="../host/android/main_window.cc" line="400"/>
         <source>Connection</source>
         <translation>연결</translation>
     </message>
     <message>
-        <location filename="../host/android/main_window.cc" line="357"/>
+        <location filename="../host/android/main_window.cc" line="277"/>
         <source>Permissions</source>
         <translation>권한</translation>
-    </message>
-    <message>
-        <location filename="../client/android/main_window.cc" line="770"/>
-        <source>Open</source>
-        <translation>열기</translation>
     </message>
 </context>
 <context>
@@ -1024,35 +1014,105 @@
 <context>
     <name>Client</name>
     <message>
-        <location filename="../client/main.cc" line="88"/>
+        <location filename="../client/main.cc" line="83"/>
+        <source>Invalid session type: %1.</source>
+        <translation>잘못된 세션 유형: %1.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="129"/>
+        <source>No database to connect from.</source>
+        <translation>연결에 사용할 데이터베이스가 없습니다.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="150"/>
+        <source>Invalid host address: %1.</source>
+        <translation>잘못된 호스트 주소: %1.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="156"/>
+        <source>Invalid value of the environment variable %1.</source>
+        <translation>환경 변수 %1의 값이 잘못되었습니다.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="182"/>
         <source>Unable to create a backup in the directory &quot;%1&quot;.</source>
         <translation>&quot;%1&quot; 디렉터리에 백업을 만들 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="94"/>
+        <location filename="../client/main.cc" line="188"/>
         <source>Unable to create a backup. Some records of the database are damaged. Fix or delete them.</source>
         <translation>백업을 만들 수 없습니다. 데이터베이스의 일부 레코드가 손상되었습니다. 해당 레코드를 수정하거나 삭제하십시오.</translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="100"/>
+        <location filename="../client/main.cc" line="194"/>
         <source>Unable to create a backup.</source>
         <translation>백업을 만들 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="242"/>
+        <location filename="../client/main.cc" line="336"/>
         <source>Unable to move the address book into the new format. The old address book is not changed, and the next start tries again. The details are in the log.</source>
         <translation>주소록을 새 형식으로 옮길 수 없습니다. 이전 주소록은 변경되지 않으며 다음에 시작할 때 다시 시도합니다. 자세한 내용은 로그를 참조하십시오.</translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="249"/>
-        <location filename="../client/main.cc" line="266"/>
+        <location filename="../client/main.cc" line="343"/>
+        <location filename="../client/main.cc" line="374"/>
         <source>Aspia Client</source>
         <translation>Aspia 클라이언트</translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="263"/>
+        <location filename="../client/main.cc" line="357"/>
         <source>Show the database selection dialog.</source>
         <translation>데이터베이스 선택 대화 상자를 표시합니다.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="359"/>
+        <source>Connect to the host with the specified router ID or address.</source>
+        <translation>지정한 라우터 ID 또는 주소로 호스트에 연결합니다.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="361"/>
+        <source>Session type: desktop, file_transfer, system_info, chat or terminal.</source>
+        <translation>세션 유형: desktop, file_transfer, system_info, chat 또는 terminal.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="364"/>
+        <source>Host name shown in the titles of the session windows.</source>
+        <translation>세션 창 제목에 표시되는 호스트 이름.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="366"/>
+        <source>User name for the connection to the host by address.</source>
+        <translation>주소로 호스트에 연결할 때 사용할 사용자 이름.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="368"/>
+        <source>Read the password for the connection to the host by address from the standard input.</source>
+        <translation>주소로 호스트에 연결할 때 사용할 암호를 표준 입력에서 읽습니다.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="371"/>
+        <source>Name shown to the host when connecting to it.</source>
+        <translation>호스트에 연결할 때 호스트에 표시되는 이름.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="392"/>
+        <source>Option --%1 can be used only with --connect.</source>
+        <translation>--%1 옵션은 --connect와 함께만 사용할 수 있습니다.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="404"/>
+        <source>Option --%1 cannot be used with a host ID.</source>
+        <translation>--%1 옵션은 호스트 ID와 함께 사용할 수 없습니다.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="413"/>
+        <source>Options --select-database and --connect cannot be used together.</source>
+        <translation>--select-database 옵션과 --connect 옵션은 함께 사용할 수 없습니다.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="435"/>
+        <source>Invalid host ID: %1.</source>
+        <translation>잘못된 호스트 ID: %1.</translation>
     </message>
     <message numerus="yes">
         <location filename="../client/desktop/app_lock.cc" line="94"/>
@@ -1120,37 +1180,37 @@
 <context>
     <name>ClientWindow</name>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="99"/>
+        <location filename="../client/desktop/client_window.cc" line="102"/>
         <source>Timeout waiting for reconnection to host.</source>
         <translation>호스트 다시 연결 대기 시간이 초과되었습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="273"/>
+        <location filename="../client/desktop/client_window.cc" line="357"/>
         <source>Session started.</source>
         <translation>세션이 시작되었습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="285"/>
+        <location filename="../client/desktop/client_window.cc" line="369"/>
         <source>Connecting to host %1...</source>
         <translation>%1 호스트에 연결하는 중...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="289"/>
+        <location filename="../client/desktop/client_window.cc" line="373"/>
         <source>Connecting to host %1:%2...</source>
         <translation>%1:%2 호스트에 연결하는 중...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="330"/>
+        <location filename="../client/desktop/client_window.cc" line="414"/>
         <source>Host is unavailable yet. Waiting to reconnect...</source>
         <translation>호스트를 아직 사용할 수 없습니다. 다시 연결을 기다리는 중...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="350"/>
+        <location filename="../client/desktop/client_window.cc" line="429"/>
         <source>The Host version is newer than the Client version (%1 &gt; %2). Please update the application.</source>
         <translation>호스트 버전이 클라이언트 버전보다 최신입니다(%1 &gt; %2). 응용 프로그램을 업데이트하십시오.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="592"/>
+        <location filename="../client/desktop/client_window.cc" line="672"/>
         <source>The key of host %1 does not match the key saved at the first connection.
 
 This happens when the host is reinstalled or its keys are recreated. Otherwise someone may be impersonating the host to intercept the connection and your password.
@@ -1163,37 +1223,38 @@ Replace the saved key and connect?</source>
 저장된 키를 바꾸고 연결하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="607"/>
+        <location filename="../client/desktop/client_window.cc" line="687"/>
         <source>Failed to replace the key of the host.</source>
         <translation>호스트의 키를 바꾸지 못했습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="647"/>
+        <location filename="../client/desktop/client_window.cc" line="182"/>
         <source>The specified router is unavailable.</source>
         <translation>지정한 라우터를 사용할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="649"/>
+        <location filename="../client/desktop/client_window.cc" line="184"/>
         <source>The data of the router is damaged. Edit the router and enter it again.</source>
         <translation>라우터의 데이터가 손상되었습니다. 라우터를 편집하여 다시 입력하십시오.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="651"/>
+        <location filename="../client/desktop/client_window.cc" line="186"/>
         <source>The specified router is offline.</source>
         <translation>지정한 라우터가 오프라인 상태입니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="658"/>
+        <location filename="../client/desktop/client_window.cc" line="173"/>
+        <location filename="../client/desktop/client_window.cc" line="193"/>
         <source>Requesting connection to the host...</source>
         <translation>호스트에 연결을 요청하는 중...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="666"/>
+        <location filename="../client/desktop/client_window.cc" line="203"/>
         <source>Connection offer received.</source>
         <translation>연결 제안을 받았습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="680"/>
+        <location filename="../client/desktop/client_window.cc" line="218"/>
         <source>Error requesting connection via router.</source>
         <translation>라우터를 통한 연결을 요청하는 동안 오류가 발생했습니다.</translation>
     </message>
@@ -1202,487 +1263,477 @@ Replace the saved key and connect?</source>
     <name>ConfigDialog</name>
     <message>
         <location filename="../host/ui/config_dialog.ui" line="14"/>
-        <location filename="../host/ui/config_dialog.ui" line="178"/>
-        <location filename="../host/ui/config_dialog.cc" line="139"/>
+        <location filename="../host/ui/config_dialog.ui" line="60"/>
+        <location filename="../host/ui/config_dialog.cc" line="136"/>
         <source>Settings</source>
         <translation>설정</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="24"/>
+        <location filename="../host/ui/config_dialog.ui" line="27"/>
         <source>General</source>
         <translation>일반</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="30"/>
-        <location filename="../host/ui/config_dialog.ui" line="234"/>
+        <location filename="../host/ui/config_dialog.ui" line="33"/>
+        <location filename="../host/ui/config_dialog.ui" line="116"/>
         <source>Common</source>
         <translation>공통</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="240"/>
+        <location filename="../host/ui/config_dialog.ui" line="122"/>
         <source>Incoming port:</source>
         <translation>수신 포트:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="63"/>
+        <location filename="../host/ui/config_dialog.ui" line="504"/>
         <source>Automatic checking and installation of updates</source>
         <translation>업데이트 자동 확인 및 설치</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="72"/>
+        <location filename="../host/ui/config_dialog.ui" line="513"/>
         <source>Check for updates:</source>
         <translation>업데이트 확인 주기:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="57"/>
+        <location filename="../host/ui/config_dialog.ui" line="498"/>
         <source>Updates</source>
         <translation>업데이트</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="38"/>
+        <location filename="../host/ui/config_dialog.ui" line="41"/>
         <source>Preferred video capturer:</source>
         <translation>기본 비디오 캡처 방식:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="90"/>
+        <location filename="../host/ui/config_dialog.ui" line="531"/>
         <source>Update channel:</source>
         <translation>업데이트 채널:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="108"/>
+        <location filename="../host/ui/config_dialog.ui" line="549"/>
         <source>Update server:</source>
         <translation>업데이트 서버:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="127"/>
-        <source>Public key:</source>
-        <translation>공개 키:</translation>
-    </message>
-    <message>
-        <location filename="../host/ui/config_dialog.ui" line="141"/>
-        <source>If the update server is not specified, the default one is used. If the public key is not specified, the built-in one is used.</source>
-        <translation>업데이트 서버를 지정하지 않으면 기본 서버가 사용됩니다. 공개 키를 지정하지 않으면 기본 제공 키가 사용됩니다.</translation>
-    </message>
-    <message>
-        <location filename="../host/ui/config_dialog.ui" line="166"/>
+        <location filename="../host/ui/config_dialog.ui" line="593"/>
         <source>Check for updates</source>
         <translation>업데이트 확인</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="228"/>
+        <location filename="../host/ui/config_dialog.ui" line="110"/>
         <source>Network</source>
         <translation>네트워크</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="276"/>
+        <location filename="../host/ui/config_dialog.ui" line="158"/>
         <source>Proxy</source>
         <translation>프록시 서버</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="282"/>
+        <location filename="../host/ui/config_dialog.ui" line="164"/>
         <source>Type:</source>
         <translation>유형:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="306"/>
+        <location filename="../host/ui/config_dialog.ui" line="188"/>
         <source>Port:</source>
         <translation>포트:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="326"/>
+        <location filename="../host/ui/config_dialog.ui" line="208"/>
         <source>User Name:</source>
         <translation>사용자 이름:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="336"/>
+        <location filename="../host/ui/config_dialog.ui" line="218"/>
         <source>Password:</source>
         <translation>암호:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="363"/>
+        <location filename="../host/ui/config_dialog.ui" line="245"/>
         <source>Security</source>
         <translation>보안</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="369"/>
+        <location filename="../host/ui/config_dialog.ui" line="251"/>
         <source>Password Protection of Settings</source>
         <translation>설정 암호 보호</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="388"/>
+        <location filename="../host/ui/config_dialog.ui" line="270"/>
         <source>Change password</source>
         <translation>암호 변경</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="405"/>
+        <location filename="../host/ui/config_dialog.ui" line="287"/>
         <source>One-time Password</source>
         <translation>일회용 암호</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="411"/>
+        <location filename="../host/ui/config_dialog.ui" line="293"/>
         <source>Enable one-time password</source>
         <translation>일회용 암호 사용</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="420"/>
+        <location filename="../host/ui/config_dialog.ui" line="302"/>
         <source>Change password:</source>
         <translation>암호 변경 주기:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="434"/>
+        <location filename="../host/ui/config_dialog.ui" line="316"/>
         <source>Characters:</source>
         <translation>문자:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="448"/>
+        <location filename="../host/ui/config_dialog.ui" line="330"/>
         <source>Characters count:</source>
         <translation>문자 수:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="470"/>
+        <location filename="../host/ui/config_dialog.ui" line="352"/>
         <source>Connection Confirmation</source>
         <translation>연결 확인</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="476"/>
+        <location filename="../host/ui/config_dialog.ui" line="358"/>
         <source>Require confirmation when connected to a computer</source>
         <translation>컴퓨터에 연결할 때 확인 요구</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="485"/>
+        <location filename="../host/ui/config_dialog.ui" line="367"/>
         <source>Automatic confirmation of connection via:</source>
         <translation>연결 자동 확인 방법:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="499"/>
+        <location filename="../host/ui/config_dialog.ui" line="381"/>
         <source>If there is no active user:</source>
         <translation>활성 사용자가 없는 경우:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="518"/>
+        <location filename="../host/ui/config_dialog.ui" line="400"/>
         <source>Other</source>
         <translation>기타</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="524"/>
+        <location filename="../host/ui/config_dialog.ui" line="406"/>
         <source>Disable Aspia shutdown</source>
         <translation>Aspia 종료 사용 안 함</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="548"/>
+        <location filename="../host/ui/config_dialog.ui" line="430"/>
         <source>Router</source>
         <translation>라우터</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="554"/>
+        <location filename="../host/ui/config_dialog.ui" line="436"/>
         <source>Enable the use of a router</source>
         <translation>라우터 사용</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="296"/>
-        <location filename="../host/ui/config_dialog.ui" line="566"/>
+        <location filename="../host/ui/config_dialog.ui" line="178"/>
+        <location filename="../host/ui/config_dialog.ui" line="448"/>
         <source>Address:</source>
         <translation>주소:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="585"/>
+        <location filename="../host/ui/config_dialog.ui" line="467"/>
         <source>Public Key:</source>
         <translation>공개 키:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="599"/>
+        <location filename="../host/ui/config_dialog.ui" line="481"/>
         <source>A router is required to connect to a computer if there is no direct connection (bypass NAT). Aspia does not provide a public router, but you can install your own. You can download the router on the &lt;a href=&quot;https://aspia.org&quot;&gt;official website&lt;/a&gt;.</source>
         <translation>직접 연결이 불가능한 경우(NAT 우회) 컴퓨터에 연결하려면 라우터가 필요합니다. Aspia는 공용 라우터를 제공하지 않지만 직접 설치할 수 있습니다. 라우터는 &lt;a href=&quot;https://aspia.org&quot;&gt;공식 웹 사이트&lt;/a&gt;에서 다운로드할 수 있습니다.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="616"/>
-        <location filename="../host/ui/config_dialog.ui" line="727"/>
+        <location filename="../host/ui/config_dialog.ui" line="568"/>
+        <source>If the update server is not specified, the official one is used. Any other server must be a mirror of the official updates.</source>
+        <translation>업데이트 서버를 지정하지 않으면 공식 서버가 사용됩니다. 다른 서버는 반드시 공식 업데이트의 미러여야 합니다.</translation>
+    </message>
+    <message>
+        <location filename="../host/ui/config_dialog.ui" line="620"/>
+        <source>Update settings are managed by the router.</source>
+        <translation>업데이트 설정은 라우터에서 관리합니다.</translation>
+    </message>
+    <message>
+        <location filename="../host/ui/config_dialog.ui" line="631"/>
+        <location filename="../host/ui/config_dialog.ui" line="742"/>
         <source>Users</source>
         <translation>사용자</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="630"/>
+        <location filename="../host/ui/config_dialog.ui" line="645"/>
         <source>Add new user</source>
         <translation>새 사용자 추가</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="656"/>
+        <location filename="../host/ui/config_dialog.ui" line="671"/>
         <source>Edit user</source>
         <translation>사용자 편집</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="682"/>
+        <location filename="../host/ui/config_dialog.ui" line="697"/>
         <source>Delete user</source>
         <translation>사용자 삭제</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="750"/>
+        <location filename="../host/ui/config_dialog.ui" line="765"/>
         <source>Add</source>
         <translation>추가</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="759"/>
+        <location filename="../host/ui/config_dialog.ui" line="774"/>
         <source>Modify</source>
         <translation>수정</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="768"/>
+        <location filename="../host/ui/config_dialog.ui" line="783"/>
         <source>Delete</source>
         <translation>삭제</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="141"/>
+        <location filename="../host/ui/config_dialog.cc" line="138"/>
         <source>Installer</source>
         <translation>설치 프로그램</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="143"/>
+        <location filename="../host/ui/config_dialog.cc" line="140"/>
         <source>Quick Support</source>
         <translation>빠른 지원</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="150"/>
+        <location filename="../host/ui/config_dialog.cc" line="303"/>
         <source>Once a day</source>
         <translation>하루에 한 번</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="151"/>
+        <location filename="../host/ui/config_dialog.cc" line="304"/>
         <source>Once a week</source>
         <translation>일주일에 한 번</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="152"/>
+        <location filename="../host/ui/config_dialog.cc" line="305"/>
         <source>Once a month</source>
         <translation>한 달에 한 번</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="154"/>
+        <location filename="../host/ui/config_dialog.cc" line="307"/>
         <source>Stable</source>
         <translation>안정 버전</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="155"/>
+        <location filename="../host/ui/config_dialog.cc" line="308"/>
         <source>Beta</source>
         <translation>베타 버전</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="156"/>
+        <location filename="../host/ui/config_dialog.cc" line="309"/>
         <source>Alpha</source>
         <translation>알파 버전</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="199"/>
+        <location filename="../host/ui/config_dialog.cc" line="148"/>
         <source>Default</source>
         <translation>기본값</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="233"/>
+        <location filename="../host/ui/config_dialog.cc" line="182"/>
         <source>No proxy</source>
         <translation>프록시 서버 없음</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="270"/>
+        <location filename="../host/ui/config_dialog.cc" line="219"/>
         <source>On reboot</source>
         <translation>다시 시작할 때</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="271"/>
+        <location filename="../host/ui/config_dialog.cc" line="220"/>
         <source>Every 5 minutes</source>
         <translation>5분마다</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="272"/>
+        <location filename="../host/ui/config_dialog.cc" line="221"/>
         <source>Every 30 minutes</source>
         <translation>30분마다</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="273"/>
+        <location filename="../host/ui/config_dialog.cc" line="222"/>
         <source>Every 1 hour</source>
         <translation>1시간마다</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="274"/>
+        <location filename="../host/ui/config_dialog.cc" line="223"/>
         <source>Every 6 hours</source>
         <translation>6시간마다</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="275"/>
+        <location filename="../host/ui/config_dialog.cc" line="224"/>
         <source>Every 12 hours</source>
         <translation>12시간마다</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="283"/>
+        <location filename="../host/ui/config_dialog.cc" line="232"/>
         <source>Letters and digits</source>
         <translation>영문자와 숫자</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="286"/>
+        <location filename="../host/ui/config_dialog.cc" line="235"/>
         <source>Letters</source>
         <translation>영문자</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="288"/>
+        <location filename="../host/ui/config_dialog.cc" line="237"/>
         <source>Digits</source>
         <translation>숫자</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="305"/>
+        <location filename="../host/ui/config_dialog.cc" line="254"/>
         <source>Never</source>
         <translation>안 함</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="306"/>
+        <location filename="../host/ui/config_dialog.cc" line="255"/>
         <source>15 seconds</source>
         <translation>15초</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="307"/>
+        <location filename="../host/ui/config_dialog.cc" line="256"/>
         <source>30 seconds</source>
         <translation>30초</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="308"/>
+        <location filename="../host/ui/config_dialog.cc" line="257"/>
         <source>45 seconds</source>
         <translation>45초</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="309"/>
+        <location filename="../host/ui/config_dialog.cc" line="258"/>
         <source>60 seconds</source>
         <translation>60초</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="317"/>
+        <location filename="../host/ui/config_dialog.cc" line="266"/>
         <source>Accept connection</source>
         <translation>연결 수락</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="318"/>
+        <location filename="../host/ui/config_dialog.cc" line="267"/>
         <source>Reject connection</source>
         <translation>연결 거부</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="518"/>
+        <location filename="../host/ui/config_dialog.cc" line="508"/>
         <source>Are you sure you want to delete user &quot;%1&quot;?</source>
         <translation>&quot;%1&quot; 사용자를 삭제하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="546"/>
-        <location filename="../host/ui/config_dialog.cc" line="580"/>
+        <location filename="../host/ui/config_dialog.cc" line="536"/>
+        <location filename="../host/ui/config_dialog.cc" line="570"/>
         <source>An error occurred while processing the password.</source>
         <translation>암호를 처리하는 동안 오류가 발생했습니다.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="563"/>
+        <location filename="../host/ui/config_dialog.cc" line="553"/>
         <source>Settings storage is unavailable.</source>
         <translation>설정 저장소를 사용할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="197"/>
-        <location filename="../host/ui/config_dialog.cc" line="594"/>
+        <location filename="../host/ui/config_dialog.ui" line="79"/>
+        <location filename="../host/ui/config_dialog.cc" line="584"/>
         <source>Import</source>
         <translation>가져오기</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="594"/>
-        <location filename="../host/ui/config_dialog.cc" line="611"/>
+        <location filename="../host/ui/config_dialog.cc" line="584"/>
+        <location filename="../host/ui/config_dialog.cc" line="601"/>
         <source>JSON-files (*.json)</source>
         <translation>JSON 파일 (*.json)</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="204"/>
-        <location filename="../host/ui/config_dialog.cc" line="611"/>
-        <location filename="../host/ui/config_dialog.cc" line="636"/>
-        <location filename="../host/ui/config_dialog.cc" line="671"/>
+        <location filename="../host/ui/config_dialog.ui" line="86"/>
+        <location filename="../host/ui/config_dialog.cc" line="601"/>
+        <location filename="../host/ui/config_dialog.cc" line="626"/>
+        <location filename="../host/ui/config_dialog.cc" line="661"/>
         <source>Export</source>
         <translation>내보내기</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="636"/>
+        <location filename="../host/ui/config_dialog.cc" line="626"/>
         <source>MSI-files (*.msi)</source>
         <translation>MSI 파일 (*.msi)</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="646"/>
+        <location filename="../host/ui/config_dialog.cc" line="636"/>
         <source>The installer was successfully exported.</source>
         <translation>설치 프로그램을 성공적으로 내보냈습니다.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="650"/>
+        <location filename="../host/ui/config_dialog.cc" line="640"/>
         <source>The installed host package was not found.</source>
         <translation>설치된 호스트 패키지를 찾을 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="654"/>
+        <location filename="../host/ui/config_dialog.cc" line="644"/>
         <source>The installed version of the host does not support exporting the installer.</source>
         <translation>설치된 호스트 버전은 설치 프로그램 내보내기를 지원하지 않습니다.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="658"/>
+        <location filename="../host/ui/config_dialog.cc" line="648"/>
         <source>Unable to export the installer.</source>
         <translation>설치 프로그램을 내보낼 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="671"/>
+        <location filename="../host/ui/config_dialog.cc" line="661"/>
         <source>Executable files (*.exe)</source>
         <translation>실행 파일 (*.exe)</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="681"/>
+        <location filename="../host/ui/config_dialog.cc" line="671"/>
         <source>The portable version was successfully exported.</source>
         <translation>포터블 버전을 성공적으로 내보냈습니다.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="685"/>
+        <location filename="../host/ui/config_dialog.cc" line="675"/>
         <source>The portable version works only through a router. Set up the connection to the router and save the settings.</source>
         <translation>포터블 버전은 라우터를 통해서만 작동합니다. 라우터 연결을 설정하고 설정을 저장하십시오.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="689"/>
+        <location filename="../host/ui/config_dialog.cc" line="679"/>
         <source>Unable to export the portable version.</source>
         <translation>포터블 버전을 내보낼 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="710"/>
+        <location filename="../host/ui/config_dialog.cc" line="700"/>
         <source>The configuration can not be written. Make sure that you have sufficient rights to write.</source>
         <translation>구성을 저장할 수 없습니다. 쓰기 권한이 충분한지 확인하십시오.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="726"/>
+        <location filename="../host/ui/config_dialog.cc" line="715"/>
         <source>An invalid update server address was entered.</source>
         <translation>잘못된 업데이트 서버 주소를 입력했습니다.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="734"/>
-        <source>Enter the update server address.</source>
-        <translation>업데이트 서버 주소를 입력하십시오.</translation>
-    </message>
-    <message>
-        <location filename="../host/ui/config_dialog.cc" line="746"/>
-        <source>An invalid public key was entered.</source>
-        <translation>잘못된 공개 키를 입력했습니다.</translation>
-    </message>
-    <message>
-        <location filename="../host/ui/config_dialog.cc" line="765"/>
+        <location filename="../host/ui/config_dialog.cc" line="735"/>
         <source>Incorrect proxy address entered.</source>
         <translation>잘못된 프록시 서버 주소를 입력했습니다.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="777"/>
+        <location filename="../host/ui/config_dialog.cc" line="747"/>
         <source>Incorrect router address entered.</source>
         <translation>잘못된 라우터 주소를 입력했습니다.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="787"/>
+        <location filename="../host/ui/config_dialog.cc" line="757"/>
         <source>Incorrect router public key entered.</source>
         <translation>잘못된 라우터 공개 키를 입력했습니다.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="960"/>
+        <location filename="../host/ui/config_dialog.cc" line="928"/>
         <source>Install</source>
         <translation>설치</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="965"/>
+        <location filename="../host/ui/config_dialog.cc" line="933"/>
         <source>Remove</source>
         <translation>제거</translation>
     </message>
@@ -3331,44 +3382,44 @@ Credentials replaced: %2</source>
         <translation>파일 목록을 가져오지 못했습니다: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="303"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="306"/>
         <source>Failed to create directory: %1</source>
         <translation>디렉터리를 만들지 못했습니다: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="315"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="318"/>
         <source>Failed to rename item: %1</source>
         <translation>항목 이름을 바꾸지 못했습니다: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="461"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="464"/>
         <source>%1 object(s) selected</source>
         <translation>개체 %1개 선택됨</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="489"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="492"/>
         <source>&amp;Send	F11</source>
         <translation>보내기(&amp;S)	F11</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="490"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="493"/>
         <source>&amp;Delete	Delete</source>
         <translation>삭제(&amp;D)	Delete</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="500"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="503"/>
         <source>&amp;Create Folder</source>
         <translation>폴더 만들기(&amp;C)</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="522"/>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="541"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="525"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="544"/>
         <source>Folder name can not be empty.</source>
         <translation>폴더 이름은 비워 둘 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="528"/>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="547"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="531"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="550"/>
         <source>Name contains invalid characters.</source>
         <translation>이름에 잘못된 문자가 포함되어 있습니다.</translation>
     </message>
@@ -3795,7 +3846,7 @@ Credentials replaced: %2</source>
         <translation>원격 컴퓨터</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_transfer_window.cc" line="358"/>
+        <location filename="../client/desktop/file_transfer/file_transfer_window.cc" line="359"/>
         <source>Session error: %1</source>
         <translation>세션 오류: %1</translation>
     </message>
@@ -3904,17 +3955,17 @@ Credentials replaced: %2</source>
 <context>
     <name>GuiApplication</name>
     <message>
-        <location filename="../base/gui_application.cc" line="811"/>
+        <location filename="../base/gui_application.cc" line="820"/>
         <source>Dark</source>
         <translation>어둡게</translation>
     </message>
     <message>
-        <location filename="../base/gui_application.cc" line="813"/>
+        <location filename="../base/gui_application.cc" line="822"/>
         <source>Light</source>
         <translation>밝게</translation>
     </message>
     <message>
-        <location filename="../base/gui_application.cc" line="814"/>
+        <location filename="../base/gui_application.cc" line="823"/>
         <source>Auto</source>
         <translation>자동</translation>
     </message>
@@ -3959,72 +4010,97 @@ Credentials replaced: %2</source>
 <context>
     <name>HostListModel</name>
     <message>
-        <location filename="../client/desktop/management/host_list_model.cc" line="232"/>
+        <location filename="../client/desktop/management/host_list_model.cc" line="236"/>
         <source>Host ID</source>
         <translation>호스트 ID</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/host_list_model.cc" line="235"/>
+        <location filename="../client/desktop/management/host_list_model.cc" line="239"/>
         <source>Display Name</source>
         <translation>표시 이름</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/host_list_model.cc" line="238"/>
+        <location filename="../client/desktop/management/host_list_model.cc" line="242"/>
         <source>Computer Name</source>
         <translation>컴퓨터 이름</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/host_list_model.cc" line="241"/>
+        <location filename="../client/desktop/management/host_list_model.cc" line="245"/>
         <source>Address</source>
         <translation>주소</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/host_list_model.cc" line="244"/>
+        <location filename="../client/desktop/management/host_list_model.cc" line="248"/>
         <source>Comment</source>
         <translation>메모</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/host_list_model.cc" line="247"/>
+        <location filename="../client/desktop/management/host_list_model.cc" line="251"/>
         <source>Space</source>
         <translation>스페이스</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/host_list_model.cc" line="250"/>
+        <location filename="../client/desktop/management/host_list_model.cc" line="254"/>
         <source>Operating System</source>
         <translation>운영 체제</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/host_list_model.cc" line="253"/>
+        <location filename="../client/desktop/management/host_list_model.cc" line="257"/>
         <source>Version</source>
         <translation>버전</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/host_list_model.cc" line="256"/>
+        <location filename="../client/desktop/management/host_list_model.cc" line="260"/>
+        <source>Update Channel</source>
+        <translation>업데이트 채널</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/host_list_model.cc" line="263"/>
         <source>Architecture</source>
         <translation>아키텍처</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/host_list_model.cc" line="259"/>
+        <location filename="../client/desktop/management/host_list_model.cc" line="266"/>
         <source>Last Connection</source>
         <translation>마지막 연결</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/host_list_model.cc" line="262"/>
+        <location filename="../client/desktop/management/host_list_model.cc" line="269"/>
         <source>Last Modify</source>
         <translation>마지막 수정</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/host_list_model.cc" line="265"/>
+        <location filename="../client/desktop/management/host_list_model.cc" line="272"/>
         <source>Status</source>
         <translation>상태</translation>
     </message>
     <message>
         <location filename="../client/desktop/management/host_list_model.cc" line="313"/>
+        <source>None</source>
+        <translation>없음</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/host_list_model.cc" line="315"/>
+        <source>Stable</source>
+        <translation>안정 버전</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/host_list_model.cc" line="317"/>
+        <source>Beta</source>
+        <translation>베타 버전</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/host_list_model.cc" line="319"/>
+        <source>Alpha</source>
+        <translation>알파 버전</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/host_list_model.cc" line="333"/>
         <source>Online</source>
         <translation>온라인</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/host_list_model.cc" line="313"/>
+        <location filename="../client/desktop/management/host_list_model.cc" line="333"/>
         <source>Offline</source>
         <translation>오프라인</translation>
     </message>
@@ -4339,11 +4415,6 @@ Credentials replaced: %2</source>
         <translation>그룹을 읽지 못했습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/local_group_dialog.cc" line="222"/>
-        <source>Local</source>
-        <translation>로컬</translation>
-    </message>
-    <message>
         <location filename="../client/desktop/management/local_group_dialog.cc" line="101"/>
         <source>Name cannot be empty.</source>
         <translation>이름은 비워 둘 수 없습니다.</translation>
@@ -4382,6 +4453,11 @@ Credentials replaced: %2</source>
         <location filename="../client/desktop/management/local_group_dialog.cc" line="169"/>
         <source>Unable to modify group</source>
         <translation>그룹을 수정할 수 없음</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/local_group_dialog.cc" line="222"/>
+        <source>Personal</source>
+        <translation>개인</translation>
     </message>
 </context>
 <context>
@@ -4528,11 +4604,6 @@ Credentials replaced: %2</source>
         <translation>호스트 추가</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/local_host_dialog.cc" line="322"/>
-        <source>Local</source>
-        <translation>로컬</translation>
-    </message>
-    <message>
         <location filename="../client/desktop/management/local_host_dialog.cc" line="152"/>
         <source>Name cannot be empty.</source>
         <translation>이름은 비워 둘 수 없습니다.</translation>
@@ -4600,6 +4671,11 @@ Credentials replaced: %2</source>
         <location filename="../client/desktop/management/local_host_dialog.cc" line="307"/>
         <source>Failed to read the list of groups.</source>
         <translation>그룹 목록을 읽지 못했습니다.</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/local_host_dialog.cc" line="322"/>
+        <source>Personal</source>
+        <translation>개인</translation>
     </message>
     <message>
         <location filename="../client/desktop/management/local_host_dialog.cc" line="339"/>
@@ -4816,16 +4892,6 @@ Credentials replaced: %2</source>
         <translation>가져온 라우터 호스트: %1</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="407"/>
-        <source>Local groups imported: %1</source>
-        <translation>가져온 로컬 그룹: %1</translation>
-    </message>
-    <message>
-        <location filename="../client/android/local_widget.cc" line="408"/>
-        <source>Local hosts imported: %1</source>
-        <translation>가져온 로컬 호스트: %1</translation>
-    </message>
-    <message>
         <location filename="../client/android/local_widget.cc" line="409"/>
         <source>Credentials imported: %1</source>
         <translation>가져온 자격 증명: %1</translation>
@@ -4896,6 +4962,16 @@ Credentials replaced: %2</source>
         <location filename="../client/android/local_widget.cc" line="404"/>
         <source>Router imported</source>
         <translation>라우터를 가져왔습니다</translation>
+    </message>
+    <message>
+        <location filename="../client/android/local_widget.cc" line="407"/>
+        <source>Personal groups imported: %1</source>
+        <translation>가져온 개인 그룹: %1</translation>
+    </message>
+    <message>
+        <location filename="../client/android/local_widget.cc" line="408"/>
+        <source>Personal hosts imported: %1</source>
+        <translation>가져온 개인 호스트: %1</translation>
     </message>
     <message>
         <location filename="../client/android/local_widget.cc" line="443"/>
@@ -5162,7 +5238,7 @@ Credentials replaced: %2</source>
     </message>
     <message>
         <location filename="../client/desktop/management_tab.ui" line="110"/>
-        <location filename="../client/desktop/management_tab.cc" line="2075"/>
+        <location filename="../client/desktop/management_tab.cc" line="2154"/>
         <source>Delete Host</source>
         <translation>호스트 삭제</translation>
     </message>
@@ -5250,6 +5326,7 @@ Credentials replaced: %2</source>
     </message>
     <message>
         <location filename="../client/desktop/management_tab.ui" line="320"/>
+        <location filename="../client/desktop/management_tab.ui" line="347"/>
         <source>Check for Updates</source>
         <translation>업데이트 확인</translation>
     </message>
@@ -5264,347 +5341,359 @@ Credentials replaced: %2</source>
         <translation>승인</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.ui" line="347"/>
+        <location filename="../client/desktop/management_tab.ui" line="356"/>
+        <source>Select Channels</source>
+        <translation>채널 선택</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management_tab.ui" line="365"/>
         <source>Save...</source>
         <translation>저장...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.ui" line="350"/>
+        <location filename="../client/desktop/management_tab.ui" line="368"/>
         <source>Ctrl+S</source>
         <translation>Ctrl+S</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.ui" line="359"/>
+        <location filename="../client/desktop/management_tab.ui" line="377"/>
         <source>Reload</source>
         <translation>다시 로드</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.ui" line="362"/>
+        <location filename="../client/desktop/management_tab.ui" line="380"/>
         <source>F5</source>
         <translation>F5</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.ui" line="371"/>
+        <location filename="../client/desktop/management_tab.ui" line="389"/>
         <source>Create Backup...</source>
         <translation>백업 만들기...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.ui" line="380"/>
+        <location filename="../client/desktop/management_tab.ui" line="398"/>
         <source>Restore from Backup...</source>
         <translation>백업에서 복원...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.ui" line="388"/>
+        <location filename="../client/desktop/management_tab.ui" line="406"/>
         <source>Auto-refresh Status</source>
         <translation>상태 자동 새로 고침</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1015"/>
-        <location filename="../client/desktop/management_tab.cc" line="1094"/>
-        <location filename="../client/desktop/management_tab.cc" line="2329"/>
+        <location filename="../client/desktop/management_tab.cc" line="1041"/>
+        <location filename="../client/desktop/management_tab.cc" line="1120"/>
+        <location filename="../client/desktop/management_tab.cc" line="2456"/>
         <source>Failed to retrieve host information from the local database.</source>
         <translation>로컬 데이터베이스에서 호스트 정보를 가져오지 못했습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1045"/>
+        <location filename="../client/desktop/management_tab.cc" line="1071"/>
         <source>(copy)</source>
         <translation>(복사본)</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1050"/>
+        <location filename="../client/desktop/management_tab.cc" line="1076"/>
         <source>Failed to add the host to the local database.</source>
         <translation>로컬 데이터베이스에 호스트를 추가하지 못했습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1112"/>
+        <location filename="../client/desktop/management_tab.cc" line="1138"/>
         <source>Are you sure you want to delete host &quot;%1&quot;?</source>
         <translation>&quot;%1&quot; 호스트를 삭제하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1143"/>
+        <location filename="../client/desktop/management_tab.cc" line="1169"/>
         <source>Unable to remove host</source>
         <translation>호스트를 제거할 수 없음</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1211"/>
-        <location filename="../client/desktop/management_tab.cc" line="1291"/>
-        <location filename="../client/desktop/management_tab.cc" line="1324"/>
-        <location filename="../client/desktop/management_tab.cc" line="1347"/>
+        <location filename="../client/desktop/management_tab.cc" line="1239"/>
+        <location filename="../client/desktop/management_tab.cc" line="1319"/>
+        <location filename="../client/desktop/management_tab.cc" line="1352"/>
+        <location filename="../client/desktop/management_tab.cc" line="1375"/>
         <source>Copy Row</source>
         <translation>행 복사</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1212"/>
-        <location filename="../client/desktop/management_tab.cc" line="1292"/>
-        <location filename="../client/desktop/management_tab.cc" line="1325"/>
-        <location filename="../client/desktop/management_tab.cc" line="1348"/>
+        <location filename="../client/desktop/management_tab.cc" line="1240"/>
+        <location filename="../client/desktop/management_tab.cc" line="1320"/>
+        <location filename="../client/desktop/management_tab.cc" line="1353"/>
+        <location filename="../client/desktop/management_tab.cc" line="1376"/>
         <source>Copy Value</source>
         <translation>값 복사</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1609"/>
+        <location filename="../client/desktop/management_tab.cc" line="1650"/>
         <source>Failed to delete the group.</source>
         <translation>그룹을 삭제하지 못했습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1647"/>
-        <location filename="../client/desktop/management_tab.cc" line="1703"/>
+        <location filename="../client/desktop/management_tab.cc" line="1688"/>
+        <location filename="../client/desktop/management_tab.cc" line="1744"/>
         <source>The database is not available.</source>
         <translation>데이터베이스를 사용할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1653"/>
+        <location filename="../client/desktop/management_tab.cc" line="1694"/>
         <source>Create Backup</source>
         <translation>백업 만들기</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1685"/>
+        <location filename="../client/desktop/management_tab.cc" line="1726"/>
         <source>Router exported</source>
         <translation>라우터를 내보냈습니다</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1790"/>
+        <location filename="../client/desktop/management_tab.cc" line="1729"/>
+        <source>Personal groups exported: %1</source>
+        <translation>내보낸 개인 그룹: %1</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management_tab.cc" line="1730"/>
+        <source>Personal hosts exported: %1</source>
+        <translation>내보낸 개인 호스트: %1</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management_tab.cc" line="1831"/>
         <source>Router imported</source>
         <translation>라우터를 가져왔습니다</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2324"/>
+        <location filename="../client/desktop/management_tab.cc" line="1834"/>
+        <source>Personal groups imported: %1</source>
+        <translation>가져온 개인 그룹: %1</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management_tab.cc" line="1835"/>
+        <source>Personal hosts imported: %1</source>
+        <translation>가져온 개인 호스트: %1</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management_tab.cc" line="2451"/>
         <source>The data of the host is damaged. Edit the host and enter it again.</source>
         <translation>호스트의 데이터가 손상되었습니다. 호스트를 편집하여 다시 입력하십시오.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2344"/>
+        <location filename="../client/desktop/management_tab.cc" line="2471"/>
         <source>The data of the router is damaged. Edit the router and enter it again.</source>
         <translation>라우터의 데이터가 손상되었습니다. 라우터를 편집하여 다시 입력하십시오.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2350"/>
+        <location filename="../client/desktop/management_tab.cc" line="2477"/>
         <source>The host is reached through a router, but no router is set. Add a router or enter the address of the host instead of its ID.</source>
         <translation>호스트에 라우터를 통해 연결하도록 되어 있지만 라우터가 설정되지 않았습니다. 라우터를 추가하거나 ID 대신 호스트 주소를 입력하십시오.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2357"/>
+        <location filename="../client/desktop/management_tab.cc" line="2484"/>
         <source>Failed to read the router.</source>
         <translation>라우터를 읽지 못했습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2363"/>
+        <location filename="../client/desktop/management_tab.cc" line="2490"/>
         <source>The router is turned off. Turn it on in the router settings to connect to this host.</source>
         <translation>라우터가 꺼져 있습니다. 이 호스트에 연결하려면 라우터 설정에서 라우터를 켜십시오.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1678"/>
+        <location filename="../client/desktop/management_tab.cc" line="1719"/>
         <source>Failed to create the backup.</source>
         <translation>백업을 만들지 못했습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1709"/>
-        <location filename="../client/desktop/management_tab.cc" line="1744"/>
+        <location filename="../client/desktop/management_tab.cc" line="1750"/>
+        <location filename="../client/desktop/management_tab.cc" line="1785"/>
         <source>Restore from Backup</source>
         <translation>백업에서 복원</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1726"/>
+        <location filename="../client/desktop/management_tab.cc" line="1767"/>
         <source>Everything stored now is deleted and replaced with what the backup holds. Continue?</source>
         <translation>현재 저장된 모든 내용이 삭제되고 백업에 있는 내용으로 바뀝니다. 계속하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1746"/>
+        <location filename="../client/desktop/management_tab.cc" line="1787"/>
         <source>The backup was made on another installation. Enter the master password used there.</source>
         <translation>백업이 다른 설치본에서 만들어졌습니다. 해당 설치본의 마스터 암호를 입력하십시오.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1771"/>
+        <location filename="../client/desktop/management_tab.cc" line="1812"/>
         <source>The backup carries no data, so nothing was changed.</source>
         <translation>백업에 데이터가 없으므로 아무것도 변경되지 않았습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1779"/>
+        <location filename="../client/desktop/management_tab.cc" line="1820"/>
         <source>The file is not a valid backup.</source>
         <translation>파일이 올바른 백업이 아닙니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1783"/>
+        <location filename="../client/desktop/management_tab.cc" line="1824"/>
         <source>Failed to restore from the backup.</source>
         <translation>백업에서 복원하지 못했습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1654"/>
-        <location filename="../client/desktop/management_tab.cc" line="1710"/>
+        <location filename="../client/desktop/management_tab.cc" line="1695"/>
+        <location filename="../client/desktop/management_tab.cc" line="1751"/>
         <source>Aspia Backup (*.aspia-backup);;All files (*)</source>
         <translation>Aspia 백업 (*.aspia-backup);;모든 파일 (*)</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1670"/>
+        <location filename="../client/desktop/management_tab.cc" line="1711"/>
         <source>Unable to write the file.</source>
         <translation>파일을 쓸 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1775"/>
+        <location filename="../client/desktop/management_tab.cc" line="1816"/>
         <source>Unable to read the file.</source>
         <translation>파일을 읽을 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="847"/>
+        <location filename="../client/desktop/management_tab.cc" line="873"/>
         <source>The &quot;%1&quot; session type is not available for Quick Support.</source>
         <translation>&quot;%1&quot; 세션 유형은 빠른 지원에서 사용할 수 없습니다.</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management_tab.cc" line="1114"/>
+        <location filename="../client/desktop/management_tab.cc" line="1140"/>
         <source>Are you sure you want to delete %n hosts?</source>
         <translation>
             <numerusform>호스트 %n개를 삭제하시겠습니까?</numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management_tab.cc" line="1145"/>
+        <location filename="../client/desktop/management_tab.cc" line="1171"/>
         <source>Failed to delete %n of the selected hosts.</source>
         <translation>
             <numerusform>선택한 호스트 중 %n개를 삭제하지 못했습니다.</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1474"/>
+        <location filename="../client/desktop/management_tab.cc" line="1515"/>
         <source>Are you sure you want to delete space &quot;%1&quot;?</source>
         <translation>&quot;%1&quot; 스페이스를 삭제하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1494"/>
+        <location filename="../client/desktop/management_tab.cc" line="1535"/>
         <source>Failed to delete the space.</source>
         <translation>스페이스를 삭제하지 못했습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1591"/>
+        <location filename="../client/desktop/management_tab.cc" line="1632"/>
         <source>Are you sure you want to delete the group &quot;%1&quot;? Hosts assigned to this group or its subgroups will be moved to the space root.</source>
         <translation>&quot;%1&quot; 그룹을 삭제하시겠습니까? 이 그룹 또는 하위 그룹에 할당된 호스트는 스페이스 루트로 이동됩니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1674"/>
+        <location filename="../client/desktop/management_tab.cc" line="1715"/>
         <source>Some records of the database are damaged. Fix or delete them and try again.</source>
         <translation>데이터베이스의 일부 레코드가 손상되었습니다. 해당 레코드를 수정하거나 삭제한 후 다시 시도하십시오.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1682"/>
+        <location filename="../client/desktop/management_tab.cc" line="1723"/>
         <source>Export completed successfully.</source>
         <translation>내보내기가 완료되었습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1687"/>
+        <location filename="../client/desktop/management_tab.cc" line="1728"/>
         <source>Router hosts exported: %1</source>
         <translation>내보낸 라우터 호스트: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1688"/>
-        <source>Local groups exported: %1</source>
-        <translation>내보낸 로컬 그룹: %1</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/management_tab.cc" line="1689"/>
-        <source>Local hosts exported: %1</source>
-        <translation>내보낸 로컬 호스트: %1</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/management_tab.cc" line="1690"/>
+        <location filename="../client/desktop/management_tab.cc" line="1731"/>
         <source>Credentials exported: %1</source>
         <translation>내보낸 자격 증명: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1691"/>
+        <location filename="../client/desktop/management_tab.cc" line="1732"/>
         <source>Profiles exported: %1</source>
         <translation>내보낸 프로필: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1723"/>
+        <location filename="../client/desktop/management_tab.cc" line="1764"/>
         <source>Everything stored now is deleted and replaced with what the backup holds. The synchronized data on the router and on the other devices of the account saved in the backup will be replaced as well. Continue?</source>
         <translation>현재 저장된 모든 내용이 삭제되고 백업에 있는 내용으로 바뀝니다. 라우터와, 백업에 저장된 계정의 다른 장치에 있는 동기화된 데이터도 바뀝니다. 계속하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1763"/>
+        <location filename="../client/desktop/management_tab.cc" line="1804"/>
         <source>Unable to decrypt the file with the specified password.</source>
         <translation>지정한 암호로 파일의 암호를 해독할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1767"/>
+        <location filename="../client/desktop/management_tab.cc" line="1808"/>
         <source>Unsupported file format version.</source>
         <translation>지원되지 않는 파일 형식 버전입니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1787"/>
+        <location filename="../client/desktop/management_tab.cc" line="1828"/>
         <source>Import completed successfully.</source>
         <translation>가져오기가 완료되었습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1792"/>
+        <location filename="../client/desktop/management_tab.cc" line="1833"/>
         <source>Router hosts imported: %1</source>
         <translation>가져온 라우터 호스트: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1793"/>
-        <source>Local groups imported: %1</source>
-        <translation>가져온 로컬 그룹: %1</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/management_tab.cc" line="1794"/>
-        <source>Local hosts imported: %1</source>
-        <translation>가져온 로컬 호스트: %1</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/management_tab.cc" line="1795"/>
+        <location filename="../client/desktop/management_tab.cc" line="1836"/>
         <source>Credentials imported: %1</source>
         <translation>가져온 자격 증명: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1796"/>
+        <location filename="../client/desktop/management_tab.cc" line="1837"/>
         <source>Profiles imported: %1</source>
         <translation>가져온 프로필: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1848"/>
+        <location filename="../client/desktop/management_tab.cc" line="1889"/>
         <source>Are you sure you want to disconnect host &quot;%1&quot;?</source>
         <translation>&quot;%1&quot; 호스트의 연결을 끊으시겠습니까?</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management_tab.cc" line="1850"/>
+        <location filename="../client/desktop/management_tab.cc" line="1891"/>
         <source>Are you sure you want to disconnect %n hosts?</source>
         <translation>
             <numerusform>호스트 %n개의 연결을 끊으시겠습니까?</numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management_tab.cc" line="1861"/>
+        <location filename="../client/desktop/management_tab.cc" line="1902"/>
         <source>Failed to disconnect %n of the selected hosts.</source>
         <translation>
             <numerusform>선택한 호스트 중 %n개의 연결을 끊지 못했습니다.</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1883"/>
+        <location filename="../client/desktop/management_tab.cc" line="1924"/>
         <source>Deleting a host will result in all its configuration for connecting to the router being deleted, and the application will be uninstalled on the host. This operation is irreversible. Are you sure you want to do this?</source>
         <translation>호스트를 삭제하면 라우터 연결에 대한 모든 구성이 삭제되고 호스트에서 응용 프로그램이 제거됩니다. 이 작업은 되돌릴 수 없습니다. 정말로 계속하시겠습니까?</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management_tab.cc" line="1888"/>
+        <location filename="../client/desktop/management_tab.cc" line="1929"/>
         <source>%n hosts will be deleted.</source>
         <translation>
             <numerusform>호스트 %n개가 삭제됩니다.</numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management_tab.cc" line="1899"/>
+        <location filename="../client/desktop/management_tab.cc" line="1940"/>
         <source>Failed to remove %n of the selected hosts.</source>
         <translation>
             <numerusform>선택한 호스트 중 %n개를 삭제하지 못했습니다.</numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management_tab.cc" line="1923"/>
+        <location filename="../client/desktop/management_tab.cc" line="1964"/>
         <source>Failed to check for updates on %n of the selected hosts.</source>
         <translation>
             <numerusform>선택한 호스트 중 %n개에서 업데이트를 확인하지 못했습니다.</numerusform>
         </translation>
     </message>
+    <message numerus="yes">
+        <location filename="../client/desktop/management_tab.cc" line="1988"/>
+        <source>Failed to change the update channel of %n of the selected hosts.</source>
+        <translation>
+            <numerusform>선택한 호스트 중 %n개의 업데이트 채널을 변경하지 못했습니다.</numerusform>
+        </translation>
+    </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2025"/>
+        <location filename="../client/desktop/management_tab.cc" line="2104"/>
         <source>The key of router %1 does not match the key saved at the first connection.
 
 This happens when the router is reinstalled or its keys are recreated. Otherwise someone may be impersonating the router to intercept the connection and your password.
@@ -5617,22 +5706,47 @@ Replace the saved key and connect?</source>
 저장된 키를 바꾸고 연결하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2039"/>
+        <location filename="../client/desktop/management_tab.cc" line="2118"/>
         <source>Failed to save the router.</source>
         <translation>라우터를 저장하지 못했습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2134"/>
+        <location filename="../client/desktop/management_tab.cc" line="2215"/>
         <source>Delete Hosts</source>
         <translation>호스트 삭제</translation>
     </message>
     <message>
+        <location filename="../client/desktop/management_tab.cc" line="2364"/>
+        <source>Update Channel</source>
+        <translation>업데이트 채널</translation>
+    </message>
+    <message>
         <location filename="../client/desktop/management_tab.cc" line="2370"/>
+        <source>Stable</source>
+        <translation>안정 버전</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management_tab.cc" line="2371"/>
+        <source>Beta</source>
+        <translation>베타 버전</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management_tab.cc" line="2372"/>
+        <source>Alpha</source>
+        <translation>알파 버전</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management_tab.cc" line="2373"/>
+        <source>No Automatic Updates</source>
+        <translation>자동 업데이트 없음</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management_tab.cc" line="2497"/>
         <source>The host has an invalid host ID.</source>
         <translation>호스트의 호스트 ID가 잘못되었습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2379"/>
+        <location filename="../client/desktop/management_tab.cc" line="2506"/>
         <source>The host has an incorrect address.</source>
         <translation>호스트의 주소가 잘못되었습니다.</translation>
     </message>
@@ -5842,7 +5956,7 @@ Replace the saved key and connect?</source>
 <context>
     <name>NetworkWorker</name>
     <message>
-        <location filename="../client/workers/network_worker.cc" line="401"/>
+        <location filename="../client/workers/network_worker.cc" line="402"/>
         <source>Failed to connect to the relay server</source>
         <translation>릴레이 서버에 연결하지 못했습니다</translation>
     </message>
@@ -6098,39 +6212,65 @@ Replace the saved key and connect?</source>
 <context>
     <name>PermissionsWidget</name>
     <message>
-        <location filename="../host/android/permissions_widget.cc" line="59"/>
+        <location filename="../host/android/permissions_widget.cc" line="63"/>
         <source>The following permissions are required for the app to work. Grant them in the system settings.</source>
         <translation>응용 프로그램이 작동하려면 다음 권한이 필요합니다. 시스템 설정에서 허용하십시오.</translation>
     </message>
     <message>
-        <location filename="../host/android/permissions_widget.cc" line="72"/>
+        <location filename="../host/android/permissions_widget.cc" line="76"/>
+        <location filename="../host/android/permissions_widget.cc" line="241"/>
         <source>Accessibility service</source>
         <translation>접근성 서비스</translation>
     </message>
     <message>
-        <location filename="../host/android/permissions_widget.cc" line="73"/>
+        <location filename="../host/android/permissions_widget.cc" line="77"/>
         <source>Display over other apps</source>
         <translation>다른 앱 위에 표시</translation>
     </message>
     <message>
-        <location filename="../host/android/permissions_widget.cc" line="74"/>
+        <location filename="../host/android/permissions_widget.cc" line="78"/>
         <source>Notifications</source>
         <translation>알림</translation>
     </message>
     <message>
-        <location filename="../host/android/permissions_widget.cc" line="86"/>
+        <location filename="../host/android/permissions_widget.cc" line="90"/>
         <source>Open</source>
         <translation>열기</translation>
     </message>
     <message>
-        <location filename="../host/android/permissions_widget.cc" line="87"/>
+        <location filename="../host/android/permissions_widget.cc" line="91"/>
         <source>Granted</source>
         <translation>허용됨</translation>
     </message>
     <message>
-        <location filename="../host/android/permissions_widget.cc" line="103"/>
+        <location filename="../host/android/permissions_widget.cc" line="110"/>
         <source>The service is turned on, but Android has stopped it. Turn it off and on again.</source>
         <translation>서비스가 켜져 있지만 Android에서 서비스를 중지했습니다. 서비스를 껐다가 다시 켜십시오.</translation>
+    </message>
+    <message>
+        <location filename="../host/android/permissions_widget.cc" line="181"/>
+        <source>Aspia Host uses the AccessibilityService API of Android so that the user you allow to connect can control this device. During a session, the application performs the taps, gestures, key presses and text input sent by that user.</source>
+        <translation>Aspia 호스트는 귀하가 연결을 허용한 사용자가 이 장치를 제어할 수 있도록 Android의 AccessibilityService API를 사용합니다. 세션 중에 응용 프로그램은 해당 사용자가 보낸 탭, 제스처, 키 입력 및 텍스트 입력을 수행합니다.</translation>
+    </message>
+    <message>
+        <location filename="../host/android/permissions_widget.cc" line="184"/>
+        <source>The service is also used to show the menu of Aspia Host over other applications.</source>
+        <translation>이 서비스는 다른 응용 프로그램 위에 Aspia 호스트의 메뉴를 표시하는 데에도 사용됩니다.</translation>
+    </message>
+    <message>
+        <location filename="../host/android/permissions_widget.cc" line="185"/>
+        <source>The service is not used to collect or store the contents of other applications. You can turn it off at any time in the settings of Android.</source>
+        <translation>이 서비스는 다른 응용 프로그램의 내용을 수집하거나 저장하는 데 사용되지 않습니다. Android 설정에서 언제든지 끌 수 있습니다.</translation>
+    </message>
+    <message>
+        <location filename="../host/android/permissions_widget.cc" line="199"/>
+        <source>Decline</source>
+        <translation>거부</translation>
+    </message>
+    <message>
+        <location filename="../host/android/permissions_widget.cc" line="200"/>
+        <source>Agree</source>
+        <translation>동의</translation>
     </message>
 </context>
 <context>
@@ -6254,69 +6394,74 @@ Replace the saved key and connect?</source>
     </message>
     <message>
         <location filename="../client/android/profile_editor.cc" line="78"/>
+        <source>Some settings have no effect if Aspia Host or the operating system it runs on does not support them.</source>
+        <translation>Aspia 호스트 또는 호스트가 실행되는 운영 체제에서 지원하지 않는 설정은 적용되지 않습니다.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/profile_editor.cc" line="82"/>
         <source>Save</source>
         <translation>저장</translation>
     </message>
     <message>
-        <location filename="../client/android/profile_editor.cc" line="80"/>
-        <location filename="../client/android/profile_editor.cc" line="325"/>
+        <location filename="../client/android/profile_editor.cc" line="84"/>
+        <location filename="../client/android/profile_editor.cc" line="332"/>
         <source>Delete</source>
         <translation>삭제</translation>
     </message>
     <message>
-        <location filename="../client/android/profile_editor.cc" line="92"/>
+        <location filename="../client/android/profile_editor.cc" line="96"/>
         <source>Remote Desktop</source>
         <translation>원격 데스크톱</translation>
     </message>
     <message>
-        <location filename="../client/android/profile_editor.cc" line="104"/>
+        <location filename="../client/android/profile_editor.cc" line="108"/>
         <source>UDP Connections</source>
         <translation>UDP 연결</translation>
     </message>
     <message>
-        <location filename="../client/android/profile_editor.cc" line="195"/>
+        <location filename="../client/android/profile_editor.cc" line="202"/>
         <source>The profile is damaged. Fix or delete it.</source>
         <translation>프로필이 손상되었습니다. 수정하거나 삭제하십시오.</translation>
     </message>
     <message>
-        <location filename="../client/android/profile_editor.cc" line="235"/>
+        <location filename="../client/android/profile_editor.cc" line="242"/>
         <source>Name cannot be empty.</source>
         <translation>이름은 비워 둘 수 없습니다.</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/android/profile_editor.cc" line="242"/>
+        <location filename="../client/android/profile_editor.cc" line="249"/>
         <source>Too long name. The maximum length of the name is %n characters.</source>
         <translation>
             <numerusform>이름이 너무 깁니다. 이름의 최대 길이는 %n자입니다.</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="../client/android/profile_editor.cc" line="252"/>
+        <location filename="../client/android/profile_editor.cc" line="259"/>
         <source>Default</source>
         <translation>기본값</translation>
     </message>
     <message>
-        <location filename="../client/android/profile_editor.cc" line="264"/>
+        <location filename="../client/android/profile_editor.cc" line="271"/>
         <source>A profile with this name already exists.</source>
         <translation>같은 이름의 프로필이 이미 있습니다.</translation>
     </message>
     <message>
-        <location filename="../client/android/profile_editor.cc" line="313"/>
+        <location filename="../client/android/profile_editor.cc" line="320"/>
         <source>Failed to save the profile.</source>
         <translation>프로필을 저장하지 못했습니다.</translation>
     </message>
     <message>
-        <location filename="../client/android/profile_editor.cc" line="324"/>
+        <location filename="../client/android/profile_editor.cc" line="331"/>
         <source>Delete Profile</source>
         <translation>프로필 삭제</translation>
     </message>
     <message>
-        <location filename="../client/android/profile_editor.cc" line="325"/>
+        <location filename="../client/android/profile_editor.cc" line="332"/>
         <source>Delete the profile &quot;%1&quot;?</source>
         <translation>&quot;%1&quot; 프로필을 삭제하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../client/android/profile_editor.cc" line="332"/>
+        <location filename="../client/android/profile_editor.cc" line="339"/>
         <source>Failed to delete the profile.</source>
         <translation>프로필을 삭제하지 못했습니다.</translation>
     </message>
@@ -6439,126 +6584,131 @@ Replace the saved key and connect?</source>
         <translation>UPnP 프로토콜 허용</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.ui" line="332"/>
+        <location filename="../client/desktop/profiles_tab.ui" line="341"/>
+        <source>Some settings have no effect if Aspia Host or the operating system it runs on does not support them.</source>
+        <translation>Aspia 호스트 또는 호스트가 실행되는 운영 체제에서 지원하지 않는 설정은 적용되지 않습니다.</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/profiles_tab.ui" line="357"/>
         <source>Add Profile...</source>
         <translation>프로필 추가...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.ui" line="341"/>
+        <location filename="../client/desktop/profiles_tab.ui" line="366"/>
         <source>Rename Profile...</source>
         <translation>프로필 이름 바꾸기...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.ui" line="350"/>
+        <location filename="../client/desktop/profiles_tab.ui" line="375"/>
         <source>Delete Profile</source>
         <translation>프로필 삭제</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="97"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="102"/>
         <source>None</source>
         <translation>없음</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="102"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="107"/>
         <source>Automatic</source>
         <translation>자동</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="103"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="108"/>
         <source>Low</source>
         <translation>낮음</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="104"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="109"/>
         <source>Medium</source>
         <translation>보통</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="105"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="110"/>
         <source>High</source>
         <translation>높음</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="188"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="193"/>
         <source>Add Profile</source>
         <translation>프로필 추가</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="198"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="203"/>
         <source>Unable to add profile.</source>
         <translation>프로필을 추가할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="220"/>
-        <location filename="../client/desktop/profiles_tab.cc" line="231"/>
-        <location filename="../client/desktop/profiles_tab.cc" line="389"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="225"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="236"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="394"/>
         <source>Failed to read the profile.</source>
         <translation>프로필을 읽지 못했습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="224"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="229"/>
         <source>Rename Profile</source>
         <translation>프로필 이름 바꾸기</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="239"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="244"/>
         <source>Unable to rename profile.</source>
         <translation>프로필 이름을 바꿀 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="257"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="262"/>
         <source>Are you sure you want to delete profile &quot;%1&quot;?</source>
         <translation>&quot;%1&quot; 프로필을 삭제하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="265"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="270"/>
         <source>Unable to delete profile.</source>
         <translation>프로필을 삭제할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="307"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="312"/>
         <source>Choose path</source>
         <translation>경로 선택</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="326"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="331"/>
         <source>Failed to read the list of profiles.</source>
         <translation>프로필 목록을 읽지 못했습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="337"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="342"/>
         <source>Default</source>
         <translation>기본값</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="387"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="392"/>
         <source>The profile is damaged. Fix or delete it.</source>
         <translation>프로필이 손상되었습니다. 수정하거나 삭제하십시오.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="489"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="494"/>
         <source>Name:</source>
         <translation>이름:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="500"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="505"/>
         <source>Name cannot be empty.</source>
         <translation>이름은 비워 둘 수 없습니다.</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/profiles_tab.cc" line="507"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="512"/>
         <source>Too long name. The maximum length of the name is %n characters.</source>
         <translation>
             <numerusform>이름이 너무 깁니다. 이름의 최대 길이는 %n자입니다.</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="525"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="530"/>
         <source>A profile with this name already exists.</source>
         <translation>같은 이름의 프로필이 이미 있습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="556"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="561"/>
         <source>Unable to save profile.</source>
         <translation>프로필을 저장할 수 없습니다.</translation>
     </message>
@@ -6628,6 +6778,19 @@ Replace the saved key and connect?</source>
     </message>
 </context>
 <context>
+    <name>QGnomeTheme</name>
+    <message>
+        <location filename="../base/gui_application.cc" line="115"/>
+        <source>&amp;OK</source>
+        <translation>OK(&amp;O)</translation>
+    </message>
+    <message>
+        <location filename="../base/gui_application.cc" line="116"/>
+        <source>&amp;Cancel</source>
+        <translation>취소(&amp;C)</translation>
+    </message>
+</context>
+<context>
     <name>QGuiApplication</name>
     <message>
         <location filename="../base/gui_application.cc" line="84"/>
@@ -6688,6 +6851,19 @@ Replace the saved key and connect?</source>
     </message>
 </context>
 <context>
+    <name>QPlatformTheme</name>
+    <message>
+        <location filename="../base/gui_application.cc" line="113"/>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <location filename="../base/gui_application.cc" line="114"/>
+        <source>Cancel</source>
+        <translation>취소</translation>
+    </message>
+</context>
+<context>
     <name>QWidgetTextControl</name>
     <message>
         <location filename="../base/gui_application.cc" line="97"/>
@@ -6738,17 +6914,17 @@ Replace the saved key and connect?</source>
         <translation>빠른 연결</translation>
     </message>
     <message>
-        <location filename="../client/desktop/quick_connect_dialog.cc" line="66"/>
+        <location filename="../client/desktop/quick_connect_dialog.cc" line="67"/>
         <source>Host name, IP address or ID</source>
         <translation>호스트 이름, IP 주소 또는 ID</translation>
     </message>
     <message>
-        <location filename="../client/desktop/quick_connect_dialog.cc" line="61"/>
+        <location filename="../client/desktop/quick_connect_dialog.cc" line="62"/>
         <source>Connect</source>
         <translation>연결</translation>
     </message>
     <message>
-        <location filename="../client/desktop/quick_connect_dialog.cc" line="118"/>
+        <location filename="../client/desktop/quick_connect_dialog.cc" line="119"/>
         <source>An invalid host address was entered.</source>
         <translation>잘못된 호스트 주소를 입력했습니다.</translation>
     </message>
@@ -7045,85 +7221,85 @@ Replace the saved key and connect?</source>
 <context>
     <name>RouterController</name>
     <message>
-        <location filename="../client/router/router_controller.cc" line="173"/>
+        <location filename="../client/router/router_controller.cc" line="172"/>
         <source>Data synchronization will be reset after connecting to router %1.</source>
         <translation>%1 라우터에 연결한 후 데이터 동기화가 다시 설정됩니다.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="209"/>
-        <location filename="../client/router/router_controller.cc" line="290"/>
-        <location filename="../client/router/router_controller.cc" line="315"/>
-        <location filename="../client/router/router_controller.cc" line="542"/>
+        <location filename="../client/router/router_controller.cc" line="208"/>
+        <location filename="../client/router/router_controller.cc" line="289"/>
+        <location filename="../client/router/router_controller.cc" line="314"/>
+        <location filename="../client/router/router_controller.cc" line="544"/>
         <source>Connecting to router %1...</source>
         <translation>%1 라우터에 연결하는 중...</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="334"/>
+        <location filename="../client/router/router_controller.cc" line="333"/>
         <source>Event history cleared.</source>
         <translation>이벤트 기록이 지워졌습니다.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="377"/>
+        <location filename="../client/router/router_controller.cc" line="376"/>
         <source>Too many failed attempts. Router %1 accepts codes again in about %2 min.</source>
         <translation>실패한 시도가 너무 많습니다. %1 라우터는 약 %2분 후에 코드를 다시 받습니다.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="383"/>
+        <location filename="../client/router/router_controller.cc" line="382"/>
         <source>The code was not accepted by router %1.</source>
         <translation>%1 라우터가 코드를 받아들이지 않았습니다.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="385"/>
+        <location filename="../client/router/router_controller.cc" line="384"/>
         <source>Router %1 is waiting for a two-factor code.</source>
         <translation>%1 라우터가 2단계 인증 코드를 기다리고 있습니다.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="415"/>
+        <location filename="../client/router/router_controller.cc" line="414"/>
         <source>Connection to router %1 established.</source>
         <translation>%1 라우터에 연결되었습니다.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="441"/>
+        <location filename="../client/router/router_controller.cc" line="443"/>
         <source>The version of router %1 is newer than the client version (%2 &gt; %3). Update the client.</source>
         <translation>%1 라우터 버전이 클라이언트 버전보다 최신입니다(%2 &gt; %3). 클라이언트를 업데이트하십시오.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="487"/>
+        <location filename="../client/router/router_controller.cc" line="489"/>
         <source>Network error: %1</source>
         <translation>네트워크 오류: %1</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="516"/>
+        <location filename="../client/router/router_controller.cc" line="518"/>
         <source>Disconnected from router %1.</source>
         <translation>%1 라우터와의 연결이 끊어졌습니다.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="630"/>
+        <location filename="../client/router/router_controller.cc" line="634"/>
         <source>Data synchronization is on.</source>
         <translation>데이터 동기화가 켜져 있습니다.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="635"/>
+        <location filename="../client/router/router_controller.cc" line="639"/>
         <source>The synchronization key cannot be opened with the password of the account. Sign in with the current password on a device that is already synchronized.</source>
         <translation>계정 암호로 동기화 키를 열 수 없습니다. 이미 동기화된 장치에서 현재 암호로 로그인하십시오.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="641"/>
+        <location filename="../client/router/router_controller.cc" line="645"/>
         <source>Synchronization error: %1</source>
         <translation>동기화 오류: %1</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="646"/>
+        <location filename="../client/router/router_controller.cc" line="650"/>
         <source>The router returned an invalid answer to the synchronization.</source>
         <translation>라우터가 동기화에 대해 잘못된 응답을 반환했습니다.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="651"/>
+        <location filename="../client/router/router_controller.cc" line="655"/>
         <source>Synchronization stopped because of an error on this device.</source>
         <translation>이 장치의 오류로 인해 동기화가 중지되었습니다.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="711"/>
+        <location filename="../client/router/router_controller.cc" line="715"/>
         <source>Unable to save the user of router %1. Data synchronization does not work in this connection.</source>
         <translation>%1 라우터의 사용자를 저장할 수 없습니다. 이 연결에서는 데이터 동기화가 작동하지 않습니다.</translation>
     </message>
@@ -7352,7 +7528,7 @@ Replace the saved key and connect?</source>
 <context>
     <name>RouterGroupWidget</name>
     <message numerus="yes">
-        <location filename="../client/desktop/management/router_group_widget.cc" line="465"/>
+        <location filename="../client/desktop/management/router_group_widget.cc" line="468"/>
         <source>%n host(s)</source>
         <translation>
             <numerusform>호스트 %n개</numerusform>
@@ -7613,39 +7789,39 @@ Replace the saved key and connect?</source>
         <translation>페이지당 항목 수:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_hosts_widget.cc" line="145"/>
+        <location filename="../client/desktop/management/router_hosts_widget.cc" line="147"/>
         <source>All spaces</source>
         <translation>모든 스페이스</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_hosts_widget.cc" line="146"/>
+        <location filename="../client/desktop/management/router_hosts_widget.cc" line="148"/>
         <source>Not in any space</source>
         <translation>스페이스 없음</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management/router_hosts_widget.cc" line="688"/>
+        <location filename="../client/desktop/management/router_hosts_widget.cc" line="690"/>
         <source>%n host(s)</source>
         <translation>
             <numerusform>호스트 %n개</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_hosts_widget.cc" line="729"/>
+        <location filename="../client/desktop/management/router_hosts_widget.cc" line="731"/>
         <source>Save File</source>
         <translation>파일 저장</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_hosts_widget.cc" line="729"/>
+        <location filename="../client/desktop/management/router_hosts_widget.cc" line="731"/>
         <source>JSON files (*.json)</source>
         <translation>JSON 파일 (*.json)</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_hosts_widget.cc" line="740"/>
+        <location filename="../client/desktop/management/router_hosts_widget.cc" line="742"/>
         <source>Could not open file for writing.</source>
         <translation>쓰기 위해 파일을 열 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_hosts_widget.cc" line="787"/>
+        <location filename="../client/desktop/management/router_hosts_widget.cc" line="790"/>
         <source>Unable to write file.</source>
         <translation>파일을 쓸 수 없습니다.</translation>
     </message>
@@ -7715,7 +7891,7 @@ Replace the saved key and connect?</source>
 <context>
     <name>RouterSession</name>
     <message>
-        <location filename="../client/router/router_session.cc" line="153"/>
+        <location filename="../client/router/router_session.cc" line="155"/>
         <source>The router accepted the new password, but the record was not updated.</source>
         <translation>라우터가 새 암호를 수락했지만 레코드가 업데이트되지 않았습니다.</translation>
     </message>
@@ -7868,6 +8044,161 @@ Replace the saved key and connect?</source>
         <translation>
             <numerusform>선택한 호스트 중 %n개를 삭제하지 못했습니다.</numerusform>
         </translation>
+    </message>
+</context>
+<context>
+    <name>RouterUpdatesWidget</name>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.ui" line="55"/>
+        <location filename="../client/desktop/management/router_updates_widget.ui" line="100"/>
+        <source>Version</source>
+        <translation>버전</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.ui" line="60"/>
+        <source>Offered In</source>
+        <translation>제공된 채널</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.ui" line="65"/>
+        <source>Approved For</source>
+        <translation>승인된 채널</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.ui" line="90"/>
+        <source>Host ID</source>
+        <translation>호스트 ID</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.ui" line="95"/>
+        <source>Computer Name</source>
+        <translation>컴퓨터 이름</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.ui" line="105"/>
+        <source>Updating To</source>
+        <translation>업데이트할 버전</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.ui" line="110"/>
+        <source>Start Time</source>
+        <translation>시작 시간</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.ui" line="115"/>
+        <source>Status</source>
+        <translation>상태</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="192"/>
+        <source>Waiting for data from the router...</source>
+        <translation>라우터의 데이터를 기다리는 중...</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="256"/>
+        <source>Select Channels</source>
+        <translation>채널 선택</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="257"/>
+        <source>Install version %1 on the hosts of the channels:</source>
+        <translation>%1 버전을 설치할 호스트의 채널:</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="299"/>
+        <source>Version %1 and newer versions will no longer be installed on the hosts of the channels: %2. The hosts already updated or being updated to them stay on them. Continue?</source>
+        <translation>%1 버전 및 이후 버전은 다음 채널의 호스트에 더 이상 설치되지 않습니다: %2. 이미 해당 버전으로 업데이트되었거나 업데이트 중인 호스트는 그 버전을 유지합니다. 계속하시겠습니까?</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="327"/>
+        <source>Version %1 will be installed on the hosts of the channels: %2. Continue?</source>
+        <translation>%1 버전이 다음 채널의 호스트에 설치됩니다: %2. 계속하시겠습니까?</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="377"/>
+        <source>Failed to get list of updates.</source>
+        <translation>업데이트 목록을 가져오지 못했습니다.</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="407"/>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="558"/>
+        <source>No channels</source>
+        <translation>채널 없음</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="525"/>
+        <source>Stable</source>
+        <translation>안정 버전</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="528"/>
+        <source>Beta</source>
+        <translation>베타 버전</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="531"/>
+        <source>Alpha</source>
+        <translation>알파 버전</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="550"/>
+        <source>All channels</source>
+        <translation>모든 채널</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="553"/>
+        <source>Beta and Alpha</source>
+        <translation>베타 버전 및 알파 버전</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="556"/>
+        <source>Alpha only</source>
+        <translation>알파 버전만</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="567"/>
+        <source>Command sent</source>
+        <translation>명령 전송됨</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="570"/>
+        <source>Downloading (%1%)</source>
+        <translation>다운로드 중 (%1%)</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="573"/>
+        <source>Update failed</source>
+        <translation>업데이트 실패</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="576"/>
+        <source>Installing</source>
+        <translation>설치 중</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="592"/>
+        <source>Checking for updates...</source>
+        <translation>업데이트를 확인하는 중...</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="596"/>
+        <source>Downloading %1 (%2 of %3, %4%)</source>
+        <translation>%1 다운로드 중 (%2 / %3, %4%)</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="602"/>
+        <source>Last check: %1</source>
+        <translation>마지막 확인: %1</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="606"/>
+        <source>Last check failed: %1</source>
+        <translation>마지막 확인 실패: %1</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="610"/>
+        <source>Updates have not been checked yet</source>
+        <translation>아직 업데이트를 확인하지 않았습니다</translation>
     </message>
 </context>
 <context>
@@ -8557,216 +8888,216 @@ Replace the saved key and connect?</source>
 <context>
     <name>SettingsTab</name>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="150"/>
+        <location filename="../client/desktop/settings_tab.ui" line="149"/>
         <source>Language:</source>
         <translation>언어:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="164"/>
+        <location filename="../client/desktop/settings_tab.ui" line="163"/>
         <source>Theme:</source>
         <translation>테마:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="178"/>
+        <location filename="../client/desktop/settings_tab.ui" line="177"/>
         <source>Display name when connected:</source>
         <translation>연결 시 표시 이름:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="188"/>
+        <location filename="../client/desktop/settings_tab.ui" line="187"/>
         <source>Enter a name or leave the field empty</source>
         <translation>이름을 입력하거나 필드를 비워 두십시오</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="195"/>
+        <location filename="../client/desktop/settings_tab.ui" line="194"/>
         <source>Ask for confirmation when closing the application</source>
         <translation>응용 프로그램을 닫을 때 확인 요청</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="380"/>
+        <location filename="../client/desktop/settings_tab.ui" line="379"/>
         <source>Backup</source>
         <translation>백업</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="386"/>
+        <location filename="../client/desktop/settings_tab.ui" line="385"/>
         <source>Create backups on application startup</source>
         <translation>응용 프로그램을 시작할 때 백업 만들기</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="393"/>
+        <location filename="../client/desktop/settings_tab.ui" line="392"/>
         <source>Directory:</source>
         <translation>디렉터리:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="416"/>
+        <location filename="../client/desktop/settings_tab.ui" line="415"/>
         <source>Keep backups for:</source>
         <translation>백업 보관 기간:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="307"/>
+        <location filename="../client/desktop/settings_tab.ui" line="306"/>
         <source>Proxy</source>
         <translation>프록시 서버</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="313"/>
+        <location filename="../client/desktop/settings_tab.ui" line="312"/>
         <source>Type:</source>
         <translation>유형:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="221"/>
-        <location filename="../client/desktop/settings_tab.ui" line="327"/>
+        <location filename="../client/desktop/settings_tab.ui" line="220"/>
+        <location filename="../client/desktop/settings_tab.ui" line="326"/>
         <source>Address:</source>
         <translation>주소:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="337"/>
+        <location filename="../client/desktop/settings_tab.ui" line="336"/>
         <source>Port:</source>
         <translation>포트:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="252"/>
-        <location filename="../client/desktop/settings_tab.ui" line="357"/>
+        <location filename="../client/desktop/settings_tab.ui" line="251"/>
+        <location filename="../client/desktop/settings_tab.ui" line="356"/>
         <source>User Name:</source>
         <translation>사용자 이름:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="205"/>
+        <location filename="../client/desktop/settings_tab.ui" line="204"/>
         <source>Router</source>
         <translation>라우터</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="211"/>
+        <location filename="../client/desktop/settings_tab.ui" line="210"/>
         <source>The data of the router is damaged. Enter it again.</source>
         <translation>라우터의 데이터가 손상되었습니다. 다시 입력하십시오.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="231"/>
+        <location filename="../client/desktop/settings_tab.ui" line="230"/>
         <source>Host name or IP address</source>
         <translation>호스트 이름 또는 IP 주소</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="238"/>
+        <location filename="../client/desktop/settings_tab.ui" line="237"/>
         <source>Access Level:</source>
         <translation>액세스 수준:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="266"/>
-        <location filename="../client/desktop/settings_tab.ui" line="367"/>
+        <location filename="../client/desktop/settings_tab.ui" line="265"/>
+        <location filename="../client/desktop/settings_tab.ui" line="366"/>
         <source>Password:</source>
         <translation>암호:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="280"/>
+        <location filename="../client/desktop/settings_tab.ui" line="279"/>
         <source>Enabled</source>
         <translation>사용</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="543"/>
+        <location filename="../client/desktop/settings_tab.ui" line="691"/>
+        <source>Check for updates on startup:</source>
+        <translation>시작할 때 업데이트 확인:</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/settings_tab.ui" line="775"/>
+        <source>Update Settings...</source>
+        <translation>업데이트 설정...</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/settings_tab.ui" line="871"/>
         <source>Save Settings</source>
         <translation>설정 저장</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="433"/>
+        <location filename="../client/desktop/settings_tab.ui" line="432"/>
         <source>Security</source>
         <translation>보안</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="290"/>
+        <location filename="../client/desktop/settings_tab.ui" line="289"/>
         <source>Synchronize data</source>
         <translation>데이터 동기화</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="297"/>
+        <location filename="../client/desktop/settings_tab.ui" line="296"/>
         <source>Reset Synchronization...</source>
         <translation>동기화 다시 설정...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="439"/>
+        <location filename="../client/desktop/settings_tab.ui" line="438"/>
         <source>Lock after inactivity:</source>
         <translation>잠금 대기 시간:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="453"/>
+        <location filename="../client/desktop/settings_tab.ui" line="452"/>
         <source>Unlock automatically on startup</source>
         <translation>시작할 때 자동으로 잠금 해제</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="460"/>
+        <location filename="../client/desktop/settings_tab.ui" line="459"/>
         <source>Change Master Password...</source>
         <translation>마스터 암호 변경...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="600"/>
+        <location filename="../client/desktop/settings_tab.ui" line="530"/>
         <source>MCP Connector</source>
         <translation>MCP 커넥터</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="606"/>
+        <location filename="../client/desktop/settings_tab.ui" line="536"/>
         <source>Allow the use of MCP</source>
         <translation>MCP 사용 허용</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="613"/>
+        <location filename="../client/desktop/settings_tab.ui" line="543"/>
         <source>Add this command to the MCP servers of the AI application:</source>
         <translation>이 명령을 AI 응용 프로그램의 MCP 서버에 추가하십시오:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="636"/>
+        <location filename="../client/desktop/settings_tab.ui" line="566"/>
         <source>Copy</source>
         <translation>복사</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="652"/>
+        <location filename="../client/desktop/settings_tab.ui" line="582"/>
         <source>Allowed Session Types</source>
         <translation>허용된 세션 유형</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="666"/>
+        <location filename="../client/desktop/settings_tab.ui" line="596"/>
         <source>Actions</source>
         <translation>동작</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="672"/>
+        <location filename="../client/desktop/settings_tab.ui" line="602"/>
         <source>Confirm actions automatically</source>
         <translation>자동으로 동작 승인</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="679"/>
+        <location filename="../client/desktop/settings_tab.ui" line="609"/>
         <source>Allow signing in with saved credentials</source>
         <translation>저장된 자격 증명으로 로그인 허용</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="750"/>
+        <location filename="../client/desktop/settings_tab.ui" line="680"/>
         <location filename="../client/desktop/settings_tab.cc" line="108"/>
         <source>Update</source>
         <translation>업데이트</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="756"/>
-        <source>Check for updates on startup</source>
-        <translation>시작할 때 업데이트 확인</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/settings_tab.ui" line="765"/>
+        <location filename="../client/desktop/settings_tab.ui" line="715"/>
         <source>Update channel:</source>
         <translation>업데이트 채널:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="779"/>
+        <location filename="../client/desktop/settings_tab.ui" line="701"/>
         <source>Update server:</source>
         <translation>업데이트 서버:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="797"/>
-        <source>Change Update Server...</source>
-        <translation>업데이트 서버 변경...</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/settings_tab.ui" line="817"/>
+        <location filename="../client/desktop/settings_tab.ui" line="758"/>
         <source>Check for updates</source>
         <translation>업데이트 확인</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="144"/>
+        <location filename="../client/desktop/settings_tab.ui" line="143"/>
         <location filename="../client/desktop/settings_tab.cc" line="106"/>
         <source>General</source>
         <translation>일반</translation>
@@ -8797,203 +9128,213 @@ Replace the saved key and connect?</source>
         <translation>1년</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="180"/>
+        <location filename="../client/desktop/settings_tab.cc" line="177"/>
         <source>Do not lock</source>
         <translation>잠그지 않음</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="181"/>
+        <location filename="../client/desktop/settings_tab.cc" line="178"/>
         <source>1 minute</source>
         <translation>1분</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="182"/>
+        <location filename="../client/desktop/settings_tab.cc" line="179"/>
         <source>5 minutes</source>
         <translation>5분</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="183"/>
+        <location filename="../client/desktop/settings_tab.cc" line="180"/>
         <source>10 minutes</source>
         <translation>10분</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="184"/>
+        <location filename="../client/desktop/settings_tab.cc" line="181"/>
         <source>30 minutes</source>
         <translation>30분</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="185"/>
+        <location filename="../client/desktop/settings_tab.cc" line="182"/>
         <source>1 hour</source>
         <translation>1시간</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="200"/>
+        <location filename="../client/desktop/settings_tab.cc" line="197"/>
         <source>No proxy</source>
         <translation>프록시 서버 없음</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="253"/>
+        <location filename="../client/desktop/settings_tab.cc" line="745"/>
         <source>Stable</source>
         <translation>안정 버전</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="254"/>
+        <location filename="../client/desktop/settings_tab.cc" line="747"/>
         <source>Beta</source>
         <translation>베타 버전</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="255"/>
+        <location filename="../client/desktop/settings_tab.cc" line="749"/>
         <source>Alpha</source>
         <translation>알파 버전</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="566"/>
+        <location filename="../client/desktop/settings_tab.cc" line="568"/>
         <source>Failed to save the settings.</source>
         <translation>설정을 저장하지 못했습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="583"/>
+        <location filename="../client/desktop/settings_tab.cc" line="585"/>
         <source>The new language will be applied after the application is restarted.</source>
         <translation>새 언어는 응용 프로그램을 다시 시작한 후에 적용됩니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="456"/>
+        <location filename="../client/desktop/settings_tab.cc" line="439"/>
         <source>Choose path</source>
         <translation>경로 선택</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="368"/>
+        <location filename="../client/desktop/settings_tab.cc" line="351"/>
         <source>The settings have unsaved changes. Close the tab without saving?</source>
         <translation>설정에 저장하지 않은 변경 사항이 있습니다. 저장하지 않고 탭을 닫으시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="437"/>
+        <location filename="../client/desktop/settings_tab.cc" line="420"/>
         <source>The synchronized data on the router and on the other devices of the account will be replaced with the data of this device. Reset the synchronization?</source>
         <translation>라우터와 계정의 다른 장치에 있는 동기화된 데이터가 이 장치의 데이터로 바뀝니다. 동기화를 다시 설정하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="447"/>
+        <location filename="../client/desktop/settings_tab.cc" line="430"/>
         <source>Failed to reset the synchronization.</source>
         <translation>동기화를 다시 설정하지 못했습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="600"/>
+        <location filename="../client/desktop/settings_tab.cc" line="588"/>
         <source>The settings will be applied after the application is restarted.</source>
         <translation>설정은 응용 프로그램을 다시 시작한 후에 적용됩니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="647"/>
+        <location filename="../client/desktop/settings_tab.cc" line="618"/>
         <source>Change Master Password</source>
         <translation>마스터 암호 변경</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="649"/>
+        <location filename="../client/desktop/settings_tab.cc" line="620"/>
         <source>Enter your current password and choose a new one.</source>
         <translation>현재 암호를 입력하고 새 암호를 선택하십시오.</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/settings_tab.cc" line="657"/>
+        <location filename="../client/desktop/settings_tab.cc" line="628"/>
         <source>The password can not be shorter than %n characters.</source>
         <translation>
             <numerusform>암호는 %n자보다 짧을 수 없습니다.</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="664"/>
+        <location filename="../client/desktop/settings_tab.cc" line="635"/>
         <source>Password you entered does not meet the security requirements!</source>
         <translation>입력한 암호가 보안 요구 사항을 충족하지 않습니다!</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/settings_tab.cc" line="665"/>
+        <location filename="../client/desktop/settings_tab.cc" line="636"/>
         <source>The password must contain lowercase and uppercase characters, numbers and should not be shorter than %n characters.</source>
         <translation>
             <numerusform>암호는 대문자와 소문자, 숫자를 포함해야 하며 %n자보다 짧을 수 없습니다.</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="668"/>
+        <location filename="../client/desktop/settings_tab.cc" line="639"/>
         <source>Do you want to enter a different password?</source>
         <translation>다른 암호를 입력하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="681"/>
+        <location filename="../client/desktop/settings_tab.cc" line="652"/>
         <source>Invalid current password.</source>
         <translation>현재 암호가 잘못되었습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="685"/>
+        <location filename="../client/desktop/settings_tab.cc" line="656"/>
         <source>Some records of the database are damaged. Fix or delete them and try again.</source>
         <translation>데이터베이스의 일부 레코드가 손상되었습니다. 해당 레코드를 수정하거나 삭제한 후 다시 시도하십시오.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="689"/>
+        <location filename="../client/desktop/settings_tab.cc" line="660"/>
         <source>Unable to change the password.</source>
         <translation>암호를 변경할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="722"/>
+        <location filename="../client/desktop/settings_tab.cc" line="678"/>
         <source>Unable to read the proxy settings.</source>
         <translation>프록시 서버 설정을 읽을 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="832"/>
+        <location filename="../client/desktop/settings_tab.cc" line="751"/>
+        <source>Yes</source>
+        <translation>예</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/settings_tab.cc" line="751"/>
+        <source>No</source>
+        <translation>아니요</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/settings_tab.cc" line="800"/>
         <source>The key of the database will be stored on this computer. Any program running under your account will be able to read it, even when the application is not running.</source>
         <translation>데이터베이스의 키가 이 컴퓨터에 저장됩니다. 사용자 계정으로 실행되는 모든 프로그램이 응용 프로그램이 실행되고 있지 않을 때에도 이 키를 읽을 수 있습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="835"/>
+        <location filename="../client/desktop/settings_tab.cc" line="803"/>
         <source>Do you want to continue?</source>
         <translation>계속하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="846"/>
+        <location filename="../client/desktop/settings_tab.cc" line="814"/>
         <source>Unlock Automatically</source>
         <translation>자동 잠금 해제</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="848"/>
+        <location filename="../client/desktop/settings_tab.cc" line="816"/>
         <source>Enter the master password to unlock the application automatically on startup.</source>
         <translation>시작할 때 응용 프로그램의 잠금을 자동으로 해제하려면 마스터 암호를 입력하십시오.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="858"/>
+        <location filename="../client/desktop/settings_tab.cc" line="826"/>
         <source>Invalid master password.</source>
         <translation>잘못된 마스터 암호입니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="862"/>
+        <location filename="../client/desktop/settings_tab.cc" line="830"/>
         <source>Unable to unlock the database.</source>
         <translation>데이터베이스를 잠금 해제할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="876"/>
+        <location filename="../client/desktop/settings_tab.cc" line="844"/>
         <source>Unable to turn on the automatic unlock.</source>
         <translation>자동 잠금 해제를 켤 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="892"/>
-        <location filename="../client/desktop/settings_tab.cc" line="935"/>
+        <location filename="../client/desktop/settings_tab.cc" line="860"/>
+        <location filename="../client/desktop/settings_tab.cc" line="903"/>
         <source>Failed to read the router.</source>
         <translation>라우터를 읽지 못했습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="944"/>
+        <location filename="../client/desktop/settings_tab.cc" line="912"/>
         <source>An invalid router address was entered.</source>
         <translation>잘못된 라우터 주소를 입력했습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="952"/>
+        <location filename="../client/desktop/settings_tab.cc" line="920"/>
         <source>The user name can not be empty and can contain only alphabet characters, numbers and _, -, . characters.</source>
         <translation>사용자 이름은 비워 둘 수 없으며 영문자, 숫자 및 _, -, . 문자만 사용할 수 있습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="960"/>
+        <location filename="../client/desktop/settings_tab.cc" line="928"/>
         <source>Password cannot be empty.</source>
         <translation>암호는 비워 둘 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="987"/>
-        <location filename="../client/desktop/settings_tab.cc" line="1017"/>
+        <location filename="../client/desktop/settings_tab.cc" line="955"/>
+        <location filename="../client/desktop/settings_tab.cc" line="985"/>
         <source>Failed to save the router.</source>
         <translation>라우터를 저장하지 못했습니다.</translation>
     </message>
@@ -9013,7 +9354,7 @@ Replace the saved key and connect?</source>
         <translation>운영자</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="1006"/>
+        <location filename="../client/desktop/settings_tab.cc" line="974"/>
         <source>The synchronized data of this device will be sent to the storage of the account &quot;%1&quot;. Continue?</source>
         <translation>이 장치의 동기화된 데이터가 &quot;%1&quot; 계정의 저장소로 전송됩니다. 계속하시겠습니까?</translation>
     </message>
@@ -9021,78 +9362,78 @@ Replace the saved key and connect?</source>
 <context>
     <name>SettingsUtil</name>
     <message>
-        <location filename="../host/settings_util.cc" line="331"/>
+        <location filename="../host/settings_util.cc" line="318"/>
         <source>Source settings file does not exist.</source>
         <translation>원본 설정 파일이 없습니다.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="340"/>
+        <location filename="../host/settings_util.cc" line="327"/>
         <source>Unable to open the source file.</source>
         <translation>원본 파일을 열 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="352"/>
+        <location filename="../host/settings_util.cc" line="339"/>
         <source>Unable to read the source file: the file is damaged or has an unknown format.</source>
         <translation>원본 파일을 읽을 수 없습니다. 파일이 손상되었거나 알 수 없는 형식입니다.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="364"/>
-        <source>The source file contains an invalid update server address or public key. Public keys of versions earlier than 3.7.0 are no longer supported.</source>
-        <translation>원본 파일에 잘못된 업데이트 서버 주소 또는 공개 키가 포함되어 있습니다. 3.7.0 이전 버전의 공개 키는 더 이상 지원되지 않습니다.</translation>
+        <location filename="../host/settings_util.cc" line="351"/>
+        <source>The source file contains an invalid update server address.</source>
+        <translation>원본 파일에 잘못된 업데이트 서버 주소가 포함되어 있습니다.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="381"/>
+        <location filename="../host/settings_util.cc" line="367"/>
         <source>Unable to write the secure database.</source>
         <translation>보안 데이터베이스를 쓸 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="386"/>
+        <location filename="../host/settings_util.cc" line="372"/>
         <source>The configuration was successfully imported.</source>
         <translation>구성을 성공적으로 가져왔습니다.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="401"/>
+        <location filename="../host/settings_util.cc" line="387"/>
         <source>Unable to read the secure database.</source>
         <translation>보안 데이터베이스를 읽을 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="422"/>
+        <location filename="../host/settings_util.cc" line="408"/>
         <source>Unable to open the target file.</source>
         <translation>대상 파일을 열 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="430"/>
+        <location filename="../host/settings_util.cc" line="416"/>
         <source>Unable to write the target file.</source>
         <translation>대상 파일을 쓸 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="435"/>
+        <location filename="../host/settings_util.cc" line="421"/>
         <source>The configuration was successfully exported.</source>
         <translation>구성을 성공적으로 내보냈습니다.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="445"/>
+        <location filename="../host/settings_util.cc" line="431"/>
         <source>Warning</source>
         <translation>경고</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="446"/>
-        <location filename="../host/settings_util.cc" line="448"/>
+        <location filename="../host/settings_util.cc" line="432"/>
+        <location filename="../host/settings_util.cc" line="434"/>
         <source>The existing settings will be overwritten. Continue?</source>
         <translation>기존 설정을 덮어씁니다. 계속하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="446"/>
+        <location filename="../host/settings_util.cc" line="432"/>
         <source>Continue</source>
         <translation>계속</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="458"/>
+        <location filename="../host/settings_util.cc" line="444"/>
         <source>Error</source>
         <translation>오류</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="469"/>
+        <location filename="../host/settings_util.cc" line="455"/>
         <source>Aspia</source>
         <translation>Aspia</translation>
     </message>
@@ -9100,207 +9441,187 @@ Replace the saved key and connect?</source>
 <context>
     <name>SettingsWidget</name>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="205"/>
-        <location filename="../host/android/settings_widget.cc" line="217"/>
-        <source>Update</source>
-        <translation>업데이트</translation>
-    </message>
-    <message>
-        <location filename="../client/android/settings_widget.cc" line="248"/>
+        <location filename="../client/android/settings_widget.cc" line="212"/>
         <source>Credentials</source>
         <translation>자격 증명</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="257"/>
+        <location filename="../client/android/settings_widget.cc" line="221"/>
         <source>Profiles</source>
         <translation>프로필</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="265"/>
-        <location filename="../client/android/settings_widget.cc" line="284"/>
-        <location filename="../host/android/settings_widget.cc" line="179"/>
-        <location filename="../host/android/settings_widget.cc" line="245"/>
+        <location filename="../client/android/settings_widget.cc" line="229"/>
+        <location filename="../client/android/settings_widget.cc" line="239"/>
+        <location filename="../host/android/settings_widget.cc" line="153"/>
+        <location filename="../host/android/settings_widget.cc" line="190"/>
         <source>About</source>
         <translation>정보</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="406"/>
-        <location filename="../host/android/settings_widget.cc" line="419"/>
+        <location filename="../client/android/settings_widget.cc" line="345"/>
+        <location filename="../host/android/settings_widget.cc" line="347"/>
         <source>Interface</source>
         <translation>인터페이스</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="409"/>
-        <location filename="../host/android/settings_widget.cc" line="424"/>
+        <location filename="../client/android/settings_widget.cc" line="348"/>
+        <location filename="../host/android/settings_widget.cc" line="352"/>
         <source>Theme</source>
         <translation>테마</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="422"/>
+        <location filename="../client/android/settings_widget.cc" line="361"/>
         <source>Display name when connected</source>
         <translation>연결 시 표시 이름</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="435"/>
-        <location filename="../host/android/settings_widget.cc" line="446"/>
+        <location filename="../client/android/settings_widget.cc" line="374"/>
+        <location filename="../host/android/settings_widget.cc" line="374"/>
         <source>Security</source>
         <translation>보안</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="326"/>
-        <location filename="../client/android/settings_widget.cc" line="437"/>
+        <location filename="../client/android/settings_widget.cc" line="277"/>
+        <location filename="../client/android/settings_widget.cc" line="376"/>
         <source>Change Master Password</source>
         <translation>마스터 암호 변경</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="285"/>
+        <location filename="../client/android/settings_widget.cc" line="240"/>
         <source>Change Database</source>
         <translation>데이터베이스 전환</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="307"/>
-        <location filename="../client/android/settings_widget.cc" line="503"/>
-        <location filename="../host/android/settings_widget.cc" line="339"/>
-        <location filename="../host/android/settings_widget.cc" line="499"/>
+        <location filename="../client/android/settings_widget.cc" line="258"/>
+        <location filename="../client/android/settings_widget.cc" line="442"/>
+        <location filename="../host/android/settings_widget.cc" line="279"/>
+        <location filename="../host/android/settings_widget.cc" line="427"/>
         <source>Add folder</source>
         <translation>폴더 추가</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="313"/>
-        <location filename="../client/android/settings_widget.cc" line="483"/>
-        <location filename="../client/android/settings_widget.cc" line="545"/>
-        <location filename="../host/android/settings_widget.cc" line="345"/>
-        <location filename="../host/android/settings_widget.cc" line="479"/>
-        <location filename="../host/android/settings_widget.cc" line="512"/>
+        <location filename="../client/android/settings_widget.cc" line="264"/>
+        <location filename="../client/android/settings_widget.cc" line="422"/>
+        <location filename="../client/android/settings_widget.cc" line="484"/>
+        <location filename="../host/android/settings_widget.cc" line="285"/>
+        <location filename="../host/android/settings_widget.cc" line="407"/>
+        <location filename="../host/android/settings_widget.cc" line="440"/>
         <source>File Transfer</source>
         <translation>파일 전송</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="314"/>
-        <location filename="../host/android/settings_widget.cc" line="346"/>
+        <location filename="../client/android/settings_widget.cc" line="265"/>
+        <location filename="../host/android/settings_widget.cc" line="286"/>
         <source>This folder cannot be added. Choose a folder in the internal storage or on the SD card.</source>
         <translation>이 폴더는 추가할 수 없습니다. 내부 저장소 또는 SD 카드의 폴더를 선택하십시오.</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="445"/>
+        <location filename="../client/android/settings_widget.cc" line="384"/>
         <source>Unlock with biometrics</source>
         <translation>생체 인식으로 잠금 해제</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="470"/>
+        <location filename="../client/android/settings_widget.cc" line="409"/>
         <source>Set up a fingerprint in the system settings to use this.</source>
         <translation>이 기능을 사용하려면 시스템 설정에서 지문을 등록하십시오.</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="472"/>
+        <location filename="../client/android/settings_widget.cc" line="411"/>
         <source>Biometrics are not available on this device.</source>
         <translation>이 장치에서는 생체 인식을 사용할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="507"/>
-        <location filename="../host/android/settings_widget.cc" line="503"/>
+        <location filename="../client/android/settings_widget.cc" line="446"/>
+        <location filename="../host/android/settings_widget.cc" line="431"/>
         <source>Files can be transferred only in the folders added here.</source>
         <translation>파일은 여기에 추가된 폴더에서만 전송할 수 있습니다.</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="274"/>
-        <location filename="../client/android/settings_widget.cc" line="287"/>
-        <location filename="../host/android/settings_widget.cc" line="226"/>
-        <location filename="../host/android/settings_widget.cc" line="255"/>
-        <source>Updates</source>
-        <translation>업데이트</translation>
-    </message>
-    <message>
-        <location filename="../client/android/settings_widget.cc" line="531"/>
+        <location filename="../client/android/settings_widget.cc" line="470"/>
         <source>Enable biometric unlock</source>
         <translation>생체 인식 잠금 해제 사용</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="532"/>
+        <location filename="../client/android/settings_widget.cc" line="471"/>
         <source>Cancel</source>
         <translation>취소</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="546"/>
-        <location filename="../host/android/settings_widget.cc" line="513"/>
+        <location filename="../client/android/settings_widget.cc" line="485"/>
+        <location filename="../host/android/settings_widget.cc" line="441"/>
         <source>Remove the folder %1 from file transfer?</source>
         <translation>파일 전송에서 %1 폴더를 제거하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="546"/>
-        <location filename="../host/android/settings_widget.cc" line="513"/>
+        <location filename="../client/android/settings_widget.cc" line="485"/>
+        <location filename="../host/android/settings_widget.cc" line="441"/>
         <source>Remove</source>
         <translation>제거</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="188"/>
-        <location filename="../host/android/settings_widget.cc" line="251"/>
+        <location filename="../host/android/settings_widget.cc" line="162"/>
+        <location filename="../host/android/settings_widget.cc" line="196"/>
         <source>Users</source>
         <translation>사용자</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="197"/>
+        <location filename="../host/android/settings_widget.cc" line="171"/>
         <source>Edit User</source>
         <translation>사용자 편집</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="197"/>
+        <location filename="../host/android/settings_widget.cc" line="171"/>
         <source>Add User</source>
         <translation>사용자 추가</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="452"/>
+        <location filename="../host/android/settings_widget.cc" line="380"/>
         <source>Change password</source>
         <translation>암호 변경</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="456"/>
+        <location filename="../host/android/settings_widget.cc" line="384"/>
         <source>Disable password protection</source>
         <translation>암호 보호 사용 안 함</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="465"/>
+        <location filename="../host/android/settings_widget.cc" line="393"/>
         <source>Enable password protection</source>
         <translation>암호 보호 사용</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="235"/>
-        <location filename="../host/android/settings_widget.cc" line="248"/>
+        <location filename="../host/android/settings_widget.cc" line="180"/>
+        <location filename="../host/android/settings_widget.cc" line="193"/>
         <source>Router</source>
         <translation>라우터</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="280"/>
-        <location filename="../host/android/settings_widget.cc" line="301"/>
+        <location filename="../host/android/settings_widget.cc" line="220"/>
+        <location filename="../host/android/settings_widget.cc" line="241"/>
         <source>Error</source>
         <translation>오류</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="280"/>
-        <location filename="../host/android/settings_widget.cc" line="301"/>
+        <location filename="../host/android/settings_widget.cc" line="220"/>
+        <location filename="../host/android/settings_widget.cc" line="241"/>
         <source>An error occurred while processing the password.</source>
         <translation>암호를 처리하는 동안 오류가 발생했습니다.</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="259"/>
-        <location filename="../host/android/settings_widget.cc" line="323"/>
+        <location filename="../host/android/settings_widget.cc" line="199"/>
+        <location filename="../host/android/settings_widget.cc" line="263"/>
         <source>Import</source>
         <translation>가져오기</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="323"/>
+        <location filename="../host/android/settings_widget.cc" line="263"/>
         <source>JSON files (*.json)</source>
         <translation>JSON 파일 (*.json)</translation>
     </message>
 </context>
 <context>
     <name>Sidebar</name>
-    <message>
-        <location filename="../client/desktop/management/search_widget.cc" line="109"/>
-        <location filename="../client/desktop/management/sidebar.cc" line="151"/>
-        <source>Local</source>
-        <translation>로컬</translation>
-    </message>
     <message>
         <location filename="../client/desktop/management/sidebar.cc" line="176"/>
         <location filename="../client/desktop/management/sidebar.cc" line="231"/>
@@ -9360,48 +9681,54 @@ Replace the saved key and connect?</source>
         <translation>그룹을 제거할 수 없음</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/sidebar.cc" line="1515"/>
+        <location filename="../client/desktop/management/sidebar.cc" line="1519"/>
         <source>A group with this name already exists in the selected parent group.</source>
         <translation>선택한 상위 그룹에 같은 이름의 그룹이 이미 있습니다.</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management/sidebar.cc" line="1625"/>
+        <location filename="../client/desktop/management/sidebar.cc" line="1629"/>
         <source>%n of the selected hosts were not moved because hosts with the same names already exist in the selected group.</source>
         <translation>
             <numerusform>선택한 그룹에 같은 이름의 호스트가 이미 있어 선택한 호스트 중 %n개를 이동하지 않았습니다.</numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management/sidebar.cc" line="1633"/>
-        <location filename="../client/desktop/management/sidebar.cc" line="1825"/>
+        <location filename="../client/desktop/management/sidebar.cc" line="1637"/>
+        <location filename="../client/desktop/management/sidebar.cc" line="1829"/>
         <source>Failed to move %n of the selected hosts.</source>
         <translation>
             <numerusform>선택한 호스트 중 %n개를 이동하지 못했습니다.</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/sidebar.cc" line="1505"/>
-        <location filename="../client/desktop/management/sidebar.cc" line="1524"/>
-        <location filename="../client/desktop/management/sidebar.cc" line="1728"/>
+        <location filename="../client/desktop/management/sidebar.cc" line="1509"/>
+        <location filename="../client/desktop/management/sidebar.cc" line="1528"/>
+        <location filename="../client/desktop/management/sidebar.cc" line="1732"/>
         <source>Failed to move the group.</source>
         <translation>그룹을 이동하지 못했습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/sidebar.cc" line="1588"/>
+        <location filename="../client/desktop/management/sidebar.cc" line="1592"/>
         <source>Failed to move the hosts to the selected group.</source>
         <translation>호스트를 선택한 그룹으로 이동하지 못했습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/sidebar.cc" line="1624"/>
+        <location filename="../client/desktop/management/sidebar.cc" line="1628"/>
         <source>A host with this name already exists in the selected group.</source>
         <translation>선택한 그룹에 같은 이름의 호스트가 이미 있습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/sidebar.cc" line="1587"/>
-        <location filename="../client/desktop/management/sidebar.cc" line="1632"/>
-        <location filename="../client/desktop/management/sidebar.cc" line="1824"/>
+        <location filename="../client/desktop/management/sidebar.cc" line="1591"/>
+        <location filename="../client/desktop/management/sidebar.cc" line="1636"/>
+        <location filename="../client/desktop/management/sidebar.cc" line="1828"/>
         <source>Failed to move the host to the selected group.</source>
         <translation>호스트를 선택한 그룹으로 이동하지 못했습니다.</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/search_widget.cc" line="109"/>
+        <location filename="../client/desktop/management/sidebar.cc" line="151"/>
+        <source>Personal</source>
+        <translation>개인</translation>
     </message>
 </context>
 <context>
@@ -9439,7 +9766,7 @@ Replace the saved key and connect?</source>
 <context>
     <name>SidebarRouterQsHosts</name>
     <message>
-        <location filename="../client/desktop/management/sidebar_items.cc" line="225"/>
+        <location filename="../client/desktop/management/sidebar_items.cc" line="233"/>
         <source>Quick Support</source>
         <translation>빠른 지원</translation>
     </message>
@@ -9447,7 +9774,7 @@ Replace the saved key and connect?</source>
 <context>
     <name>SidebarRouterRelays</name>
     <message>
-        <location filename="../client/desktop/management/sidebar_items.cc" line="209"/>
+        <location filename="../client/desktop/management/sidebar_items.cc" line="217"/>
         <source>Relays</source>
         <translation>릴레이</translation>
     </message>
@@ -9455,9 +9782,17 @@ Replace the saved key and connect?</source>
 <context>
     <name>SidebarRouterTempHosts</name>
     <message>
-        <location filename="../client/desktop/management/sidebar_items.cc" line="217"/>
+        <location filename="../client/desktop/management/sidebar_items.cc" line="225"/>
         <source>Unapproved Hosts</source>
         <translation>미승인 호스트</translation>
+    </message>
+</context>
+<context>
+    <name>SidebarRouterUpdates</name>
+    <message>
+        <location filename="../client/desktop/management/sidebar_items.cc" line="209"/>
+        <source>Updates</source>
+        <translation>업데이트</translation>
     </message>
 </context>
 <context>
@@ -9466,6 +9801,32 @@ Replace the saved key and connect?</source>
         <location filename="../client/desktop/management/sidebar_items.cc" line="185"/>
         <source>Users</source>
         <translation>사용자</translation>
+    </message>
+</context>
+<context>
+    <name>StandaloneClient</name>
+    <message>
+        <location filename="../client/desktop/standalone_client.cc" line="56"/>
+        <source>Router</source>
+        <translation>라우터</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/standalone_client.cc" line="215"/>
+        <source>The key of router %1 does not match the key saved at the first connection.
+
+This happens when the router is reinstalled or its keys are recreated. Otherwise someone may be impersonating the router to intercept the connection and your password.
+
+Replace the saved key and connect?</source>
+        <translation>%1 라우터의 키가 처음 연결할 때 저장된 키와 일치하지 않습니다.
+
+이 문제는 라우터가 재설치되었거나 키가 다시 생성된 경우에 발생합니다. 그렇지 않다면 누군가 라우터로 가장하여 연결과 암호를 가로채려는 것일 수 있습니다.
+
+저장된 키를 바꾸고 연결하시겠습니까?</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/standalone_client.cc" line="233"/>
+        <source>Failed to save the router.</source>
+        <translation>라우터를 저장하지 못했습니다.</translation>
     </message>
 </context>
 <context>
@@ -13899,6 +14260,11 @@ Replace the saved key and connect?</source>
     </message>
     <message>
         <location filename="../client/desktop/unlock_dialog.ui" line="166"/>
+        <source>Default database</source>
+        <translation>기본 데이터베이스</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/unlock_dialog.ui" line="173"/>
         <source>Confirm password</source>
         <translation>암호 확인</translation>
     </message>
@@ -13908,122 +14274,133 @@ Replace the saved key and connect?</source>
         <translation>데이터베이스 열기</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="158"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="162"/>
         <source>The database is already open.</source>
         <translation>데이터베이스가 이미 열려 있습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="160"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="164"/>
         <source>The master password of this database is not set.</source>
         <translation>이 데이터베이스의 마스터 암호가 설정되지 않았습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="185"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="189"/>
         <source>The database is open in another window. Close it to rename the database.</source>
         <translation>데이터베이스가 다른 창에서 열려 있습니다. 데이터베이스 이름을 바꾸려면 해당 창을 닫으십시오.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="193"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="198"/>
         <source>Enter the new name of the database.</source>
         <translation>데이터베이스의 새 이름을 입력하십시오.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="211"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="216"/>
         <source>The database is open in another window. Close it to delete the database.</source>
         <translation>데이터베이스가 다른 창에서 열려 있습니다. 데이터베이스를 삭제하려면 해당 창을 닫으십시오.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="216"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="221"/>
         <source>The database &quot;%1&quot; with all its records and settings will be deleted.
 Delete the database?</source>
         <translation>&quot;%1&quot; 데이터베이스가 모든 레코드 및 설정과 함께 삭제됩니다.
 데이터베이스를 삭제하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="217"/>
-        <location filename="../client/desktop/unlock_dialog.cc" line="266"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="222"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="534"/>
         <source>Unnamed database</source>
         <translation>이름 없는 데이터베이스</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="224"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="229"/>
         <source>Unable to move the database to the trash. Delete it permanently?</source>
         <translation>데이터베이스를 휴지통으로 이동할 수 없습니다. 영구적으로 삭제하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="233"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="238"/>
         <source>Unable to delete the database.</source>
         <translation>데이터베이스를 삭제할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="271"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="538"/>
         <source>%1 (open)</source>
         <translation>%1 (열림)</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="292"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="318"/>
         <source>Database #1</source>
         <translation>데이터베이스 #1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="333"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="366"/>
         <source>Unable to open the database.</source>
         <translation>데이터베이스를 열 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="363"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="396"/>
         <source>Invalid master password.</source>
         <translation>잘못된 마스터 암호입니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="370"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="403"/>
         <source>Unable to unlock the database.</source>
         <translation>데이터베이스를 잠금 해제할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="387"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="420"/>
         <source>Passwords do not match.</source>
         <translation>암호가 일치하지 않습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="412"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="439"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="454"/>
         <source>Unable to create the database.</source>
         <translation>데이터베이스를 만들 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="441"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="483"/>
         <source>Unable to rename the database.</source>
         <translation>데이터베이스 이름을 바꿀 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="454"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="496"/>
         <source>Name cannot be empty.</source>
         <translation>이름은 비워 둘 수 없습니다.</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/unlock_dialog.cc" line="461"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="503"/>
         <source>Too long name. The maximum length of the name is %n characters.</source>
         <translation>
             <numerusform>이름이 너무 깁니다. 이름의 최대 길이는 %n자입니다.</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="469"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="511"/>
         <source>A database with this name already exists.</source>
         <translation>같은 이름의 데이터베이스가 이미 있습니다.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="507"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="538"/>
+        <source>%1 (default, open)</source>
+        <translation>%1 (기본, 열림)</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/unlock_dialog.cc" line="540"/>
+        <source>%1 (default)</source>
+        <translation>%1 (기본)</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/unlock_dialog.cc" line="562"/>
         <source>Enter the name and the master password of the new database.</source>
         <translation>새 데이터베이스의 이름과 마스터 암호를 입력하십시오.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="533"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="588"/>
         <source>Enter the master password to unlock the database.</source>
         <translation>데이터베이스의 잠금을 해제하려면 마스터 암호를 입력하십시오.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="535"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="590"/>
         <source>The master password of this database is remembered on this computer.</source>
         <translation>이 데이터베이스의 마스터 암호가 이 컴퓨터에 저장되어 있습니다.</translation>
     </message>
@@ -14191,12 +14568,13 @@ Delete the database?</source>
         <translation>마스터 암호를 설정할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../client/android/unlock_widget.cc" line="673"/>
+        <location filename="../client/android/unlock_widget.cc" line="668"/>
+        <location filename="../client/android/unlock_widget.cc" line="680"/>
         <source>Unable to create the database.</source>
         <translation>데이터베이스를 만들 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../client/android/unlock_widget.cc" line="705"/>
+        <location filename="../client/android/unlock_widget.cc" line="712"/>
         <source>Unable to rename the database.</source>
         <translation>데이터베이스 이름을 바꿀 수 없습니다.</translation>
     </message>
@@ -14209,7 +14587,7 @@ Delete the database?</source>
         <translation>업데이트</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="375"/>
+        <location filename="../common/desktop/update_dialog.cc" line="372"/>
         <source>Checking for updates</source>
         <translation>업데이트 확인 중</translation>
     </message>
@@ -14244,300 +14622,140 @@ Delete the database?</source>
         <translation>지금 업데이트!</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="380"/>
+        <location filename="../common/desktop/update_dialog.cc" line="377"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="72"/>
+        <location filename="../common/desktop/update_dialog.cc" line="71"/>
         <source>Receiving information...</source>
         <translation>정보를 받는 중...</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="159"/>
+        <location filename="../common/desktop/update_dialog.cc" line="156"/>
         <source>Install the update yourself: %1</source>
         <translation>업데이트를 직접 설치하십시오: %1</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="165"/>
+        <location filename="../common/desktop/update_dialog.cc" line="162"/>
         <source>An update will be downloaded. After the download is complete, the application will automatically close.</source>
         <translation>업데이트가 다운로드됩니다. 다운로드가 완료되면 응용 프로그램이 자동으로 닫힙니다.</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="167"/>
+        <location filename="../common/desktop/update_dialog.cc" line="164"/>
         <source>All connected sessions will be terminated. You cannot establish a connection until the update is complete.</source>
         <translation>연결된 모든 세션이 종료됩니다. 업데이트가 완료될 때까지 연결할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="169"/>
+        <location filename="../common/desktop/update_dialog.cc" line="166"/>
         <source>All unsaved data will be lost.</source>
         <translation>저장하지 않은 모든 데이터가 손실됩니다.</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="170"/>
+        <location filename="../common/desktop/update_dialog.cc" line="167"/>
         <source>Continue?</source>
         <translation>계속하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="200"/>
-        <location filename="../common/desktop/update_dialog.cc" line="221"/>
-        <location filename="../common/desktop/update_dialog.cc" line="246"/>
-        <location filename="../common/desktop/update_dialog.cc" line="342"/>
+        <location filename="../common/desktop/update_dialog.cc" line="197"/>
+        <location filename="../common/desktop/update_dialog.cc" line="218"/>
+        <location filename="../common/desktop/update_dialog.cc" line="243"/>
+        <location filename="../common/desktop/update_dialog.cc" line="339"/>
         <source>An error occurred while installing the update.</source>
         <translation>업데이트를 설치하는 동안 오류가 발생했습니다.</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="315"/>
+        <location filename="../common/desktop/update_dialog.cc" line="312"/>
         <source>An error occurred while downloading the update: %1</source>
         <translation>업데이트를 다운로드하는 동안 오류가 발생했습니다: %1</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="340"/>
+        <location filename="../common/desktop/update_dialog.cc" line="337"/>
         <source>The downloaded file is damaged.</source>
         <translation>다운로드한 파일이 손상되었습니다.</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="375"/>
+        <location filename="../common/desktop/update_dialog.cc" line="372"/>
         <source>Downloading the update</source>
         <translation>업데이트 다운로드 중</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="380"/>
+        <location filename="../common/desktop/update_dialog.cc" line="377"/>
         <source>Cancel</source>
         <translation>취소</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="292"/>
+        <location filename="../common/desktop/update_dialog.cc" line="289"/>
         <source>Unknown</source>
         <translation>알 수 없음</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="293"/>
+        <location filename="../common/desktop/update_dialog.cc" line="290"/>
         <source>Error retrieving update information.</source>
         <translation>업데이트 정보를 가져오는 동안 오류가 발생했습니다.</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="350"/>
+        <location filename="../common/desktop/update_dialog.cc" line="347"/>
         <source>Installing the update. Please wait.</source>
         <translation>업데이트를 설치하는 중입니다. 잠시 기다려 주십시오.</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="268"/>
+        <location filename="../common/desktop/update_dialog.cc" line="265"/>
         <source>No updates available.</source>
         <translation>사용 가능한 업데이트가 없습니다.</translation>
     </message>
 </context>
 <context>
-    <name>UpdateServerDialog</name>
+    <name>UpdateSettingsDialog</name>
     <message>
-        <location filename="../client/desktop/update_server_dialog.ui" line="14"/>
-        <source>Update Server</source>
-        <translation>업데이트 서버</translation>
+        <location filename="../client/desktop/update_settings_dialog.ui" line="14"/>
+        <source>Update Settings</source>
+        <translation>업데이트 설정</translation>
     </message>
     <message>
-        <location filename="../client/desktop/update_server_dialog.ui" line="25"/>
-        <source>Update server:</source>
-        <translation>업데이트 서버:</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/update_server_dialog.ui" line="35"/>
-        <source>Public key:</source>
-        <translation>공개 키:</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/update_server_dialog.ui" line="51"/>
-        <source>If the update server is not specified, the default one is used. If the public key is not specified, the built-in one is used.</source>
-        <translation>업데이트 서버를 지정하지 않으면 기본 서버가 사용됩니다. 공개 키를 지정하지 않으면 기본 제공 키가 사용됩니다.</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/update_server_dialog.cc" line="76"/>
-        <source>An invalid update server address was entered.</source>
-        <translation>잘못된 업데이트 서버 주소를 입력했습니다.</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/update_server_dialog.cc" line="84"/>
-        <source>Enter the update server address.</source>
-        <translation>업데이트 서버 주소를 입력하십시오.</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/update_server_dialog.cc" line="94"/>
-        <source>An invalid public key was entered.</source>
-        <translation>잘못된 공개 키를 입력했습니다.</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/update_server_dialog.cc" line="108"/>
-        <source>Failed to save the update server.</source>
-        <translation>업데이트 서버를 저장하지 못했습니다.</translation>
-    </message>
-</context>
-<context>
-    <name>UpdateSettingsWidget</name>
-    <message>
-        <location filename="../client/android/update_settings_widget.cc" line="65"/>
+        <location filename="../client/desktop/update_settings_dialog.ui" line="23"/>
         <source>Check for updates on startup</source>
         <translation>시작할 때 업데이트 확인</translation>
     </message>
     <message>
-        <location filename="../client/android/update_settings_widget.cc" line="76"/>
-        <location filename="../host/android/update_settings_widget.cc" line="73"/>
-        <source>Update channel</source>
-        <translation>업데이트 채널</translation>
+        <location filename="../client/desktop/update_settings_dialog.ui" line="32"/>
+        <source>Server:</source>
+        <translation>서버:</translation>
     </message>
     <message>
-        <location filename="../client/android/update_settings_widget.cc" line="77"/>
-        <location filename="../host/android/update_settings_widget.cc" line="74"/>
+        <location filename="../client/desktop/update_settings_dialog.ui" line="42"/>
+        <source>Channel:</source>
+        <translation>채널:</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/update_settings_dialog.ui" line="54"/>
+        <source>If the update server is not specified, the official one is used. Any other server must be a mirror of the official updates.</source>
+        <translation>업데이트 서버를 지정하지 않으면 공식 서버가 사용됩니다. 다른 서버는 반드시 공식 업데이트의 미러여야 합니다.</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/update_settings_dialog.cc" line="47"/>
         <source>Stable</source>
         <translation>안정 버전</translation>
     </message>
     <message>
-        <location filename="../client/android/update_settings_widget.cc" line="78"/>
-        <location filename="../host/android/update_settings_widget.cc" line="75"/>
+        <location filename="../client/desktop/update_settings_dialog.cc" line="48"/>
         <source>Beta</source>
         <translation>베타 버전</translation>
     </message>
     <message>
-        <location filename="../client/android/update_settings_widget.cc" line="79"/>
-        <location filename="../host/android/update_settings_widget.cc" line="76"/>
+        <location filename="../client/desktop/update_settings_dialog.cc" line="49"/>
         <source>Alpha</source>
         <translation>알파 버전</translation>
     </message>
     <message>
-        <location filename="../client/android/update_settings_widget.cc" line="81"/>
-        <location filename="../host/android/update_settings_widget.cc" line="78"/>
-        <source>Update server</source>
-        <translation>업데이트 서버</translation>
-    </message>
-    <message>
-        <location filename="../client/android/update_settings_widget.cc" line="83"/>
-        <location filename="../host/android/update_settings_widget.cc" line="80"/>
-        <source>Public key</source>
-        <translation>공개 키</translation>
-    </message>
-    <message>
-        <location filename="../client/android/update_settings_widget.cc" line="86"/>
-        <location filename="../host/android/update_settings_widget.cc" line="83"/>
-        <source>If the update server is not specified, the default one is used. If the public key is not specified, the built-in one is used.</source>
-        <translation>업데이트 서버를 지정하지 않으면 기본 서버가 사용됩니다. 공개 키를 지정하지 않으면 기본 제공 키가 사용됩니다.</translation>
-    </message>
-    <message>
-        <location filename="../client/android/update_settings_widget.cc" line="91"/>
-        <location filename="../host/android/update_settings_widget.cc" line="88"/>
-        <source>Check for updates</source>
-        <translation>업데이트 확인</translation>
-    </message>
-    <message>
-        <location filename="../client/android/update_settings_widget.cc" line="146"/>
-        <location filename="../client/android/update_settings_widget.cc" line="155"/>
-        <location filename="../client/android/update_settings_widget.cc" line="166"/>
-        <location filename="../host/android/update_settings_widget.cc" line="138"/>
-        <location filename="../host/android/update_settings_widget.cc" line="147"/>
-        <source>Error</source>
-        <translation>오류</translation>
-    </message>
-    <message>
-        <location filename="../client/android/update_settings_widget.cc" line="146"/>
-        <location filename="../host/android/update_settings_widget.cc" line="138"/>
+        <location filename="../client/desktop/update_settings_dialog.cc" line="95"/>
         <source>An invalid update server address was entered.</source>
         <translation>잘못된 업데이트 서버 주소를 입력했습니다.</translation>
     </message>
     <message>
-        <location filename="../client/android/update_settings_widget.cc" line="155"/>
-        <location filename="../host/android/update_settings_widget.cc" line="147"/>
-        <source>An invalid public key was entered.</source>
-        <translation>잘못된 공개 키를 입력했습니다.</translation>
-    </message>
-    <message>
-        <location filename="../client/android/update_settings_widget.cc" line="166"/>
-        <source>Failed to save the update server.</source>
-        <translation>업데이트 서버를 저장하지 못했습니다.</translation>
-    </message>
-</context>
-<context>
-    <name>UpdateWidget</name>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="76"/>
-        <location filename="../common/android/update_widget.cc" line="273"/>
-        <location filename="../common/android/update_widget.cc" line="282"/>
-        <location filename="../common/android/update_widget.cc" line="292"/>
-        <source>Update</source>
-        <translation>업데이트</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="82"/>
-        <source>Check again</source>
-        <translation>다시 확인</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="85"/>
-        <source>What&apos;s new</source>
-        <translation>새로운 기능</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="210"/>
-        <location filename="../common/android/update_widget.cc" line="359"/>
-        <source>Installed version: %1</source>
-        <translation>설치된 버전: %1</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="166"/>
-        <source>Receiving information...</source>
-        <translation>정보를 받는 중...</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="192"/>
-        <source>No updates available.</source>
-        <translation>사용 가능한 업데이트가 없습니다.</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="211"/>
-        <source>Error retrieving update information.</source>
-        <translation>업데이트 정보를 가져오는 동안 오류가 발생했습니다.</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="240"/>
-        <source>An error occurred while downloading the update: %1</source>
-        <translation>업데이트를 다운로드하는 동안 오류가 발생했습니다: %1</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="261"/>
-        <source>The downloaded file is damaged.</source>
-        <translation>다운로드한 파일이 손상되었습니다.</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="263"/>
-        <location filename="../common/android/update_widget.cc" line="319"/>
-        <source>An error occurred while installing the update.</source>
-        <translation>업데이트를 설치하는 동안 오류가 발생했습니다.</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="274"/>
-        <source>Install the update yourself: %1</source>
-        <translation>업데이트를 직접 설치하십시오: %1</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="283"/>
-        <source>To install the update, allow this application to install unknown apps on the next screen.</source>
-        <translation>업데이트를 설치하려면 다음 화면에서 이 응용 프로그램이 알 수 없는 앱을 설치하도록 허용하십시오.</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="284"/>
-        <source>Allow</source>
-        <translation>허용</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="293"/>
-        <source>An update will be downloaded. All connected sessions will be terminated and all unsaved data will be lost.</source>
-        <translation>업데이트가 다운로드됩니다. 연결된 모든 세션이 종료되고 저장하지 않은 모든 데이터가 손실됩니다.</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="294"/>
-        <source>Continue</source>
-        <translation>계속</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="333"/>
-        <source>Downloading the update. Please wait.</source>
-        <translation>업데이트를 다운로드하는 중입니다. 잠시 기다려 주십시오.</translation>
+        <location filename="../client/desktop/update_settings_dialog.cc" line="115"/>
+        <source>Failed to save the update settings.</source>
+        <translation>업데이트 설정을 저장하지 못했습니다.</translation>
     </message>
 </context>
 <context>

@@ -16,40 +16,24 @@
 // along with this program. If not, see <https://www.gnu.org/licenses/>.
 //
 
-#ifndef CLIENT_ANDROID_UPDATE_SETTINGS_WIDGET_H
-#define CLIENT_ANDROID_UPDATE_SETTINGS_WIDGET_H
+#ifndef BASE_UPDATE_UPDATE_SERVER_H
+#define BASE_UPDATE_UPDATE_SERVER_H
 
-#include "common/android/scroll_area.h"
+#include <QVersionNumber>
 
-class ComboBox;
-class LineEdit;
-class Switch;
-class TextArea;
-
-class UpdateSettingsWidget final : public ScrollArea
+// The source of the updates, the official server or a mirror of it.
+class UpdateServer
 {
-    Q_OBJECT
-
 public:
-    explicit UpdateSettingsWidget(QWidget* parent = nullptr);
-    ~UpdateSettingsWidget() final;
+    // An empty |server| means the official one.
+    static bool isOfficial(const QString& server);
 
-    void load();
-    void save();
-
-signals:
-    void sig_saved();
-    void sig_checkRequested();
+    // The directory the files of |version| lie in. The official server keeps them at |path| the
+    // manifest names, and a mirror keeps them in its files/<version> directory.
+    static QString filesPath(const QString& server, const QString& path, const QVersionNumber& version);
 
 private:
-    bool writeSettings();
-
-    Switch* check_on_startup_ = nullptr;
-    ComboBox* channel_ = nullptr;
-    LineEdit* server_ = nullptr;
-    TextArea* public_key_ = nullptr;
-
-    Q_DISABLE_COPY_MOVE(UpdateSettingsWidget)
+    Q_DISABLE_COPY_MOVE(UpdateServer)
 };
 
-#endif // CLIENT_ANDROID_UPDATE_SETTINGS_WIDGET_H
+#endif // BASE_UPDATE_UPDATE_SERVER_H

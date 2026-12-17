@@ -157,69 +157,74 @@
 <context>
     <name>AboutWidget</name>
     <message>
-        <location filename="../common/android/about_widget.cc" line="136"/>
-        <location filename="../common/android/about_widget.cc" line="140"/>
-        <location filename="../common/android/about_widget.cc" line="144"/>
+        <location filename="../common/android/about_widget.cc" line="137"/>
+        <location filename="../common/android/about_widget.cc" line="141"/>
+        <location filename="../common/android/about_widget.cc" line="145"/>
         <source>Logs</source>
         <translation>Loggar</translation>
     </message>
     <message>
-        <location filename="../common/android/about_widget.cc" line="136"/>
+        <location filename="../common/android/about_widget.cc" line="137"/>
         <source>The logs are saved to &quot;%1&quot;.</source>
         <translation>Loggarna har sparats till &quot;%1&quot;.</translation>
     </message>
     <message>
-        <location filename="../common/android/about_widget.cc" line="140"/>
+        <location filename="../common/android/about_widget.cc" line="141"/>
         <source>There are no logs to save.</source>
         <translation>Det finns inga loggar att spara.</translation>
     </message>
     <message>
-        <location filename="../common/android/about_widget.cc" line="144"/>
+        <location filename="../common/android/about_widget.cc" line="145"/>
         <source>Unable to save the logs.</source>
         <translation>Det går inte att spara loggarna.</translation>
     </message>
     <message>
-        <location filename="../common/android/about_widget.cc" line="153"/>
+        <location filename="../common/android/about_widget.cc" line="154"/>
         <source>Version: %1 (%2)</source>
         <translation>Version: %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../common/android/about_widget.cc" line="156"/>
+        <location filename="../common/android/about_widget.cc" line="157"/>
         <source>Aspia is free software released under GNU General Public License 3.</source>
         <translation>Aspia är fri programvara som ges ut under GNU General Public License 3.</translation>
     </message>
     <message>
-        <location filename="../common/android/about_widget.cc" line="157"/>
+        <location filename="../common/android/about_widget.cc" line="158"/>
         <source>You can get a copy of license here:</source>
         <translation>Du kan få en kopia av licensen här:</translation>
     </message>
     <message>
-        <location filename="../common/android/about_widget.cc" line="160"/>
+        <location filename="../common/android/about_widget.cc" line="162"/>
         <source>Links</source>
         <translation>Länkar</translation>
     </message>
     <message>
-        <location filename="../common/android/about_widget.cc" line="160"/>
+        <location filename="../common/android/about_widget.cc" line="162"/>
         <source>Home page:</source>
         <translation>Hemsida:</translation>
     </message>
     <message>
-        <location filename="../common/android/about_widget.cc" line="160"/>
+        <location filename="../common/android/about_widget.cc" line="162"/>
         <source>GitHub page:</source>
         <translation>GitHub-sida:</translation>
     </message>
     <message>
-        <location filename="../common/android/about_widget.cc" line="167"/>
+        <location filename="../common/android/about_widget.cc" line="163"/>
+        <source>Privacy policy:</source>
+        <translation>Integritetspolicy:</translation>
+    </message>
+    <message>
+        <location filename="../common/android/about_widget.cc" line="170"/>
         <source>Developers</source>
         <translation>Utvecklare</translation>
     </message>
     <message>
-        <location filename="../common/android/about_widget.cc" line="168"/>
+        <location filename="../common/android/about_widget.cc" line="171"/>
         <source>Translators</source>
         <translation>Översättare</translation>
     </message>
     <message>
-        <location filename="../common/android/about_widget.cc" line="169"/>
+        <location filename="../common/android/about_widget.cc" line="172"/>
         <source>Third-party components</source>
         <translation>Tredjepartskomponenter</translation>
     </message>
@@ -294,7 +299,7 @@
     <name>AddressBarModel</name>
     <message>
         <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="84"/>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="503"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="513"/>
         <source>Home Folder</source>
         <translation>Hemmapp</translation>
     </message>
@@ -325,93 +330,93 @@
     </message>
     <message>
         <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="108"/>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="524"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="534"/>
         <source>Internal Storage</source>
         <translation>Intern lagring</translation>
     </message>
     <message>
         <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="112"/>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="527"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="537"/>
         <source>SD Card</source>
         <translation>SD-kort</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="334"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="344"/>
         <source>Computer</source>
         <translation>Dator</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="451"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="461"/>
         <source>Name</source>
         <translation>Namn</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="454"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="464"/>
         <source>Type</source>
         <translation>Typ</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="488"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="498"/>
         <source>Optical Drive</source>
         <translation>Optisk enhet</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="491"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="501"/>
         <source>Removable Drive</source>
         <translation>Flyttbar enhet</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="494"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="504"/>
         <source>Fixed Drive</source>
         <translation>Fast enhet</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="497"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="507"/>
         <source>Network Drive</source>
         <translation>Nätverksenhet</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="500"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="510"/>
         <source>RAM Drive</source>
         <translation>RAM-enhet</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="506"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="516"/>
         <source>Desktop Folder</source>
         <translation>Skrivbordsmapp</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="509"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="519"/>
         <source>Downloads Folder</source>
         <translation>Nedladdningsmapp</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="512"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="522"/>
         <source>Documents Folder</source>
         <translation>Dokumentmapp</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="515"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="525"/>
         <source>Pictures Folder</source>
         <translation>Bildmapp</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="518"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="528"/>
         <source>Root Directory</source>
         <translation>Rotkatalog</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="521"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="531"/>
         <source>Camera Folder</source>
         <translation>Kameramapp</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="530"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="540"/>
         <source>Folder</source>
         <translation>Mapp</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="533"/>
+        <location filename="../client/desktop/file_transfer/address_bar_model.cc" line="543"/>
         <source>Unknown Drive</source>
         <translation>Okänd enhet</translation>
     </message>
@@ -419,33 +424,26 @@
 <context>
     <name>AndroidMainWindow</name>
     <message>
-        <location filename="../client/android/main_window.cc" line="149"/>
-        <location filename="../client/android/main_window.cc" line="340"/>
-        <location filename="../client/android/main_window.cc" line="388"/>
-        <source>Local</source>
-        <translation>Lokal</translation>
-    </message>
-    <message>
-        <location filename="../client/android/main_window.cc" line="150"/>
+        <location filename="../client/android/main_window.cc" line="164"/>
         <location filename="../client/android/main_window.cc" line="344"/>
         <location filename="../client/android/main_window.cc" line="408"/>
         <source>Remote</source>
         <translation>Fjärr</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="151"/>
+        <location filename="../client/android/main_window.cc" line="165"/>
         <location filename="../client/android/main_window.cc" line="348"/>
         <location filename="../client/android/main_window.cc" line="398"/>
         <source>Router</source>
         <translation>Router</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="152"/>
+        <location filename="../client/android/main_window.cc" line="166"/>
         <location filename="../client/android/main_window.cc" line="352"/>
         <location filename="../client/android/main_window.cc" line="418"/>
-        <location filename="../host/android/main_window.cc" line="84"/>
-        <location filename="../host/android/main_window.cc" line="100"/>
-        <location filename="../host/android/main_window.cc" line="390"/>
+        <location filename="../host/android/main_window.cc" line="86"/>
+        <location filename="../host/android/main_window.cc" line="102"/>
+        <location filename="../host/android/main_window.cc" line="402"/>
         <source>Settings</source>
         <translation>Inställningar</translation>
     </message>
@@ -455,52 +453,42 @@
         <translation>Det gick inte att hämta värdinformation från den lokala databasen.</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="751"/>
+        <location filename="../client/android/main_window.cc" line="744"/>
         <source>Router %1 presented a different key. If it was not reinstalled, someone may be intercepting the connection.</source>
         <translation>Routern %1 visade en annan nyckel. Om den inte har installerats om kan någon fånga upp anslutningen.</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="754"/>
+        <location filename="../client/android/main_window.cc" line="747"/>
         <source>Router key changed</source>
         <translation>Routernyckel ändrad</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="754"/>
+        <location filename="../client/android/main_window.cc" line="747"/>
         <source>Replace</source>
         <translation>Ersätt</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="763"/>
+        <location filename="../client/android/main_window.cc" line="756"/>
         <source>Error</source>
         <translation>Fel</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="763"/>
+        <location filename="../client/android/main_window.cc" line="756"/>
         <source>Failed to save the router.</source>
         <translation>Det gick inte att spara routern.</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="769"/>
-        <source>Update</source>
-        <translation>Uppdatera</translation>
-    </message>
-    <message>
-        <location filename="../client/android/main_window.cc" line="770"/>
-        <source>Version %1 is available.</source>
-        <translation>Version %1 är tillgänglig.</translation>
-    </message>
-    <message>
-        <location filename="../client/android/main_window.cc" line="828"/>
+        <location filename="../client/android/main_window.cc" line="805"/>
         <source>The host is reached through a router, but no router is set. Add a router or enter the address of the host instead of its ID.</source>
         <translation>Anslutningen till värden går via en router, men ingen router har angetts. Lägg till en router eller ange värdens adress i stället för dess ID.</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="831"/>
+        <location filename="../client/android/main_window.cc" line="808"/>
         <source>Failed to read the router.</source>
         <translation>Det gick inte att läsa routern.</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="840"/>
+        <location filename="../client/android/main_window.cc" line="817"/>
         <source>The router is turned off. Turn it on in the router settings to connect to this host.</source>
         <translation>Routern är inaktiverad. Aktivera den i routerinställningarna för att ansluta till den här värden.</translation>
     </message>
@@ -510,30 +498,32 @@
         <translation>Uppgifterna om värden är skadade. Redigera värden och ange dem igen.</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="826"/>
+        <location filename="../client/android/main_window.cc" line="163"/>
+        <location filename="../client/android/main_window.cc" line="340"/>
+        <location filename="../client/android/main_window.cc" line="388"/>
+        <source>Personal</source>
+        <translation>Personliga</translation>
+    </message>
+    <message>
+        <location filename="../client/android/main_window.cc" line="803"/>
         <source>The data of the router is damaged. Edit the router and enter it again.</source>
         <translation>Uppgifterna om routern är skadade. Redigera routern och ange dem igen.</translation>
     </message>
     <message>
         <location filename="../client/android/main_window.cc" line="509"/>
         <location filename="../client/android/main_window.cc" line="514"/>
-        <location filename="../client/android/main_window.cc" line="833"/>
-        <location filename="../client/android/main_window.cc" line="839"/>
-        <location filename="../host/android/main_window.cc" line="83"/>
-        <location filename="../host/android/main_window.cc" line="99"/>
-        <location filename="../host/android/main_window.cc" line="388"/>
+        <location filename="../client/android/main_window.cc" line="810"/>
+        <location filename="../client/android/main_window.cc" line="816"/>
+        <location filename="../host/android/main_window.cc" line="85"/>
+        <location filename="../host/android/main_window.cc" line="101"/>
+        <location filename="../host/android/main_window.cc" line="400"/>
         <source>Connection</source>
         <translation>Anslutning</translation>
     </message>
     <message>
-        <location filename="../host/android/main_window.cc" line="357"/>
+        <location filename="../host/android/main_window.cc" line="277"/>
         <source>Permissions</source>
         <translation>Behörigheter</translation>
-    </message>
-    <message>
-        <location filename="../client/android/main_window.cc" line="770"/>
-        <source>Open</source>
-        <translation>Öppna</translation>
     </message>
 </context>
 <context>
@@ -1025,7 +1015,7 @@
 <context>
     <name>Client</name>
     <message>
-        <location filename="../client/main.cc" line="94"/>
+        <location filename="../client/main.cc" line="188"/>
         <source>Unable to create a backup. Some records of the database are damaged. Fix or delete them.</source>
         <translation>Det gick inte att skapa en säkerhetskopia. Vissa poster i databasen är skadade. Åtgärda eller ta bort dem.</translation>
     </message>
@@ -1056,30 +1046,100 @@
         <translation>Vill du ange ett annat lösenord?</translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="88"/>
+        <location filename="../client/main.cc" line="83"/>
+        <source>Invalid session type: %1.</source>
+        <translation>Ogiltig sessionstyp: %1.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="129"/>
+        <source>No database to connect from.</source>
+        <translation>Det finns ingen databas att ansluta från.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="150"/>
+        <source>Invalid host address: %1.</source>
+        <translation>Ogiltig värdadress: %1.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="156"/>
+        <source>Invalid value of the environment variable %1.</source>
+        <translation>Ogiltigt värde för miljövariabeln %1.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="182"/>
         <source>Unable to create a backup in the directory &quot;%1&quot;.</source>
         <translation>Det gick inte att skapa en säkerhetskopia i katalogen &quot;%1&quot;.</translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="100"/>
+        <location filename="../client/main.cc" line="194"/>
         <source>Unable to create a backup.</source>
         <translation>Det gick inte att skapa en säkerhetskopia.</translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="242"/>
+        <location filename="../client/main.cc" line="336"/>
         <source>Unable to move the address book into the new format. The old address book is not changed, and the next start tries again. The details are in the log.</source>
         <translation>Det går inte att konvertera adressboken till det nya formatet. Den gamla adressboken har inte ändrats, och ett nytt försök görs vid nästa start. Mer information finns i loggen.</translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="249"/>
-        <location filename="../client/main.cc" line="266"/>
+        <location filename="../client/main.cc" line="343"/>
+        <location filename="../client/main.cc" line="374"/>
         <source>Aspia Client</source>
         <translation>Aspia Client</translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="263"/>
+        <location filename="../client/main.cc" line="357"/>
         <source>Show the database selection dialog.</source>
         <translation>Visa dialogrutan för val av databas.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="359"/>
+        <source>Connect to the host with the specified router ID or address.</source>
+        <translation>Anslut till värden med angivet router-ID eller angiven adress.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="361"/>
+        <source>Session type: desktop, file_transfer, system_info, chat or terminal.</source>
+        <translation>Sessionstyp: desktop, file_transfer, system_info, chat eller terminal.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="364"/>
+        <source>Host name shown in the titles of the session windows.</source>
+        <translation>Värdnamn som visas i sessionsfönstrens titlar.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="366"/>
+        <source>User name for the connection to the host by address.</source>
+        <translation>Användarnamn för anslutning till värden via adress.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="368"/>
+        <source>Read the password for the connection to the host by address from the standard input.</source>
+        <translation>Läs lösenordet för anslutning till värden via adress från standardindata.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="371"/>
+        <source>Name shown to the host when connecting to it.</source>
+        <translation>Namn som visas för värden vid anslutning till den.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="392"/>
+        <source>Option --%1 can be used only with --connect.</source>
+        <translation>Alternativet --%1 kan endast användas med --connect.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="404"/>
+        <source>Option --%1 cannot be used with a host ID.</source>
+        <translation>Alternativet --%1 kan inte användas med ett värd-ID.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="413"/>
+        <source>Options --select-database and --connect cannot be used together.</source>
+        <translation>Alternativen --select-database och --connect kan inte användas samtidigt.</translation>
+    </message>
+    <message>
+        <location filename="../client/main.cc" line="435"/>
+        <source>Invalid host ID: %1.</source>
+        <translation>Ogiltigt värd-ID: %1.</translation>
     </message>
 </context>
 <context>
@@ -1123,52 +1183,52 @@
 <context>
     <name>ClientWindow</name>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="273"/>
+        <location filename="../client/desktop/client_window.cc" line="357"/>
         <source>Session started.</source>
         <translation>Sessionen har startat.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="647"/>
+        <location filename="../client/desktop/client_window.cc" line="182"/>
         <source>The specified router is unavailable.</source>
         <translation>Den angivna routern är inte tillgänglig.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="649"/>
+        <location filename="../client/desktop/client_window.cc" line="184"/>
         <source>The data of the router is damaged. Edit the router and enter it again.</source>
         <translation>Uppgifterna om routern är skadade. Redigera routern och ange dem igen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="651"/>
+        <location filename="../client/desktop/client_window.cc" line="186"/>
         <source>The specified router is offline.</source>
         <translation>Den angivna routern är offline.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="285"/>
+        <location filename="../client/desktop/client_window.cc" line="369"/>
         <source>Connecting to host %1...</source>
         <translation>Ansluter till värden %1...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="289"/>
+        <location filename="../client/desktop/client_window.cc" line="373"/>
         <source>Connecting to host %1:%2...</source>
         <translation>Ansluter till värden %1:%2...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="330"/>
+        <location filename="../client/desktop/client_window.cc" line="414"/>
         <source>Host is unavailable yet. Waiting to reconnect...</source>
         <translation>Värden är inte tillgänglig ännu. Väntar på återanslutning...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="99"/>
+        <location filename="../client/desktop/client_window.cc" line="102"/>
         <source>Timeout waiting for reconnection to host.</source>
         <translation>Tidsgränsen för återanslutning till värden överskreds.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="350"/>
+        <location filename="../client/desktop/client_window.cc" line="429"/>
         <source>The Host version is newer than the Client version (%1 &gt; %2). Please update the application.</source>
         <translation>Värdversionen är nyare än klientversionen (%1 &gt; %2). Uppdatera programmet.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="592"/>
+        <location filename="../client/desktop/client_window.cc" line="672"/>
         <source>The key of host %1 does not match the key saved at the first connection.
 
 This happens when the host is reinstalled or its keys are recreated. Otherwise someone may be impersonating the host to intercept the connection and your password.
@@ -1181,22 +1241,23 @@ Detta händer när värden installeras om eller dess nycklar skapas på nytt. An
 Ersätta den sparade nyckeln och ansluta?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="607"/>
+        <location filename="../client/desktop/client_window.cc" line="687"/>
         <source>Failed to replace the key of the host.</source>
         <translation>Det gick inte att ersätta värdens nyckel.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="658"/>
+        <location filename="../client/desktop/client_window.cc" line="173"/>
+        <location filename="../client/desktop/client_window.cc" line="193"/>
         <source>Requesting connection to the host...</source>
         <translation>Begär anslutning till värden...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="666"/>
+        <location filename="../client/desktop/client_window.cc" line="203"/>
         <source>Connection offer received.</source>
         <translation>Anslutningserbjudande mottaget.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="680"/>
+        <location filename="../client/desktop/client_window.cc" line="218"/>
         <source>Error requesting connection via router.</source>
         <translation>Fel vid begäran om anslutning via routern.</translation>
     </message>
@@ -1205,487 +1266,477 @@ Ersätta den sparade nyckeln och ansluta?</translation>
     <name>ConfigDialog</name>
     <message>
         <location filename="../host/ui/config_dialog.ui" line="14"/>
-        <location filename="../host/ui/config_dialog.ui" line="178"/>
-        <location filename="../host/ui/config_dialog.cc" line="139"/>
+        <location filename="../host/ui/config_dialog.ui" line="60"/>
+        <location filename="../host/ui/config_dialog.cc" line="136"/>
         <source>Settings</source>
         <translation>Inställningar</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="24"/>
+        <location filename="../host/ui/config_dialog.ui" line="27"/>
         <source>General</source>
         <translation>Allmänt</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="38"/>
+        <location filename="../host/ui/config_dialog.ui" line="41"/>
         <source>Preferred video capturer:</source>
         <translation>Önskad metod för videofångst:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="57"/>
+        <location filename="../host/ui/config_dialog.ui" line="498"/>
         <source>Updates</source>
         <translation>Uppdateringar</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="90"/>
+        <location filename="../host/ui/config_dialog.ui" line="531"/>
         <source>Update channel:</source>
         <translation>Uppdateringskanal:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="108"/>
+        <location filename="../host/ui/config_dialog.ui" line="549"/>
         <source>Update server:</source>
         <translation>Uppdateringsserver:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="127"/>
-        <source>Public key:</source>
-        <translation>Offentlig nyckel:</translation>
-    </message>
-    <message>
-        <location filename="../host/ui/config_dialog.ui" line="141"/>
-        <source>If the update server is not specified, the default one is used. If the public key is not specified, the built-in one is used.</source>
-        <translation>Om ingen uppdateringsserver anges används standardservern. Om ingen offentlig nyckel anges används den inbyggda nyckeln.</translation>
-    </message>
-    <message>
-        <location filename="../host/ui/config_dialog.ui" line="228"/>
+        <location filename="../host/ui/config_dialog.ui" line="110"/>
         <source>Network</source>
         <translation>Nätverk</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="276"/>
+        <location filename="../host/ui/config_dialog.ui" line="158"/>
         <source>Proxy</source>
         <translation>Proxyserver</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="282"/>
+        <location filename="../host/ui/config_dialog.ui" line="164"/>
         <source>Type:</source>
         <translation>Typ:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="306"/>
+        <location filename="../host/ui/config_dialog.ui" line="188"/>
         <source>Port:</source>
         <translation>Port:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="326"/>
+        <location filename="../host/ui/config_dialog.ui" line="208"/>
         <source>User Name:</source>
         <translation>Användarnamn:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="336"/>
+        <location filename="../host/ui/config_dialog.ui" line="218"/>
         <source>Password:</source>
         <translation>Lösenord:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="616"/>
-        <location filename="../host/ui/config_dialog.ui" line="727"/>
+        <location filename="../host/ui/config_dialog.ui" line="568"/>
+        <source>If the update server is not specified, the official one is used. Any other server must be a mirror of the official updates.</source>
+        <translation>Om ingen uppdateringsserver anges används den officiella servern. Alla andra servrar måste vara speglar av de officiella uppdateringarna.</translation>
+    </message>
+    <message>
+        <location filename="../host/ui/config_dialog.ui" line="620"/>
+        <source>Update settings are managed by the router.</source>
+        <translation>Uppdateringsinställningarna hanteras av routern.</translation>
+    </message>
+    <message>
+        <location filename="../host/ui/config_dialog.ui" line="631"/>
+        <location filename="../host/ui/config_dialog.ui" line="742"/>
         <source>Users</source>
         <translation>Användare</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="630"/>
+        <location filename="../host/ui/config_dialog.ui" line="645"/>
         <source>Add new user</source>
         <translation>Lägg till ny användare</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="656"/>
+        <location filename="../host/ui/config_dialog.ui" line="671"/>
         <source>Edit user</source>
         <translation>Redigera användare</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="682"/>
+        <location filename="../host/ui/config_dialog.ui" line="697"/>
         <source>Delete user</source>
         <translation>Ta bort användare</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="166"/>
+        <location filename="../host/ui/config_dialog.ui" line="593"/>
         <source>Check for updates</source>
         <translation>Sök efter uppdateringar</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="750"/>
+        <location filename="../host/ui/config_dialog.ui" line="765"/>
         <source>Add</source>
         <translation>Lägg till</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="759"/>
+        <location filename="../host/ui/config_dialog.ui" line="774"/>
         <source>Modify</source>
         <translation>Ändra</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="768"/>
+        <location filename="../host/ui/config_dialog.ui" line="783"/>
         <source>Delete</source>
         <translation>Ta bort</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="548"/>
+        <location filename="../host/ui/config_dialog.ui" line="430"/>
         <source>Router</source>
         <translation>Router</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="554"/>
+        <location filename="../host/ui/config_dialog.ui" line="436"/>
         <source>Enable the use of a router</source>
         <translation>Aktivera användning av router</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="296"/>
-        <location filename="../host/ui/config_dialog.ui" line="566"/>
+        <location filename="../host/ui/config_dialog.ui" line="178"/>
+        <location filename="../host/ui/config_dialog.ui" line="448"/>
         <source>Address:</source>
         <translation>Adress:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="585"/>
+        <location filename="../host/ui/config_dialog.ui" line="467"/>
         <source>Public Key:</source>
         <translation>Offentlig nyckel:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="388"/>
+        <location filename="../host/ui/config_dialog.ui" line="270"/>
         <source>Change password</source>
         <translation>Byt lösenord</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="363"/>
+        <location filename="../host/ui/config_dialog.ui" line="245"/>
         <source>Security</source>
         <translation>Säkerhet</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="369"/>
+        <location filename="../host/ui/config_dialog.ui" line="251"/>
         <source>Password Protection of Settings</source>
         <translation>Lösenordsskydd för inställningar</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="405"/>
+        <location filename="../host/ui/config_dialog.ui" line="287"/>
         <source>One-time Password</source>
         <translation>Engångslösenord</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="411"/>
+        <location filename="../host/ui/config_dialog.ui" line="293"/>
         <source>Enable one-time password</source>
         <translation>Aktivera engångslösenord</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="448"/>
+        <location filename="../host/ui/config_dialog.ui" line="330"/>
         <source>Characters count:</source>
         <translation>Antal tecken:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="434"/>
+        <location filename="../host/ui/config_dialog.ui" line="316"/>
         <source>Characters:</source>
         <translation>Tecken:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="470"/>
+        <location filename="../host/ui/config_dialog.ui" line="352"/>
         <source>Connection Confirmation</source>
         <translation>Anslutningsbekräftelse</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="476"/>
+        <location filename="../host/ui/config_dialog.ui" line="358"/>
         <source>Require confirmation when connected to a computer</source>
         <translation>Kräv bekräftelse vid anslutning till datorn</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="485"/>
+        <location filename="../host/ui/config_dialog.ui" line="367"/>
         <source>Automatic confirmation of connection via:</source>
         <translation>Automatisk bekräftelse av anslutning via:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="420"/>
+        <location filename="../host/ui/config_dialog.ui" line="302"/>
         <source>Change password:</source>
         <translation>Byt lösenord:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="499"/>
+        <location filename="../host/ui/config_dialog.ui" line="381"/>
         <source>If there is no active user:</source>
         <translation>Om det inte finns någon aktiv användare:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="599"/>
+        <location filename="../host/ui/config_dialog.ui" line="481"/>
         <source>A router is required to connect to a computer if there is no direct connection (bypass NAT). Aspia does not provide a public router, but you can install your own. You can download the router on the &lt;a href=&quot;https://aspia.org&quot;&gt;official website&lt;/a&gt;.</source>
         <translation>En router krävs för att ansluta till en dator om det inte finns någon direktanslutning (kringgå NAT). Aspia tillhandahåller ingen offentlig router, men du kan installera din egen. Du kan ladda ner routern på den &lt;a href=&quot;https://aspia.org&quot;&gt;officiella webbplatsen&lt;/a&gt;.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="30"/>
-        <location filename="../host/ui/config_dialog.ui" line="234"/>
+        <location filename="../host/ui/config_dialog.ui" line="33"/>
+        <location filename="../host/ui/config_dialog.ui" line="116"/>
         <source>Common</source>
         <translation>Allmänt</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="240"/>
+        <location filename="../host/ui/config_dialog.ui" line="122"/>
         <source>Incoming port:</source>
         <translation>Inkommande port:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="524"/>
+        <location filename="../host/ui/config_dialog.ui" line="406"/>
         <source>Disable Aspia shutdown</source>
         <translation>Inaktivera avstängning av Aspia</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="518"/>
+        <location filename="../host/ui/config_dialog.ui" line="400"/>
         <source>Other</source>
         <translation>Övrigt</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="63"/>
+        <location filename="../host/ui/config_dialog.ui" line="504"/>
         <source>Automatic checking and installation of updates</source>
         <translation>Automatisk kontroll och installation av uppdateringar</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="72"/>
+        <location filename="../host/ui/config_dialog.ui" line="513"/>
         <source>Check for updates:</source>
         <translation>Sök efter uppdateringar:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="141"/>
+        <location filename="../host/ui/config_dialog.cc" line="138"/>
         <source>Installer</source>
         <translation>Installationspaket</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="143"/>
+        <location filename="../host/ui/config_dialog.cc" line="140"/>
         <source>Quick Support</source>
         <translation>Quick Support</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="150"/>
+        <location filename="../host/ui/config_dialog.cc" line="303"/>
         <source>Once a day</source>
         <translation>En gång om dagen</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="151"/>
+        <location filename="../host/ui/config_dialog.cc" line="304"/>
         <source>Once a week</source>
         <translation>En gång i veckan</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="152"/>
+        <location filename="../host/ui/config_dialog.cc" line="305"/>
         <source>Once a month</source>
         <translation>En gång i månaden</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="154"/>
+        <location filename="../host/ui/config_dialog.cc" line="307"/>
         <source>Stable</source>
         <translation>Stabil</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="155"/>
+        <location filename="../host/ui/config_dialog.cc" line="308"/>
         <source>Beta</source>
         <translation>Beta</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="156"/>
+        <location filename="../host/ui/config_dialog.cc" line="309"/>
         <source>Alpha</source>
         <translation>Alfa</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="199"/>
+        <location filename="../host/ui/config_dialog.cc" line="148"/>
         <source>Default</source>
         <translation>Standard</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="233"/>
+        <location filename="../host/ui/config_dialog.cc" line="182"/>
         <source>No proxy</source>
         <translation>Ingen proxyserver</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="270"/>
+        <location filename="../host/ui/config_dialog.cc" line="219"/>
         <source>On reboot</source>
         <translation>Vid omstart</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="271"/>
+        <location filename="../host/ui/config_dialog.cc" line="220"/>
         <source>Every 5 minutes</source>
         <translation>Var 5:e minut</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="272"/>
+        <location filename="../host/ui/config_dialog.cc" line="221"/>
         <source>Every 30 minutes</source>
         <translation>Var 30:e minut</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="273"/>
+        <location filename="../host/ui/config_dialog.cc" line="222"/>
         <source>Every 1 hour</source>
         <translation>Varje timme</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="274"/>
+        <location filename="../host/ui/config_dialog.cc" line="223"/>
         <source>Every 6 hours</source>
         <translation>Var 6:e timme</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="275"/>
+        <location filename="../host/ui/config_dialog.cc" line="224"/>
         <source>Every 12 hours</source>
         <translation>Var 12:e timme</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="283"/>
+        <location filename="../host/ui/config_dialog.cc" line="232"/>
         <source>Letters and digits</source>
         <translation>Bokstäver och siffror</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="286"/>
+        <location filename="../host/ui/config_dialog.cc" line="235"/>
         <source>Letters</source>
         <translation>Bokstäver</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="288"/>
+        <location filename="../host/ui/config_dialog.cc" line="237"/>
         <source>Digits</source>
         <translation>Siffror</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="305"/>
+        <location filename="../host/ui/config_dialog.cc" line="254"/>
         <source>Never</source>
         <translation>Aldrig</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="306"/>
+        <location filename="../host/ui/config_dialog.cc" line="255"/>
         <source>15 seconds</source>
         <translation>15 sekunder</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="307"/>
+        <location filename="../host/ui/config_dialog.cc" line="256"/>
         <source>30 seconds</source>
         <translation>30 sekunder</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="308"/>
+        <location filename="../host/ui/config_dialog.cc" line="257"/>
         <source>45 seconds</source>
         <translation>45 sekunder</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="309"/>
+        <location filename="../host/ui/config_dialog.cc" line="258"/>
         <source>60 seconds</source>
         <translation>60 sekunder</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="317"/>
+        <location filename="../host/ui/config_dialog.cc" line="266"/>
         <source>Accept connection</source>
         <translation>Acceptera anslutning</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="318"/>
+        <location filename="../host/ui/config_dialog.cc" line="267"/>
         <source>Reject connection</source>
         <translation>Avvisa anslutning</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="518"/>
+        <location filename="../host/ui/config_dialog.cc" line="508"/>
         <source>Are you sure you want to delete user &quot;%1&quot;?</source>
         <translation>Är du säker på att du vill ta bort användaren &quot;%1&quot;?</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="546"/>
-        <location filename="../host/ui/config_dialog.cc" line="580"/>
+        <location filename="../host/ui/config_dialog.cc" line="536"/>
+        <location filename="../host/ui/config_dialog.cc" line="570"/>
         <source>An error occurred while processing the password.</source>
         <translation>Ett fel uppstod vid bearbetning av lösenordet.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="563"/>
+        <location filename="../host/ui/config_dialog.cc" line="553"/>
         <source>Settings storage is unavailable.</source>
         <translation>Inställningslagringen är inte tillgänglig.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="197"/>
-        <location filename="../host/ui/config_dialog.cc" line="594"/>
+        <location filename="../host/ui/config_dialog.ui" line="79"/>
+        <location filename="../host/ui/config_dialog.cc" line="584"/>
         <source>Import</source>
         <translation>Importera</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="594"/>
-        <location filename="../host/ui/config_dialog.cc" line="611"/>
+        <location filename="../host/ui/config_dialog.cc" line="584"/>
+        <location filename="../host/ui/config_dialog.cc" line="601"/>
         <source>JSON-files (*.json)</source>
         <translation>JSON-filer (*.json)</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="204"/>
-        <location filename="../host/ui/config_dialog.cc" line="611"/>
-        <location filename="../host/ui/config_dialog.cc" line="636"/>
-        <location filename="../host/ui/config_dialog.cc" line="671"/>
+        <location filename="../host/ui/config_dialog.ui" line="86"/>
+        <location filename="../host/ui/config_dialog.cc" line="601"/>
+        <location filename="../host/ui/config_dialog.cc" line="626"/>
+        <location filename="../host/ui/config_dialog.cc" line="661"/>
         <source>Export</source>
         <translation>Exportera</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="636"/>
+        <location filename="../host/ui/config_dialog.cc" line="626"/>
         <source>MSI-files (*.msi)</source>
         <translation>MSI-filer (*.msi)</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="646"/>
+        <location filename="../host/ui/config_dialog.cc" line="636"/>
         <source>The installer was successfully exported.</source>
         <translation>Installationspaketet har exporterats.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="650"/>
+        <location filename="../host/ui/config_dialog.cc" line="640"/>
         <source>The installed host package was not found.</source>
         <translation>Det installerade värdpaketet hittades inte.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="654"/>
+        <location filename="../host/ui/config_dialog.cc" line="644"/>
         <source>The installed version of the host does not support exporting the installer.</source>
         <translation>Den installerade versionen av värden stöder inte export av installationspaketet.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="658"/>
+        <location filename="../host/ui/config_dialog.cc" line="648"/>
         <source>Unable to export the installer.</source>
         <translation>Det går inte att exportera installationspaketet.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="671"/>
+        <location filename="../host/ui/config_dialog.cc" line="661"/>
         <source>Executable files (*.exe)</source>
         <translation>Körbara filer (*.exe)</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="681"/>
+        <location filename="../host/ui/config_dialog.cc" line="671"/>
         <source>The portable version was successfully exported.</source>
         <translation>Den portabla versionen har exporterats.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="685"/>
+        <location filename="../host/ui/config_dialog.cc" line="675"/>
         <source>The portable version works only through a router. Set up the connection to the router and save the settings.</source>
         <translation>Den portabla versionen fungerar endast via en router. Konfigurera anslutningen till routern och spara inställningarna.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="689"/>
+        <location filename="../host/ui/config_dialog.cc" line="679"/>
         <source>Unable to export the portable version.</source>
         <translation>Det går inte att exportera den portabla versionen.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="710"/>
+        <location filename="../host/ui/config_dialog.cc" line="700"/>
         <source>The configuration can not be written. Make sure that you have sufficient rights to write.</source>
         <translation>Konfigurationen kan inte skrivas. Kontrollera att du har tillräckliga skrivrättigheter.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="726"/>
+        <location filename="../host/ui/config_dialog.cc" line="715"/>
         <source>An invalid update server address was entered.</source>
         <translation>En ogiltig adress till uppdateringsservern angavs.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="734"/>
-        <source>Enter the update server address.</source>
-        <translation>Ange uppdateringsserverns adress.</translation>
-    </message>
-    <message>
-        <location filename="../host/ui/config_dialog.cc" line="746"/>
-        <source>An invalid public key was entered.</source>
-        <translation>En ogiltig offentlig nyckel angavs.</translation>
-    </message>
-    <message>
-        <location filename="../host/ui/config_dialog.cc" line="765"/>
+        <location filename="../host/ui/config_dialog.cc" line="735"/>
         <source>Incorrect proxy address entered.</source>
         <translation>Felaktig proxyserveradress angavs.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="777"/>
+        <location filename="../host/ui/config_dialog.cc" line="747"/>
         <source>Incorrect router address entered.</source>
         <translation>Felaktig routeradress angavs.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="787"/>
+        <location filename="../host/ui/config_dialog.cc" line="757"/>
         <source>Incorrect router public key entered.</source>
         <translation>Felaktig offentlig nyckel för routern angavs.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="960"/>
+        <location filename="../host/ui/config_dialog.cc" line="928"/>
         <source>Install</source>
         <translation>Installera</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="965"/>
+        <location filename="../host/ui/config_dialog.cc" line="933"/>
         <source>Remove</source>
         <translation>Ta bort</translation>
     </message>
@@ -3342,44 +3393,44 @@ Ersatta inloggningsuppgifter: %2</translation>
         <translation>Det gick inte att hämta listan över filer: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="303"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="306"/>
         <source>Failed to create directory: %1</source>
         <translation>Det gick inte att skapa katalogen: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="315"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="318"/>
         <source>Failed to rename item: %1</source>
         <translation>Det gick inte att byta namn på objektet: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="461"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="464"/>
         <source>%1 object(s) selected</source>
         <translation>%1 objekt markerade</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="522"/>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="541"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="525"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="544"/>
         <source>Folder name can not be empty.</source>
         <translation>Mappnamnet får inte vara tomt.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="528"/>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="547"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="531"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="550"/>
         <source>Name contains invalid characters.</source>
         <translation>Namnet innehåller ogiltiga tecken.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="489"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="492"/>
         <source>&amp;Send	F11</source>
         <translation>&amp;Skicka	F11</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="490"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="493"/>
         <source>&amp;Delete	Delete</source>
         <translation>&amp;Ta bort	Delete</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="500"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="503"/>
         <source>&amp;Create Folder</source>
         <translation>&amp;Skapa mapp</translation>
     </message>
@@ -3732,7 +3783,7 @@ Ersatta inloggningsuppgifter: %2</translation>
         <translation>Fjärrdator</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_transfer_window.cc" line="358"/>
+        <location filename="../client/desktop/file_transfer/file_transfer_window.cc" line="359"/>
         <source>Session error: %1</source>
         <translation>Sessionsfel: %1</translation>
     </message>
@@ -3919,17 +3970,17 @@ Ersatta inloggningsuppgifter: %2</translation>
 <context>
     <name>GuiApplication</name>
     <message>
-        <location filename="../base/gui_application.cc" line="811"/>
+        <location filename="../base/gui_application.cc" line="820"/>
         <source>Dark</source>
         <translation>Mörkt</translation>
     </message>
     <message>
-        <location filename="../base/gui_application.cc" line="813"/>
+        <location filename="../base/gui_application.cc" line="822"/>
         <source>Light</source>
         <translation>Ljust</translation>
     </message>
     <message>
-        <location filename="../base/gui_application.cc" line="814"/>
+        <location filename="../base/gui_application.cc" line="823"/>
         <source>Auto</source>
         <translation>Auto</translation>
     </message>
@@ -3974,72 +4025,97 @@ Ersatta inloggningsuppgifter: %2</translation>
 <context>
     <name>HostListModel</name>
     <message>
-        <location filename="../client/desktop/management/host_list_model.cc" line="232"/>
+        <location filename="../client/desktop/management/host_list_model.cc" line="236"/>
         <source>Host ID</source>
         <translation>Värd-ID</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/host_list_model.cc" line="235"/>
+        <location filename="../client/desktop/management/host_list_model.cc" line="239"/>
         <source>Display Name</source>
         <translation>Visningsnamn</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/host_list_model.cc" line="238"/>
+        <location filename="../client/desktop/management/host_list_model.cc" line="242"/>
         <source>Computer Name</source>
         <translation>Datornamn</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/host_list_model.cc" line="241"/>
+        <location filename="../client/desktop/management/host_list_model.cc" line="245"/>
         <source>Address</source>
         <translation>Adress</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/host_list_model.cc" line="244"/>
+        <location filename="../client/desktop/management/host_list_model.cc" line="248"/>
         <source>Comment</source>
         <translation>Kommentar</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/host_list_model.cc" line="247"/>
+        <location filename="../client/desktop/management/host_list_model.cc" line="251"/>
         <source>Space</source>
         <translation>Utrymme</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/host_list_model.cc" line="250"/>
+        <location filename="../client/desktop/management/host_list_model.cc" line="254"/>
         <source>Operating System</source>
         <translation>Operativsystem</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/host_list_model.cc" line="253"/>
+        <location filename="../client/desktop/management/host_list_model.cc" line="257"/>
         <source>Version</source>
         <translation>Version</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/host_list_model.cc" line="256"/>
+        <location filename="../client/desktop/management/host_list_model.cc" line="260"/>
+        <source>Update Channel</source>
+        <translation>Uppdateringskanal</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/host_list_model.cc" line="263"/>
         <source>Architecture</source>
         <translation>Arkitektur</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/host_list_model.cc" line="259"/>
+        <location filename="../client/desktop/management/host_list_model.cc" line="266"/>
         <source>Last Connection</source>
         <translation>Senaste anslutning</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/host_list_model.cc" line="262"/>
+        <location filename="../client/desktop/management/host_list_model.cc" line="269"/>
         <source>Last Modify</source>
         <translation>Senast ändrad</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/host_list_model.cc" line="265"/>
+        <location filename="../client/desktop/management/host_list_model.cc" line="272"/>
         <source>Status</source>
         <translation>Status</translation>
     </message>
     <message>
         <location filename="../client/desktop/management/host_list_model.cc" line="313"/>
+        <source>None</source>
+        <translation>Ingen</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/host_list_model.cc" line="315"/>
+        <source>Stable</source>
+        <translation>Stabil</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/host_list_model.cc" line="317"/>
+        <source>Beta</source>
+        <translation>Beta</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/host_list_model.cc" line="319"/>
+        <source>Alpha</source>
+        <translation>Alfa</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/host_list_model.cc" line="333"/>
         <source>Online</source>
         <translation>Online</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/host_list_model.cc" line="313"/>
+        <location filename="../client/desktop/management/host_list_model.cc" line="333"/>
         <source>Offline</source>
         <translation>Offline</translation>
     </message>
@@ -4354,11 +4430,6 @@ Ersatta inloggningsuppgifter: %2</translation>
         <translation>Det gick inte att läsa gruppen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/local_group_dialog.cc" line="222"/>
-        <source>Local</source>
-        <translation>Lokal</translation>
-    </message>
-    <message>
         <location filename="../client/desktop/management/local_group_dialog.cc" line="101"/>
         <source>Name cannot be empty.</source>
         <translation>Namnet får inte vara tomt.</translation>
@@ -4399,6 +4470,11 @@ Ersatta inloggningsuppgifter: %2</translation>
         <location filename="../client/desktop/management/local_group_dialog.cc" line="169"/>
         <source>Unable to modify group</source>
         <translation>Det går inte att ändra gruppen</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/local_group_dialog.cc" line="222"/>
+        <source>Personal</source>
+        <translation>Personliga</translation>
     </message>
 </context>
 <context>
@@ -4547,11 +4623,6 @@ Ersatta inloggningsuppgifter: %2</translation>
         <translation>Lägg till värd</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/local_host_dialog.cc" line="322"/>
-        <source>Local</source>
-        <translation>Lokal</translation>
-    </message>
-    <message>
         <location filename="../client/desktop/management/local_host_dialog.cc" line="152"/>
         <source>Name cannot be empty.</source>
         <translation>Namnet får inte vara tomt.</translation>
@@ -4621,6 +4692,11 @@ Ersatta inloggningsuppgifter: %2</translation>
         <location filename="../client/desktop/management/local_host_dialog.cc" line="307"/>
         <source>Failed to read the list of groups.</source>
         <translation>Det gick inte att läsa listan över grupper.</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/local_host_dialog.cc" line="322"/>
+        <source>Personal</source>
+        <translation>Personliga</translation>
     </message>
     <message>
         <location filename="../client/desktop/management/local_host_dialog.cc" line="339"/>
@@ -4839,16 +4915,6 @@ Ersatta inloggningsuppgifter: %2</translation>
         <translation>Importerade routervärdar: %1</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="407"/>
-        <source>Local groups imported: %1</source>
-        <translation>Importerade lokala grupper: %1</translation>
-    </message>
-    <message>
-        <location filename="../client/android/local_widget.cc" line="408"/>
-        <source>Local hosts imported: %1</source>
-        <translation>Importerade lokala värdar: %1</translation>
-    </message>
-    <message>
         <location filename="../client/android/local_widget.cc" line="409"/>
         <source>Credentials imported: %1</source>
         <translation>Importerade inloggningsuppgifter: %1</translation>
@@ -4919,6 +4985,16 @@ Ersatta inloggningsuppgifter: %2</translation>
         <location filename="../client/android/local_widget.cc" line="404"/>
         <source>Router imported</source>
         <translation>Router importerad</translation>
+    </message>
+    <message>
+        <location filename="../client/android/local_widget.cc" line="407"/>
+        <source>Personal groups imported: %1</source>
+        <translation>Importerade personliga grupper: %1</translation>
+    </message>
+    <message>
+        <location filename="../client/android/local_widget.cc" line="408"/>
+        <source>Personal hosts imported: %1</source>
+        <translation>Importerade personliga värdar: %1</translation>
     </message>
     <message>
         <location filename="../client/android/local_widget.cc" line="443"/>
@@ -5185,7 +5261,7 @@ Ersatta inloggningsuppgifter: %2</translation>
     </message>
     <message>
         <location filename="../client/desktop/management_tab.ui" line="110"/>
-        <location filename="../client/desktop/management_tab.cc" line="2075"/>
+        <location filename="../client/desktop/management_tab.cc" line="2154"/>
         <source>Delete Host</source>
         <translation>Ta bort värd</translation>
     </message>
@@ -5273,6 +5349,7 @@ Ersatta inloggningsuppgifter: %2</translation>
     </message>
     <message>
         <location filename="../client/desktop/management_tab.ui" line="320"/>
+        <location filename="../client/desktop/management_tab.ui" line="347"/>
         <source>Check for Updates</source>
         <translation>Sök efter uppdateringar</translation>
     </message>
@@ -5287,69 +5364,74 @@ Ersatta inloggningsuppgifter: %2</translation>
         <translation>Godkänn</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.ui" line="347"/>
+        <location filename="../client/desktop/management_tab.ui" line="356"/>
+        <source>Select Channels</source>
+        <translation>Välj kanaler</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management_tab.ui" line="365"/>
         <source>Save...</source>
         <translation>Spara...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.ui" line="350"/>
+        <location filename="../client/desktop/management_tab.ui" line="368"/>
         <source>Ctrl+S</source>
         <translation>Ctrl+S</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.ui" line="359"/>
+        <location filename="../client/desktop/management_tab.ui" line="377"/>
         <source>Reload</source>
         <translation>Läs in igen</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.ui" line="362"/>
+        <location filename="../client/desktop/management_tab.ui" line="380"/>
         <source>F5</source>
         <translation>F5</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.ui" line="371"/>
+        <location filename="../client/desktop/management_tab.ui" line="389"/>
         <source>Create Backup...</source>
         <translation>Skapa säkerhetskopia...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.ui" line="380"/>
+        <location filename="../client/desktop/management_tab.ui" line="398"/>
         <source>Restore from Backup...</source>
         <translation>Återställ från säkerhetskopia...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.ui" line="388"/>
+        <location filename="../client/desktop/management_tab.ui" line="406"/>
         <source>Auto-refresh Status</source>
         <translation>Uppdatera status automatiskt</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1045"/>
+        <location filename="../client/desktop/management_tab.cc" line="1071"/>
         <source>(copy)</source>
         <translation>(kopia)</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1015"/>
-        <location filename="../client/desktop/management_tab.cc" line="1094"/>
-        <location filename="../client/desktop/management_tab.cc" line="2329"/>
+        <location filename="../client/desktop/management_tab.cc" line="1041"/>
+        <location filename="../client/desktop/management_tab.cc" line="1120"/>
+        <location filename="../client/desktop/management_tab.cc" line="2456"/>
         <source>Failed to retrieve host information from the local database.</source>
         <translation>Det gick inte att hämta värdinformation från den lokala databasen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="847"/>
+        <location filename="../client/desktop/management_tab.cc" line="873"/>
         <source>The &quot;%1&quot; session type is not available for Quick Support.</source>
         <translation>Sessionstypen &quot;%1&quot; är inte tillgänglig för Quick Support.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1050"/>
+        <location filename="../client/desktop/management_tab.cc" line="1076"/>
         <source>Failed to add the host to the local database.</source>
         <translation>Det gick inte att lägga till värden i den lokala databasen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1112"/>
+        <location filename="../client/desktop/management_tab.cc" line="1138"/>
         <source>Are you sure you want to delete host &quot;%1&quot;?</source>
         <translation>Är du säker på att du vill ta bort värden &quot;%1&quot;?</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management_tab.cc" line="1114"/>
+        <location filename="../client/desktop/management_tab.cc" line="1140"/>
         <source>Are you sure you want to delete %n hosts?</source>
         <translation>
             <numerusform>Är du säker på att du vill ta bort %n värd?</numerusform>
@@ -5357,12 +5439,12 @@ Ersatta inloggningsuppgifter: %2</translation>
         </translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1143"/>
+        <location filename="../client/desktop/management_tab.cc" line="1169"/>
         <source>Unable to remove host</source>
         <translation>Det går inte att ta bort värden</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management_tab.cc" line="1145"/>
+        <location filename="../client/desktop/management_tab.cc" line="1171"/>
         <source>Failed to delete %n of the selected hosts.</source>
         <translation>
             <numerusform>Det gick inte att ta bort %n av de valda värdarna.</numerusform>
@@ -5370,59 +5452,79 @@ Ersatta inloggningsuppgifter: %2</translation>
         </translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1211"/>
-        <location filename="../client/desktop/management_tab.cc" line="1291"/>
-        <location filename="../client/desktop/management_tab.cc" line="1324"/>
-        <location filename="../client/desktop/management_tab.cc" line="1347"/>
+        <location filename="../client/desktop/management_tab.cc" line="1239"/>
+        <location filename="../client/desktop/management_tab.cc" line="1319"/>
+        <location filename="../client/desktop/management_tab.cc" line="1352"/>
+        <location filename="../client/desktop/management_tab.cc" line="1375"/>
         <source>Copy Row</source>
         <translation>Kopiera rad</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1212"/>
-        <location filename="../client/desktop/management_tab.cc" line="1292"/>
-        <location filename="../client/desktop/management_tab.cc" line="1325"/>
-        <location filename="../client/desktop/management_tab.cc" line="1348"/>
+        <location filename="../client/desktop/management_tab.cc" line="1240"/>
+        <location filename="../client/desktop/management_tab.cc" line="1320"/>
+        <location filename="../client/desktop/management_tab.cc" line="1353"/>
+        <location filename="../client/desktop/management_tab.cc" line="1376"/>
         <source>Copy Value</source>
         <translation>Kopiera värde</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1609"/>
+        <location filename="../client/desktop/management_tab.cc" line="1650"/>
         <source>Failed to delete the group.</source>
         <translation>Det gick inte att ta bort gruppen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1647"/>
-        <location filename="../client/desktop/management_tab.cc" line="1703"/>
+        <location filename="../client/desktop/management_tab.cc" line="1688"/>
+        <location filename="../client/desktop/management_tab.cc" line="1744"/>
         <source>The database is not available.</source>
         <translation>Databasen är inte tillgänglig.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1653"/>
+        <location filename="../client/desktop/management_tab.cc" line="1694"/>
         <source>Create Backup</source>
         <translation>Skapa säkerhetskopia</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1685"/>
+        <location filename="../client/desktop/management_tab.cc" line="1726"/>
         <source>Router exported</source>
         <translation>Router exporterad</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1723"/>
+        <location filename="../client/desktop/management_tab.cc" line="1729"/>
+        <source>Personal groups exported: %1</source>
+        <translation>Exporterade personliga grupper: %1</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management_tab.cc" line="1730"/>
+        <source>Personal hosts exported: %1</source>
+        <translation>Exporterade personliga värdar: %1</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management_tab.cc" line="1764"/>
         <source>Everything stored now is deleted and replaced with what the backup holds. The synchronized data on the router and on the other devices of the account saved in the backup will be replaced as well. Continue?</source>
         <translation>Allt som är lagrat nu tas bort och ersätts med det som säkerhetskopian innehåller. Synkroniserade data på routern och på de andra enheterna för det konto som sparats i säkerhetskopian ersätts också. Fortsätta?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1790"/>
+        <location filename="../client/desktop/management_tab.cc" line="1831"/>
         <source>Router imported</source>
         <translation>Router importerad</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1848"/>
+        <location filename="../client/desktop/management_tab.cc" line="1834"/>
+        <source>Personal groups imported: %1</source>
+        <translation>Importerade personliga grupper: %1</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management_tab.cc" line="1835"/>
+        <source>Personal hosts imported: %1</source>
+        <translation>Importerade personliga värdar: %1</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management_tab.cc" line="1889"/>
         <source>Are you sure you want to disconnect host &quot;%1&quot;?</source>
         <translation>Är du säker på att du vill koppla från värden &quot;%1&quot;?</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management_tab.cc" line="1850"/>
+        <location filename="../client/desktop/management_tab.cc" line="1891"/>
         <source>Are you sure you want to disconnect %n hosts?</source>
         <translation>
             <numerusform>Är du säker på att du vill koppla från %n värd?</numerusform>
@@ -5430,7 +5532,7 @@ Ersatta inloggningsuppgifter: %2</translation>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management_tab.cc" line="1861"/>
+        <location filename="../client/desktop/management_tab.cc" line="1902"/>
         <source>Failed to disconnect %n of the selected hosts.</source>
         <translation>
             <numerusform>Det gick inte att koppla från %n av de valda värdarna.</numerusform>
@@ -5438,12 +5540,12 @@ Ersatta inloggningsuppgifter: %2</translation>
         </translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1883"/>
+        <location filename="../client/desktop/management_tab.cc" line="1924"/>
         <source>Deleting a host will result in all its configuration for connecting to the router being deleted, and the application will be uninstalled on the host. This operation is irreversible. Are you sure you want to do this?</source>
         <translation>Om värden tas bort raderas hela dess konfiguration för anslutning till routern, och programmet avinstalleras på värden. Åtgärden kan inte ångras. Är du säker på att du vill göra detta?</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management_tab.cc" line="1888"/>
+        <location filename="../client/desktop/management_tab.cc" line="1929"/>
         <source>%n hosts will be deleted.</source>
         <translation>
             <numerusform>%n värd kommer att tas bort.</numerusform>
@@ -5451,7 +5553,7 @@ Ersatta inloggningsuppgifter: %2</translation>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management_tab.cc" line="1899"/>
+        <location filename="../client/desktop/management_tab.cc" line="1940"/>
         <source>Failed to remove %n of the selected hosts.</source>
         <translation>
             <numerusform>Det gick inte att ta bort %n av de valda värdarna.</numerusform>
@@ -5459,15 +5561,23 @@ Ersatta inloggningsuppgifter: %2</translation>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management_tab.cc" line="1923"/>
+        <location filename="../client/desktop/management_tab.cc" line="1964"/>
         <source>Failed to check for updates on %n of the selected hosts.</source>
         <translation>
             <numerusform>Det gick inte att söka efter uppdateringar på %n av de valda värdarna.</numerusform>
             <numerusform>Det gick inte att söka efter uppdateringar på %n av de valda värdarna.</numerusform>
         </translation>
     </message>
+    <message numerus="yes">
+        <location filename="../client/desktop/management_tab.cc" line="1988"/>
+        <source>Failed to change the update channel of %n of the selected hosts.</source>
+        <translation>
+            <numerusform>Det gick inte att ändra uppdateringskanalen för %n av de valda värdarna.</numerusform>
+            <numerusform>Det gick inte att ändra uppdateringskanalen för %n av de valda värdarna.</numerusform>
+        </translation>
+    </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2025"/>
+        <location filename="../client/desktop/management_tab.cc" line="2104"/>
         <source>The key of router %1 does not match the key saved at the first connection.
 
 This happens when the router is reinstalled or its keys are recreated. Otherwise someone may be impersonating the router to intercept the connection and your password.
@@ -5480,189 +5590,194 @@ Detta händer när routern installeras om eller dess nycklar skapas på nytt. An
 Ersätta den sparade nyckeln och ansluta?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2039"/>
+        <location filename="../client/desktop/management_tab.cc" line="2118"/>
         <source>Failed to save the router.</source>
         <translation>Det gick inte att spara routern.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2134"/>
+        <location filename="../client/desktop/management_tab.cc" line="2215"/>
         <source>Delete Hosts</source>
         <translation>Ta bort värdar</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2324"/>
+        <location filename="../client/desktop/management_tab.cc" line="2364"/>
+        <source>Update Channel</source>
+        <translation>Uppdateringskanal</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management_tab.cc" line="2370"/>
+        <source>Stable</source>
+        <translation>Stabil</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management_tab.cc" line="2371"/>
+        <source>Beta</source>
+        <translation>Beta</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management_tab.cc" line="2372"/>
+        <source>Alpha</source>
+        <translation>Alfa</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management_tab.cc" line="2373"/>
+        <source>No Automatic Updates</source>
+        <translation>Inga automatiska uppdateringar</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management_tab.cc" line="2451"/>
         <source>The data of the host is damaged. Edit the host and enter it again.</source>
         <translation>Uppgifterna om värden är skadade. Redigera värden och ange dem igen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2344"/>
+        <location filename="../client/desktop/management_tab.cc" line="2471"/>
         <source>The data of the router is damaged. Edit the router and enter it again.</source>
         <translation>Uppgifterna om routern är skadade. Redigera routern och ange dem igen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2350"/>
+        <location filename="../client/desktop/management_tab.cc" line="2477"/>
         <source>The host is reached through a router, but no router is set. Add a router or enter the address of the host instead of its ID.</source>
         <translation>Anslutningen till värden går via en router, men ingen router har angetts. Lägg till en router eller ange värdens adress i stället för dess ID.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2357"/>
+        <location filename="../client/desktop/management_tab.cc" line="2484"/>
         <source>Failed to read the router.</source>
         <translation>Det gick inte att läsa routern.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2363"/>
+        <location filename="../client/desktop/management_tab.cc" line="2490"/>
         <source>The router is turned off. Turn it on in the router settings to connect to this host.</source>
         <translation>Routern är inaktiverad. Aktivera den i routerinställningarna för att ansluta till den här värden.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1678"/>
+        <location filename="../client/desktop/management_tab.cc" line="1719"/>
         <source>Failed to create the backup.</source>
         <translation>Det gick inte att skapa säkerhetskopian.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1682"/>
+        <location filename="../client/desktop/management_tab.cc" line="1723"/>
         <source>Export completed successfully.</source>
         <translation>Exporten slutfördes.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1687"/>
+        <location filename="../client/desktop/management_tab.cc" line="1728"/>
         <source>Router hosts exported: %1</source>
         <translation>Exporterade routervärdar: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1688"/>
-        <source>Local groups exported: %1</source>
-        <translation>Exporterade lokala grupper: %1</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/management_tab.cc" line="1689"/>
-        <source>Local hosts exported: %1</source>
-        <translation>Exporterade lokala värdar: %1</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/management_tab.cc" line="1690"/>
+        <location filename="../client/desktop/management_tab.cc" line="1731"/>
         <source>Credentials exported: %1</source>
         <translation>Exporterade inloggningsuppgifter: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1691"/>
+        <location filename="../client/desktop/management_tab.cc" line="1732"/>
         <source>Profiles exported: %1</source>
         <translation>Exporterade profiler: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1709"/>
-        <location filename="../client/desktop/management_tab.cc" line="1744"/>
+        <location filename="../client/desktop/management_tab.cc" line="1750"/>
+        <location filename="../client/desktop/management_tab.cc" line="1785"/>
         <source>Restore from Backup</source>
         <translation>Återställ från säkerhetskopia</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1726"/>
+        <location filename="../client/desktop/management_tab.cc" line="1767"/>
         <source>Everything stored now is deleted and replaced with what the backup holds. Continue?</source>
         <translation>Allt som är lagrat nu tas bort och ersätts med det som säkerhetskopian innehåller. Fortsätta?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1746"/>
+        <location filename="../client/desktop/management_tab.cc" line="1787"/>
         <source>The backup was made on another installation. Enter the master password used there.</source>
         <translation>Säkerhetskopian skapades på en annan installation. Ange huvudlösenordet som användes där.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1771"/>
+        <location filename="../client/desktop/management_tab.cc" line="1812"/>
         <source>The backup carries no data, so nothing was changed.</source>
         <translation>Säkerhetskopian innehåller inga data, så inget ändrades.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1779"/>
+        <location filename="../client/desktop/management_tab.cc" line="1820"/>
         <source>The file is not a valid backup.</source>
         <translation>Filen är inte en giltig säkerhetskopia.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1783"/>
+        <location filename="../client/desktop/management_tab.cc" line="1824"/>
         <source>Failed to restore from the backup.</source>
         <translation>Det gick inte att återställa från säkerhetskopian.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1787"/>
+        <location filename="../client/desktop/management_tab.cc" line="1828"/>
         <source>Import completed successfully.</source>
         <translation>Importen slutfördes.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1792"/>
+        <location filename="../client/desktop/management_tab.cc" line="1833"/>
         <source>Router hosts imported: %1</source>
         <translation>Importerade routervärdar: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1793"/>
-        <source>Local groups imported: %1</source>
-        <translation>Importerade lokala grupper: %1</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/management_tab.cc" line="1794"/>
-        <source>Local hosts imported: %1</source>
-        <translation>Importerade lokala värdar: %1</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/management_tab.cc" line="1795"/>
+        <location filename="../client/desktop/management_tab.cc" line="1836"/>
         <source>Credentials imported: %1</source>
         <translation>Importerade inloggningsuppgifter: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1796"/>
+        <location filename="../client/desktop/management_tab.cc" line="1837"/>
         <source>Profiles imported: %1</source>
         <translation>Importerade profiler: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1654"/>
-        <location filename="../client/desktop/management_tab.cc" line="1710"/>
+        <location filename="../client/desktop/management_tab.cc" line="1695"/>
+        <location filename="../client/desktop/management_tab.cc" line="1751"/>
         <source>Aspia Backup (*.aspia-backup);;All files (*)</source>
         <translation>Aspia-säkerhetskopia (*.aspia-backup);;Alla filer (*)</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1670"/>
+        <location filename="../client/desktop/management_tab.cc" line="1711"/>
         <source>Unable to write the file.</source>
         <translation>Det går inte att skriva filen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1775"/>
+        <location filename="../client/desktop/management_tab.cc" line="1816"/>
         <source>Unable to read the file.</source>
         <translation>Det går inte att läsa filen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1474"/>
+        <location filename="../client/desktop/management_tab.cc" line="1515"/>
         <source>Are you sure you want to delete space &quot;%1&quot;?</source>
         <translation>Är du säker på att du vill ta bort utrymmet &quot;%1&quot;?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1494"/>
+        <location filename="../client/desktop/management_tab.cc" line="1535"/>
         <source>Failed to delete the space.</source>
         <translation>Det gick inte att ta bort utrymmet.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1591"/>
+        <location filename="../client/desktop/management_tab.cc" line="1632"/>
         <source>Are you sure you want to delete the group &quot;%1&quot;? Hosts assigned to this group or its subgroups will be moved to the space root.</source>
         <translation>Är du säker på att du vill ta bort gruppen &quot;%1&quot;? Värdar som tillhör denna grupp eller dess undergrupper flyttas till utrymmets rot.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1674"/>
+        <location filename="../client/desktop/management_tab.cc" line="1715"/>
         <source>Some records of the database are damaged. Fix or delete them and try again.</source>
         <translation>Vissa poster i databasen är skadade. Åtgärda eller ta bort dem och försök igen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1763"/>
+        <location filename="../client/desktop/management_tab.cc" line="1804"/>
         <source>Unable to decrypt the file with the specified password.</source>
         <translation>Det går inte att dekryptera filen med det angivna lösenordet.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1767"/>
+        <location filename="../client/desktop/management_tab.cc" line="1808"/>
         <source>Unsupported file format version.</source>
         <translation>Filformatversionen stöds inte.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2370"/>
+        <location filename="../client/desktop/management_tab.cc" line="2497"/>
         <source>The host has an invalid host ID.</source>
         <translation>Värden har ett ogiltigt värd-ID.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2379"/>
+        <location filename="../client/desktop/management_tab.cc" line="2506"/>
         <source>The host has an incorrect address.</source>
         <translation>Värden har en felaktig adress.</translation>
     </message>
@@ -5873,7 +5988,7 @@ Ersätta den sparade nyckeln och ansluta?</translation>
 <context>
     <name>NetworkWorker</name>
     <message>
-        <location filename="../client/workers/network_worker.cc" line="401"/>
+        <location filename="../client/workers/network_worker.cc" line="402"/>
         <source>Failed to connect to the relay server</source>
         <translation>Det gick inte att ansluta till reläservern</translation>
     </message>
@@ -6129,39 +6244,65 @@ Ersätta den sparade nyckeln och ansluta?</translation>
 <context>
     <name>PermissionsWidget</name>
     <message>
-        <location filename="../host/android/permissions_widget.cc" line="59"/>
+        <location filename="../host/android/permissions_widget.cc" line="63"/>
         <source>The following permissions are required for the app to work. Grant them in the system settings.</source>
         <translation>Följande behörigheter krävs för att programmet ska fungera. Bevilja dem i systeminställningarna.</translation>
     </message>
     <message>
-        <location filename="../host/android/permissions_widget.cc" line="72"/>
+        <location filename="../host/android/permissions_widget.cc" line="76"/>
+        <location filename="../host/android/permissions_widget.cc" line="241"/>
         <source>Accessibility service</source>
         <translation>Tillgänglighetstjänst</translation>
     </message>
     <message>
-        <location filename="../host/android/permissions_widget.cc" line="73"/>
+        <location filename="../host/android/permissions_widget.cc" line="77"/>
         <source>Display over other apps</source>
         <translation>Visa ovanpå andra appar</translation>
     </message>
     <message>
-        <location filename="../host/android/permissions_widget.cc" line="74"/>
+        <location filename="../host/android/permissions_widget.cc" line="78"/>
         <source>Notifications</source>
         <translation>Aviseringar</translation>
     </message>
     <message>
-        <location filename="../host/android/permissions_widget.cc" line="86"/>
+        <location filename="../host/android/permissions_widget.cc" line="90"/>
         <source>Open</source>
         <translation>Öppna</translation>
     </message>
     <message>
-        <location filename="../host/android/permissions_widget.cc" line="87"/>
+        <location filename="../host/android/permissions_widget.cc" line="91"/>
         <source>Granted</source>
         <translation>Beviljad</translation>
     </message>
     <message>
-        <location filename="../host/android/permissions_widget.cc" line="103"/>
+        <location filename="../host/android/permissions_widget.cc" line="110"/>
         <source>The service is turned on, but Android has stopped it. Turn it off and on again.</source>
         <translation>Tjänsten är påslagen, men Android har stoppat den. Stäng av den och slå på den igen.</translation>
+    </message>
+    <message>
+        <location filename="../host/android/permissions_widget.cc" line="181"/>
+        <source>Aspia Host uses the AccessibilityService API of Android so that the user you allow to connect can control this device. During a session, the application performs the taps, gestures, key presses and text input sent by that user.</source>
+        <translation>Aspia Host använder AccessibilityService API i Android för att användaren som du tillåter att ansluta ska kunna styra den här enheten. Under en session utför programmet de tryck, gester, tangenttryckningar och den textinmatning som användaren skickar.</translation>
+    </message>
+    <message>
+        <location filename="../host/android/permissions_widget.cc" line="184"/>
+        <source>The service is also used to show the menu of Aspia Host over other applications.</source>
+        <translation>Tjänsten används också för att visa menyn för Aspia Host ovanpå andra program.</translation>
+    </message>
+    <message>
+        <location filename="../host/android/permissions_widget.cc" line="185"/>
+        <source>The service is not used to collect or store the contents of other applications. You can turn it off at any time in the settings of Android.</source>
+        <translation>Tjänsten används inte för att samla in eller lagra innehållet i andra program. Du kan när som helst stänga av den i Android-inställningarna.</translation>
+    </message>
+    <message>
+        <location filename="../host/android/permissions_widget.cc" line="199"/>
+        <source>Decline</source>
+        <translation>Avböj</translation>
+    </message>
+    <message>
+        <location filename="../host/android/permissions_widget.cc" line="200"/>
+        <source>Agree</source>
+        <translation>Godkänn</translation>
     </message>
 </context>
 <context>
@@ -6285,37 +6426,42 @@ Ersätta den sparade nyckeln och ansluta?</translation>
     </message>
     <message>
         <location filename="../client/android/profile_editor.cc" line="78"/>
+        <source>Some settings have no effect if Aspia Host or the operating system it runs on does not support them.</source>
+        <translation>Vissa inställningar har ingen effekt om de inte stöds av Aspia Host eller det operativsystem som det körs på.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/profile_editor.cc" line="82"/>
         <source>Save</source>
         <translation>Spara</translation>
     </message>
     <message>
-        <location filename="../client/android/profile_editor.cc" line="80"/>
-        <location filename="../client/android/profile_editor.cc" line="325"/>
+        <location filename="../client/android/profile_editor.cc" line="84"/>
+        <location filename="../client/android/profile_editor.cc" line="332"/>
         <source>Delete</source>
         <translation>Ta bort</translation>
     </message>
     <message>
-        <location filename="../client/android/profile_editor.cc" line="92"/>
+        <location filename="../client/android/profile_editor.cc" line="96"/>
         <source>Remote Desktop</source>
         <translation>Fjärrskrivbord</translation>
     </message>
     <message>
-        <location filename="../client/android/profile_editor.cc" line="104"/>
+        <location filename="../client/android/profile_editor.cc" line="108"/>
         <source>UDP Connections</source>
         <translation>UDP-anslutningar</translation>
     </message>
     <message>
-        <location filename="../client/android/profile_editor.cc" line="195"/>
+        <location filename="../client/android/profile_editor.cc" line="202"/>
         <source>The profile is damaged. Fix or delete it.</source>
         <translation>Profilen är skadad. Åtgärda eller ta bort den.</translation>
     </message>
     <message>
-        <location filename="../client/android/profile_editor.cc" line="235"/>
+        <location filename="../client/android/profile_editor.cc" line="242"/>
         <source>Name cannot be empty.</source>
         <translation>Namnet får inte vara tomt.</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/android/profile_editor.cc" line="242"/>
+        <location filename="../client/android/profile_editor.cc" line="249"/>
         <source>Too long name. The maximum length of the name is %n characters.</source>
         <translation>
             <numerusform>För långt namn. Namnets maximala längd är %n tecken.</numerusform>
@@ -6323,32 +6469,32 @@ Ersätta den sparade nyckeln och ansluta?</translation>
         </translation>
     </message>
     <message>
-        <location filename="../client/android/profile_editor.cc" line="252"/>
+        <location filename="../client/android/profile_editor.cc" line="259"/>
         <source>Default</source>
         <translation>Standard</translation>
     </message>
     <message>
-        <location filename="../client/android/profile_editor.cc" line="264"/>
+        <location filename="../client/android/profile_editor.cc" line="271"/>
         <source>A profile with this name already exists.</source>
         <translation>En profil med detta namn finns redan.</translation>
     </message>
     <message>
-        <location filename="../client/android/profile_editor.cc" line="313"/>
+        <location filename="../client/android/profile_editor.cc" line="320"/>
         <source>Failed to save the profile.</source>
         <translation>Det gick inte att spara profilen.</translation>
     </message>
     <message>
-        <location filename="../client/android/profile_editor.cc" line="324"/>
+        <location filename="../client/android/profile_editor.cc" line="331"/>
         <source>Delete Profile</source>
         <translation>Ta bort profil</translation>
     </message>
     <message>
-        <location filename="../client/android/profile_editor.cc" line="325"/>
+        <location filename="../client/android/profile_editor.cc" line="332"/>
         <source>Delete the profile &quot;%1&quot;?</source>
         <translation>Ta bort profilen &quot;%1&quot;?</translation>
     </message>
     <message>
-        <location filename="../client/android/profile_editor.cc" line="332"/>
+        <location filename="../client/android/profile_editor.cc" line="339"/>
         <source>Failed to delete the profile.</source>
         <translation>Det gick inte att ta bort profilen.</translation>
     </message>
@@ -6471,114 +6617,119 @@ Ersätta den sparade nyckeln och ansluta?</translation>
         <translation>Tillåt UPnP-protokoll</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.ui" line="332"/>
+        <location filename="../client/desktop/profiles_tab.ui" line="341"/>
+        <source>Some settings have no effect if Aspia Host or the operating system it runs on does not support them.</source>
+        <translation>Vissa inställningar har ingen effekt om de inte stöds av Aspia Host eller det operativsystem som det körs på.</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/profiles_tab.ui" line="357"/>
         <source>Add Profile...</source>
         <translation>Lägg till profil...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.ui" line="341"/>
+        <location filename="../client/desktop/profiles_tab.ui" line="366"/>
         <source>Rename Profile...</source>
         <translation>Byt namn på profil...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.ui" line="350"/>
+        <location filename="../client/desktop/profiles_tab.ui" line="375"/>
         <source>Delete Profile</source>
         <translation>Ta bort profil</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="97"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="102"/>
         <source>None</source>
         <translation>Ingen</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="102"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="107"/>
         <source>Automatic</source>
         <translation>Automatisk</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="103"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="108"/>
         <source>Low</source>
         <translation>Låg</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="104"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="109"/>
         <source>Medium</source>
         <translation>Medel</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="105"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="110"/>
         <source>High</source>
         <translation>Hög</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="188"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="193"/>
         <source>Add Profile</source>
         <translation>Lägg till profil</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="198"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="203"/>
         <source>Unable to add profile.</source>
         <translation>Det går inte att lägga till profilen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="220"/>
-        <location filename="../client/desktop/profiles_tab.cc" line="231"/>
-        <location filename="../client/desktop/profiles_tab.cc" line="389"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="225"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="236"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="394"/>
         <source>Failed to read the profile.</source>
         <translation>Det gick inte att läsa profilen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="224"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="229"/>
         <source>Rename Profile</source>
         <translation>Byt namn på profil</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="239"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="244"/>
         <source>Unable to rename profile.</source>
         <translation>Det går inte att byta namn på profilen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="257"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="262"/>
         <source>Are you sure you want to delete profile &quot;%1&quot;?</source>
         <translation>Är du säker på att du vill ta bort profilen &quot;%1&quot;?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="265"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="270"/>
         <source>Unable to delete profile.</source>
         <translation>Det går inte att ta bort profilen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="307"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="312"/>
         <source>Choose path</source>
         <translation>Välj sökväg</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="326"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="331"/>
         <source>Failed to read the list of profiles.</source>
         <translation>Det gick inte att läsa listan över profiler.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="337"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="342"/>
         <source>Default</source>
         <translation>Standard</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="387"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="392"/>
         <source>The profile is damaged. Fix or delete it.</source>
         <translation>Profilen är skadad. Åtgärda eller ta bort den.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="489"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="494"/>
         <source>Name:</source>
         <translation>Namn:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="500"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="505"/>
         <source>Name cannot be empty.</source>
         <translation>Namnet får inte vara tomt.</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/profiles_tab.cc" line="507"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="512"/>
         <source>Too long name. The maximum length of the name is %n characters.</source>
         <translation>
             <numerusform>För långt namn. Namnets maximala längd är %n tecken.</numerusform>
@@ -6586,12 +6737,12 @@ Ersätta den sparade nyckeln och ansluta?</translation>
         </translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="525"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="530"/>
         <source>A profile with this name already exists.</source>
         <translation>En profil med detta namn finns redan.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/profiles_tab.cc" line="556"/>
+        <location filename="../client/desktop/profiles_tab.cc" line="561"/>
         <source>Unable to save profile.</source>
         <translation>Det går inte att spara profilen.</translation>
     </message>
@@ -6661,6 +6812,19 @@ Ersätta den sparade nyckeln och ansluta?</translation>
     </message>
 </context>
 <context>
+    <name>QGnomeTheme</name>
+    <message>
+        <location filename="../base/gui_application.cc" line="115"/>
+        <source>&amp;OK</source>
+        <translation>&amp;OK</translation>
+    </message>
+    <message>
+        <location filename="../base/gui_application.cc" line="116"/>
+        <source>&amp;Cancel</source>
+        <translation>&amp;Avbryt</translation>
+    </message>
+</context>
+<context>
     <name>QGuiApplication</name>
     <message>
         <location filename="../base/gui_application.cc" line="84"/>
@@ -6721,6 +6885,19 @@ Ersätta den sparade nyckeln och ansluta?</translation>
     </message>
 </context>
 <context>
+    <name>QPlatformTheme</name>
+    <message>
+        <location filename="../base/gui_application.cc" line="113"/>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <location filename="../base/gui_application.cc" line="114"/>
+        <source>Cancel</source>
+        <translation>Avbryt</translation>
+    </message>
+</context>
+<context>
     <name>QWidgetTextControl</name>
     <message>
         <location filename="../base/gui_application.cc" line="97"/>
@@ -6771,17 +6948,17 @@ Ersätta den sparade nyckeln och ansluta?</translation>
         <translation>Snabbanslutning</translation>
     </message>
     <message>
-        <location filename="../client/desktop/quick_connect_dialog.cc" line="66"/>
+        <location filename="../client/desktop/quick_connect_dialog.cc" line="67"/>
         <source>Host name, IP address or ID</source>
         <translation>Värdnamn, IP-adress eller ID</translation>
     </message>
     <message>
-        <location filename="../client/desktop/quick_connect_dialog.cc" line="61"/>
+        <location filename="../client/desktop/quick_connect_dialog.cc" line="62"/>
         <source>Connect</source>
         <translation>Anslut</translation>
     </message>
     <message>
-        <location filename="../client/desktop/quick_connect_dialog.cc" line="118"/>
+        <location filename="../client/desktop/quick_connect_dialog.cc" line="119"/>
         <source>An invalid host address was entered.</source>
         <translation>En ogiltig värdadress angavs.</translation>
     </message>
@@ -7082,85 +7259,85 @@ Ersätta den sparade nyckeln och ansluta?</translation>
 <context>
     <name>RouterController</name>
     <message>
-        <location filename="../client/router/router_controller.cc" line="173"/>
+        <location filename="../client/router/router_controller.cc" line="172"/>
         <source>Data synchronization will be reset after connecting to router %1.</source>
         <translation>Datasynkroniseringen återställs efter anslutning till routern %1.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="209"/>
-        <location filename="../client/router/router_controller.cc" line="290"/>
-        <location filename="../client/router/router_controller.cc" line="315"/>
-        <location filename="../client/router/router_controller.cc" line="542"/>
+        <location filename="../client/router/router_controller.cc" line="208"/>
+        <location filename="../client/router/router_controller.cc" line="289"/>
+        <location filename="../client/router/router_controller.cc" line="314"/>
+        <location filename="../client/router/router_controller.cc" line="544"/>
         <source>Connecting to router %1...</source>
         <translation>Ansluter till routern %1...</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="334"/>
+        <location filename="../client/router/router_controller.cc" line="333"/>
         <source>Event history cleared.</source>
         <translation>Händelsehistoriken har rensats.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="377"/>
+        <location filename="../client/router/router_controller.cc" line="376"/>
         <source>Too many failed attempts. Router %1 accepts codes again in about %2 min.</source>
         <translation>För många misslyckade försök. Routern %1 accepterar koder igen om cirka %2 min.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="383"/>
+        <location filename="../client/router/router_controller.cc" line="382"/>
         <source>The code was not accepted by router %1.</source>
         <translation>Koden accepterades inte av routern %1.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="385"/>
+        <location filename="../client/router/router_controller.cc" line="384"/>
         <source>Router %1 is waiting for a two-factor code.</source>
         <translation>Routern %1 väntar på en tvåfaktorskod.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="415"/>
+        <location filename="../client/router/router_controller.cc" line="414"/>
         <source>Connection to router %1 established.</source>
         <translation>Anslutningen till routern %1 har upprättats.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="441"/>
+        <location filename="../client/router/router_controller.cc" line="443"/>
         <source>The version of router %1 is newer than the client version (%2 &gt; %3). Update the client.</source>
         <translation>Versionen av routern %1 är nyare än klientversionen (%2 &gt; %3). Uppdatera klienten.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="487"/>
+        <location filename="../client/router/router_controller.cc" line="489"/>
         <source>Network error: %1</source>
         <translation>Nätverksfel: %1</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="516"/>
+        <location filename="../client/router/router_controller.cc" line="518"/>
         <source>Disconnected from router %1.</source>
         <translation>Frånkopplad från routern %1.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="630"/>
+        <location filename="../client/router/router_controller.cc" line="634"/>
         <source>Data synchronization is on.</source>
         <translation>Datasynkroniseringen är aktiverad.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="635"/>
+        <location filename="../client/router/router_controller.cc" line="639"/>
         <source>The synchronization key cannot be opened with the password of the account. Sign in with the current password on a device that is already synchronized.</source>
         <translation>Synkroniseringsnyckeln kan inte öppnas med kontots lösenord. Logga in med det aktuella lösenordet på en enhet som redan är synkroniserad.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="641"/>
+        <location filename="../client/router/router_controller.cc" line="645"/>
         <source>Synchronization error: %1</source>
         <translation>Synkroniseringsfel: %1</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="646"/>
+        <location filename="../client/router/router_controller.cc" line="650"/>
         <source>The router returned an invalid answer to the synchronization.</source>
         <translation>Routern returnerade ett ogiltigt svar på synkroniseringen.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="651"/>
+        <location filename="../client/router/router_controller.cc" line="655"/>
         <source>Synchronization stopped because of an error on this device.</source>
         <translation>Synkroniseringen stoppades på grund av ett fel på den här enheten.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="711"/>
+        <location filename="../client/router/router_controller.cc" line="715"/>
         <source>Unable to save the user of router %1. Data synchronization does not work in this connection.</source>
         <translation>Det gick inte att spara användaren för routern %1. Datasynkroniseringen fungerar inte i den här anslutningen.</translation>
     </message>
@@ -7389,7 +7566,7 @@ Ersätta den sparade nyckeln och ansluta?</translation>
 <context>
     <name>RouterGroupWidget</name>
     <message numerus="yes">
-        <location filename="../client/desktop/management/router_group_widget.cc" line="465"/>
+        <location filename="../client/desktop/management/router_group_widget.cc" line="468"/>
         <source>%n host(s)</source>
         <translation>
             <numerusform>%n värd</numerusform>
@@ -7651,17 +7828,17 @@ Ersätta den sparade nyckeln och ansluta?</translation>
         <translation>Objekt per sida:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_hosts_widget.cc" line="145"/>
+        <location filename="../client/desktop/management/router_hosts_widget.cc" line="147"/>
         <source>All spaces</source>
         <translation>Alla utrymmen</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_hosts_widget.cc" line="146"/>
+        <location filename="../client/desktop/management/router_hosts_widget.cc" line="148"/>
         <source>Not in any space</source>
         <translation>Inte i något utrymme</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management/router_hosts_widget.cc" line="688"/>
+        <location filename="../client/desktop/management/router_hosts_widget.cc" line="690"/>
         <source>%n host(s)</source>
         <translation>
             <numerusform>%n värd</numerusform>
@@ -7669,22 +7846,22 @@ Ersätta den sparade nyckeln och ansluta?</translation>
         </translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_hosts_widget.cc" line="729"/>
+        <location filename="../client/desktop/management/router_hosts_widget.cc" line="731"/>
         <source>Save File</source>
         <translation>Spara fil</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_hosts_widget.cc" line="729"/>
+        <location filename="../client/desktop/management/router_hosts_widget.cc" line="731"/>
         <source>JSON files (*.json)</source>
         <translation>JSON-filer (*.json)</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_hosts_widget.cc" line="740"/>
+        <location filename="../client/desktop/management/router_hosts_widget.cc" line="742"/>
         <source>Could not open file for writing.</source>
         <translation>Kunde inte öppna filen för skrivning.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_hosts_widget.cc" line="787"/>
+        <location filename="../client/desktop/management/router_hosts_widget.cc" line="790"/>
         <source>Unable to write file.</source>
         <translation>Det går inte att skriva filen.</translation>
     </message>
@@ -7756,7 +7933,7 @@ Ersätta den sparade nyckeln och ansluta?</translation>
 <context>
     <name>RouterSession</name>
     <message>
-        <location filename="../client/router/router_session.cc" line="153"/>
+        <location filename="../client/router/router_session.cc" line="155"/>
         <source>The router accepted the new password, but the record was not updated.</source>
         <translation>Routern accepterade det nya lösenordet, men posten uppdaterades inte.</translation>
     </message>
@@ -7913,6 +8090,161 @@ Ersätta den sparade nyckeln och ansluta?</translation>
             <numerusform>Det gick inte att ta bort %n av de valda värdarna.</numerusform>
             <numerusform>Det gick inte att ta bort %n av de valda värdarna.</numerusform>
         </translation>
+    </message>
+</context>
+<context>
+    <name>RouterUpdatesWidget</name>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.ui" line="55"/>
+        <location filename="../client/desktop/management/router_updates_widget.ui" line="100"/>
+        <source>Version</source>
+        <translation>Version</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.ui" line="60"/>
+        <source>Offered In</source>
+        <translation>Erbjuden i kanalerna</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.ui" line="65"/>
+        <source>Approved For</source>
+        <translation>Godkänd för kanalerna</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.ui" line="90"/>
+        <source>Host ID</source>
+        <translation>Värd-ID</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.ui" line="95"/>
+        <source>Computer Name</source>
+        <translation>Datornamn</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.ui" line="105"/>
+        <source>Updating To</source>
+        <translation>Uppdateras till</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.ui" line="110"/>
+        <source>Start Time</source>
+        <translation>Starttid</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.ui" line="115"/>
+        <source>Status</source>
+        <translation>Status</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="192"/>
+        <source>Waiting for data from the router...</source>
+        <translation>Väntar på data från routern...</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="256"/>
+        <source>Select Channels</source>
+        <translation>Välj kanaler</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="257"/>
+        <source>Install version %1 on the hosts of the channels:</source>
+        <translation>Installera version %1 på värdarna i kanalerna:</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="299"/>
+        <source>Version %1 and newer versions will no longer be installed on the hosts of the channels: %2. The hosts already updated or being updated to them stay on them. Continue?</source>
+        <translation>Version %1 och nyare versioner kommer inte längre att installeras på värdarna i kanalerna: %2. Värdar som redan har uppdaterats eller håller på att uppdateras till dem behåller dem. Fortsätta?</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="327"/>
+        <source>Version %1 will be installed on the hosts of the channels: %2. Continue?</source>
+        <translation>Version %1 kommer att installeras på värdarna i kanalerna: %2. Fortsätta?</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="377"/>
+        <source>Failed to get list of updates.</source>
+        <translation>Det gick inte att hämta listan över uppdateringar.</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="407"/>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="558"/>
+        <source>No channels</source>
+        <translation>Inga kanaler</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="525"/>
+        <source>Stable</source>
+        <translation>Stabil</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="528"/>
+        <source>Beta</source>
+        <translation>Beta</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="531"/>
+        <source>Alpha</source>
+        <translation>Alfa</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="550"/>
+        <source>All channels</source>
+        <translation>Alla kanaler</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="553"/>
+        <source>Beta and Alpha</source>
+        <translation>Beta och Alfa</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="556"/>
+        <source>Alpha only</source>
+        <translation>Endast Alfa</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="567"/>
+        <source>Command sent</source>
+        <translation>Kommandot har skickats</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="570"/>
+        <source>Downloading (%1%)</source>
+        <translation>Laddar ned (%1%)</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="573"/>
+        <source>Update failed</source>
+        <translation>Uppdateringen misslyckades</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="576"/>
+        <source>Installing</source>
+        <translation>Installerar</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="592"/>
+        <source>Checking for updates...</source>
+        <translation>Söker efter uppdateringar...</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="596"/>
+        <source>Downloading %1 (%2 of %3, %4%)</source>
+        <translation>Laddar ned %1 (%2 av %3, %4%)</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="602"/>
+        <source>Last check: %1</source>
+        <translation>Senaste kontroll: %1</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="606"/>
+        <source>Last check failed: %1</source>
+        <translation>Senaste kontrollen misslyckades: %1</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_updates_widget.cc" line="610"/>
+        <source>Updates have not been checked yet</source>
+        <translation>Ingen sökning efter uppdateringar har gjorts ännu</translation>
     </message>
 </context>
 <context>
@@ -8607,216 +8939,216 @@ Ersätta den sparade nyckeln och ansluta?</translation>
 <context>
     <name>SettingsTab</name>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="150"/>
+        <location filename="../client/desktop/settings_tab.ui" line="149"/>
         <source>Language:</source>
         <translation>Språk:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="164"/>
+        <location filename="../client/desktop/settings_tab.ui" line="163"/>
         <source>Theme:</source>
         <translation>Tema:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="178"/>
+        <location filename="../client/desktop/settings_tab.ui" line="177"/>
         <source>Display name when connected:</source>
         <translation>Visningsnamn vid anslutning:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="188"/>
+        <location filename="../client/desktop/settings_tab.ui" line="187"/>
         <source>Enter a name or leave the field empty</source>
         <translation>Ange ett namn eller lämna fältet tomt</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="195"/>
+        <location filename="../client/desktop/settings_tab.ui" line="194"/>
         <source>Ask for confirmation when closing the application</source>
         <translation>Fråga efter bekräftelse när programmet stängs</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="380"/>
+        <location filename="../client/desktop/settings_tab.ui" line="379"/>
         <source>Backup</source>
         <translation>Säkerhetskopiering</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="386"/>
+        <location filename="../client/desktop/settings_tab.ui" line="385"/>
         <source>Create backups on application startup</source>
         <translation>Skapa säkerhetskopior vid start</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="393"/>
+        <location filename="../client/desktop/settings_tab.ui" line="392"/>
         <source>Directory:</source>
         <translation>Katalog:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="416"/>
+        <location filename="../client/desktop/settings_tab.ui" line="415"/>
         <source>Keep backups for:</source>
         <translation>Behåll säkerhetskopior i:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="307"/>
+        <location filename="../client/desktop/settings_tab.ui" line="306"/>
         <source>Proxy</source>
         <translation>Proxyserver</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="313"/>
+        <location filename="../client/desktop/settings_tab.ui" line="312"/>
         <source>Type:</source>
         <translation>Typ:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="221"/>
-        <location filename="../client/desktop/settings_tab.ui" line="327"/>
+        <location filename="../client/desktop/settings_tab.ui" line="220"/>
+        <location filename="../client/desktop/settings_tab.ui" line="326"/>
         <source>Address:</source>
         <translation>Adress:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="337"/>
+        <location filename="../client/desktop/settings_tab.ui" line="336"/>
         <source>Port:</source>
         <translation>Port:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="252"/>
-        <location filename="../client/desktop/settings_tab.ui" line="357"/>
+        <location filename="../client/desktop/settings_tab.ui" line="251"/>
+        <location filename="../client/desktop/settings_tab.ui" line="356"/>
         <source>User Name:</source>
         <translation>Användarnamn:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="205"/>
+        <location filename="../client/desktop/settings_tab.ui" line="204"/>
         <source>Router</source>
         <translation>Router</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="211"/>
+        <location filename="../client/desktop/settings_tab.ui" line="210"/>
         <source>The data of the router is damaged. Enter it again.</source>
         <translation>Uppgifterna om routern är skadade. Ange dem igen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="231"/>
+        <location filename="../client/desktop/settings_tab.ui" line="230"/>
         <source>Host name or IP address</source>
         <translation>Värdnamn eller IP-adress</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="238"/>
+        <location filename="../client/desktop/settings_tab.ui" line="237"/>
         <source>Access Level:</source>
         <translation>Åtkomstnivå:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="266"/>
-        <location filename="../client/desktop/settings_tab.ui" line="367"/>
+        <location filename="../client/desktop/settings_tab.ui" line="265"/>
+        <location filename="../client/desktop/settings_tab.ui" line="366"/>
         <source>Password:</source>
         <translation>Lösenord:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="280"/>
+        <location filename="../client/desktop/settings_tab.ui" line="279"/>
         <source>Enabled</source>
         <translation>Aktiverad</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="543"/>
+        <location filename="../client/desktop/settings_tab.ui" line="691"/>
+        <source>Check for updates on startup:</source>
+        <translation>Sök efter uppdateringar vid start:</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/settings_tab.ui" line="775"/>
+        <source>Update Settings...</source>
+        <translation>Uppdateringsinställningar...</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/settings_tab.ui" line="871"/>
         <source>Save Settings</source>
         <translation>Spara inställningar</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="433"/>
+        <location filename="../client/desktop/settings_tab.ui" line="432"/>
         <source>Security</source>
         <translation>Säkerhet</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="290"/>
+        <location filename="../client/desktop/settings_tab.ui" line="289"/>
         <source>Synchronize data</source>
         <translation>Synkronisera data</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="297"/>
+        <location filename="../client/desktop/settings_tab.ui" line="296"/>
         <source>Reset Synchronization...</source>
         <translation>Återställ synkronisering...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="439"/>
+        <location filename="../client/desktop/settings_tab.ui" line="438"/>
         <source>Lock after inactivity:</source>
         <translation>Lås efter inaktivitet:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="453"/>
+        <location filename="../client/desktop/settings_tab.ui" line="452"/>
         <source>Unlock automatically on startup</source>
         <translation>Lås upp automatiskt vid start</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="460"/>
+        <location filename="../client/desktop/settings_tab.ui" line="459"/>
         <source>Change Master Password...</source>
         <translation>Byt huvudlösenord...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="600"/>
+        <location filename="../client/desktop/settings_tab.ui" line="530"/>
         <source>MCP Connector</source>
         <translation>MCP-koppling</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="606"/>
+        <location filename="../client/desktop/settings_tab.ui" line="536"/>
         <source>Allow the use of MCP</source>
         <translation>Tillåt användning av MCP</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="613"/>
+        <location filename="../client/desktop/settings_tab.ui" line="543"/>
         <source>Add this command to the MCP servers of the AI application:</source>
         <translation>Lägg till det här kommandot bland MCP-servrarna i AI-programmet:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="636"/>
+        <location filename="../client/desktop/settings_tab.ui" line="566"/>
         <source>Copy</source>
         <translation>Kopiera</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="652"/>
+        <location filename="../client/desktop/settings_tab.ui" line="582"/>
         <source>Allowed Session Types</source>
         <translation>Tillåtna sessionstyper</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="666"/>
+        <location filename="../client/desktop/settings_tab.ui" line="596"/>
         <source>Actions</source>
         <translation>Åtgärder</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="672"/>
+        <location filename="../client/desktop/settings_tab.ui" line="602"/>
         <source>Confirm actions automatically</source>
         <translation>Bekräfta åtgärder automatiskt</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="679"/>
+        <location filename="../client/desktop/settings_tab.ui" line="609"/>
         <source>Allow signing in with saved credentials</source>
         <translation>Tillåt inloggning med sparade inloggningsuppgifter</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="750"/>
+        <location filename="../client/desktop/settings_tab.ui" line="680"/>
         <location filename="../client/desktop/settings_tab.cc" line="108"/>
         <source>Update</source>
         <translation>Uppdatera</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="756"/>
-        <source>Check for updates on startup</source>
-        <translation>Sök efter uppdateringar vid start</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/settings_tab.ui" line="765"/>
+        <location filename="../client/desktop/settings_tab.ui" line="715"/>
         <source>Update channel:</source>
         <translation>Uppdateringskanal:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="779"/>
+        <location filename="../client/desktop/settings_tab.ui" line="701"/>
         <source>Update server:</source>
         <translation>Uppdateringsserver:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="797"/>
-        <source>Change Update Server...</source>
-        <translation>Byt uppdateringsserver...</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/settings_tab.ui" line="817"/>
+        <location filename="../client/desktop/settings_tab.ui" line="758"/>
         <source>Check for updates</source>
         <translation>Sök efter uppdateringar</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="144"/>
+        <location filename="../client/desktop/settings_tab.ui" line="143"/>
         <location filename="../client/desktop/settings_tab.cc" line="106"/>
         <source>General</source>
         <translation>Allmänt</translation>
@@ -8847,102 +9179,102 @@ Ersätta den sparade nyckeln och ansluta?</translation>
         <translation>1 år</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="180"/>
+        <location filename="../client/desktop/settings_tab.cc" line="177"/>
         <source>Do not lock</source>
         <translation>Lås inte</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="181"/>
+        <location filename="../client/desktop/settings_tab.cc" line="178"/>
         <source>1 minute</source>
         <translation>1 minut</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="182"/>
+        <location filename="../client/desktop/settings_tab.cc" line="179"/>
         <source>5 minutes</source>
         <translation>5 minuter</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="183"/>
+        <location filename="../client/desktop/settings_tab.cc" line="180"/>
         <source>10 minutes</source>
         <translation>10 minuter</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="184"/>
+        <location filename="../client/desktop/settings_tab.cc" line="181"/>
         <source>30 minutes</source>
         <translation>30 minuter</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="185"/>
+        <location filename="../client/desktop/settings_tab.cc" line="182"/>
         <source>1 hour</source>
         <translation>1 timme</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="200"/>
+        <location filename="../client/desktop/settings_tab.cc" line="197"/>
         <source>No proxy</source>
         <translation>Ingen proxyserver</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="253"/>
+        <location filename="../client/desktop/settings_tab.cc" line="745"/>
         <source>Stable</source>
         <translation>Stabil</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="254"/>
+        <location filename="../client/desktop/settings_tab.cc" line="747"/>
         <source>Beta</source>
         <translation>Beta</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="255"/>
+        <location filename="../client/desktop/settings_tab.cc" line="749"/>
         <source>Alpha</source>
         <translation>Alfa</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="566"/>
+        <location filename="../client/desktop/settings_tab.cc" line="568"/>
         <source>Failed to save the settings.</source>
         <translation>Det gick inte att spara inställningarna.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="583"/>
+        <location filename="../client/desktop/settings_tab.cc" line="585"/>
         <source>The new language will be applied after the application is restarted.</source>
         <translation>Det nya språket tillämpas när programmet har startats om.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="456"/>
+        <location filename="../client/desktop/settings_tab.cc" line="439"/>
         <source>Choose path</source>
         <translation>Välj sökväg</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="368"/>
+        <location filename="../client/desktop/settings_tab.cc" line="351"/>
         <source>The settings have unsaved changes. Close the tab without saving?</source>
         <translation>Inställningarna har osparade ändringar. Vill du stänga fliken utan att spara?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="437"/>
+        <location filename="../client/desktop/settings_tab.cc" line="420"/>
         <source>The synchronized data on the router and on the other devices of the account will be replaced with the data of this device. Reset the synchronization?</source>
         <translation>Synkroniserade data på routern och på de andra enheterna för kontot ersätts med data från den här enheten. Återställa synkroniseringen?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="447"/>
+        <location filename="../client/desktop/settings_tab.cc" line="430"/>
         <source>Failed to reset the synchronization.</source>
         <translation>Det gick inte att återställa synkroniseringen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="600"/>
+        <location filename="../client/desktop/settings_tab.cc" line="588"/>
         <source>The settings will be applied after the application is restarted.</source>
         <translation>Inställningarna tillämpas när programmet har startats om.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="647"/>
+        <location filename="../client/desktop/settings_tab.cc" line="618"/>
         <source>Change Master Password</source>
         <translation>Byt huvudlösenord</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="649"/>
+        <location filename="../client/desktop/settings_tab.cc" line="620"/>
         <source>Enter your current password and choose a new one.</source>
         <translation>Ange ditt aktuella lösenord och välj ett nytt.</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/settings_tab.cc" line="657"/>
+        <location filename="../client/desktop/settings_tab.cc" line="628"/>
         <source>The password can not be shorter than %n characters.</source>
         <translation>
             <numerusform>Lösenordet får inte vara kortare än %n tecken.</numerusform>
@@ -8950,12 +9282,12 @@ Ersätta den sparade nyckeln och ansluta?</translation>
         </translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="664"/>
+        <location filename="../client/desktop/settings_tab.cc" line="635"/>
         <source>Password you entered does not meet the security requirements!</source>
         <translation>Lösenordet du angav uppfyller inte säkerhetskraven!</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/settings_tab.cc" line="665"/>
+        <location filename="../client/desktop/settings_tab.cc" line="636"/>
         <source>The password must contain lowercase and uppercase characters, numbers and should not be shorter than %n characters.</source>
         <translation>
             <numerusform>Lösenordet måste innehålla små och stora bokstäver samt siffror och får inte vara kortare än %n tecken.</numerusform>
@@ -8963,89 +9295,99 @@ Ersätta den sparade nyckeln och ansluta?</translation>
         </translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="668"/>
+        <location filename="../client/desktop/settings_tab.cc" line="639"/>
         <source>Do you want to enter a different password?</source>
         <translation>Vill du ange ett annat lösenord?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="681"/>
+        <location filename="../client/desktop/settings_tab.cc" line="652"/>
         <source>Invalid current password.</source>
         <translation>Ogiltigt aktuellt lösenord.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="685"/>
+        <location filename="../client/desktop/settings_tab.cc" line="656"/>
         <source>Some records of the database are damaged. Fix or delete them and try again.</source>
         <translation>Vissa poster i databasen är skadade. Åtgärda eller ta bort dem och försök igen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="689"/>
+        <location filename="../client/desktop/settings_tab.cc" line="660"/>
         <source>Unable to change the password.</source>
         <translation>Det går inte att ändra lösenordet.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="722"/>
+        <location filename="../client/desktop/settings_tab.cc" line="678"/>
         <source>Unable to read the proxy settings.</source>
         <translation>Det går inte att läsa proxyserverinställningarna.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="832"/>
+        <location filename="../client/desktop/settings_tab.cc" line="751"/>
+        <source>Yes</source>
+        <translation>Ja</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/settings_tab.cc" line="751"/>
+        <source>No</source>
+        <translation>Nej</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/settings_tab.cc" line="800"/>
         <source>The key of the database will be stored on this computer. Any program running under your account will be able to read it, even when the application is not running.</source>
         <translation>Databasens nyckel lagras på den här datorn. Alla program som körs under ditt konto kommer att kunna läsa den, även när programmet inte körs.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="835"/>
+        <location filename="../client/desktop/settings_tab.cc" line="803"/>
         <source>Do you want to continue?</source>
         <translation>Vill du fortsätta?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="846"/>
+        <location filename="../client/desktop/settings_tab.cc" line="814"/>
         <source>Unlock Automatically</source>
         <translation>Automatisk upplåsning</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="848"/>
+        <location filename="../client/desktop/settings_tab.cc" line="816"/>
         <source>Enter the master password to unlock the application automatically on startup.</source>
         <translation>Ange huvudlösenordet för att låsa upp programmet automatiskt vid start.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="858"/>
+        <location filename="../client/desktop/settings_tab.cc" line="826"/>
         <source>Invalid master password.</source>
         <translation>Ogiltigt huvudlösenord.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="862"/>
+        <location filename="../client/desktop/settings_tab.cc" line="830"/>
         <source>Unable to unlock the database.</source>
         <translation>Det går inte att låsa upp databasen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="876"/>
+        <location filename="../client/desktop/settings_tab.cc" line="844"/>
         <source>Unable to turn on the automatic unlock.</source>
         <translation>Det går inte att aktivera automatisk upplåsning.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="892"/>
-        <location filename="../client/desktop/settings_tab.cc" line="935"/>
+        <location filename="../client/desktop/settings_tab.cc" line="860"/>
+        <location filename="../client/desktop/settings_tab.cc" line="903"/>
         <source>Failed to read the router.</source>
         <translation>Det gick inte att läsa routern.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="944"/>
+        <location filename="../client/desktop/settings_tab.cc" line="912"/>
         <source>An invalid router address was entered.</source>
         <translation>En ogiltig routeradress angavs.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="952"/>
+        <location filename="../client/desktop/settings_tab.cc" line="920"/>
         <source>The user name can not be empty and can contain only alphabet characters, numbers and _, -, . characters.</source>
         <translation>Användarnamnet får inte vara tomt och får endast innehålla bokstäver, siffror och tecknen _, -, .</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="960"/>
+        <location filename="../client/desktop/settings_tab.cc" line="928"/>
         <source>Password cannot be empty.</source>
         <translation>Lösenordet får inte vara tomt.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="987"/>
-        <location filename="../client/desktop/settings_tab.cc" line="1017"/>
+        <location filename="../client/desktop/settings_tab.cc" line="955"/>
+        <location filename="../client/desktop/settings_tab.cc" line="985"/>
         <source>Failed to save the router.</source>
         <translation>Det gick inte att spara routern.</translation>
     </message>
@@ -9065,7 +9407,7 @@ Ersätta den sparade nyckeln och ansluta?</translation>
         <translation>Operatör</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="1006"/>
+        <location filename="../client/desktop/settings_tab.cc" line="974"/>
         <source>The synchronized data of this device will be sent to the storage of the account &quot;%1&quot;. Continue?</source>
         <translation>Synkroniserade data från den här enheten skickas till lagringen för kontot &quot;%1&quot;. Fortsätta?</translation>
     </message>
@@ -9073,78 +9415,78 @@ Ersätta den sparade nyckeln och ansluta?</translation>
 <context>
     <name>SettingsUtil</name>
     <message>
-        <location filename="../host/settings_util.cc" line="386"/>
+        <location filename="../host/settings_util.cc" line="372"/>
         <source>The configuration was successfully imported.</source>
         <translation>Konfigurationen har importerats.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="435"/>
+        <location filename="../host/settings_util.cc" line="421"/>
         <source>The configuration was successfully exported.</source>
         <translation>Konfigurationen har exporterats.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="445"/>
+        <location filename="../host/settings_util.cc" line="431"/>
         <source>Warning</source>
         <translation>Varning</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="340"/>
+        <location filename="../host/settings_util.cc" line="327"/>
         <source>Unable to open the source file.</source>
         <translation>Det går inte att öppna källfilen.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="352"/>
+        <location filename="../host/settings_util.cc" line="339"/>
         <source>Unable to read the source file: the file is damaged or has an unknown format.</source>
         <translation>Det går inte att läsa källfilen: filen är skadad eller har ett okänt format.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="364"/>
-        <source>The source file contains an invalid update server address or public key. Public keys of versions earlier than 3.7.0 are no longer supported.</source>
-        <translation>Källfilen innehåller en ogiltig adress till uppdateringsservern eller en ogiltig offentlig nyckel. Offentliga nycklar från versioner före 3.7.0 stöds inte längre.</translation>
-    </message>
-    <message>
-        <location filename="../host/settings_util.cc" line="381"/>
+        <location filename="../host/settings_util.cc" line="367"/>
         <source>Unable to write the secure database.</source>
         <translation>Det går inte att skriva den säkra databasen.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="401"/>
+        <location filename="../host/settings_util.cc" line="387"/>
         <source>Unable to read the secure database.</source>
         <translation>Det går inte att läsa den säkra databasen.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="422"/>
+        <location filename="../host/settings_util.cc" line="408"/>
         <source>Unable to open the target file.</source>
         <translation>Det går inte att öppna målfilen.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="430"/>
+        <location filename="../host/settings_util.cc" line="416"/>
         <source>Unable to write the target file.</source>
         <translation>Det går inte att skriva målfilen.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="446"/>
+        <location filename="../host/settings_util.cc" line="432"/>
         <source>Continue</source>
         <translation>Fortsätt</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="458"/>
+        <location filename="../host/settings_util.cc" line="444"/>
         <source>Error</source>
         <translation>Fel</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="469"/>
+        <location filename="../host/settings_util.cc" line="455"/>
         <source>Aspia</source>
         <translation>Aspia</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="331"/>
+        <location filename="../host/settings_util.cc" line="318"/>
         <source>Source settings file does not exist.</source>
         <translation>Källinställningsfilen finns inte.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="446"/>
-        <location filename="../host/settings_util.cc" line="448"/>
+        <location filename="../host/settings_util.cc" line="351"/>
+        <source>The source file contains an invalid update server address.</source>
+        <translation>Källfilen innehåller en ogiltig adress till uppdateringsservern.</translation>
+    </message>
+    <message>
+        <location filename="../host/settings_util.cc" line="432"/>
+        <location filename="../host/settings_util.cc" line="434"/>
         <source>The existing settings will be overwritten. Continue?</source>
         <translation>De befintliga inställningarna kommer att skrivas över. Fortsätta?</translation>
     </message>
@@ -9152,207 +9494,187 @@ Ersätta den sparade nyckeln och ansluta?</translation>
 <context>
     <name>SettingsWidget</name>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="205"/>
-        <location filename="../host/android/settings_widget.cc" line="217"/>
-        <source>Update</source>
-        <translation>Uppdatera</translation>
-    </message>
-    <message>
-        <location filename="../client/android/settings_widget.cc" line="248"/>
+        <location filename="../client/android/settings_widget.cc" line="212"/>
         <source>Credentials</source>
         <translation>Inloggningsuppgifter</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="257"/>
+        <location filename="../client/android/settings_widget.cc" line="221"/>
         <source>Profiles</source>
         <translation>Profiler</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="265"/>
-        <location filename="../client/android/settings_widget.cc" line="284"/>
-        <location filename="../host/android/settings_widget.cc" line="179"/>
-        <location filename="../host/android/settings_widget.cc" line="245"/>
+        <location filename="../client/android/settings_widget.cc" line="229"/>
+        <location filename="../client/android/settings_widget.cc" line="239"/>
+        <location filename="../host/android/settings_widget.cc" line="153"/>
+        <location filename="../host/android/settings_widget.cc" line="190"/>
         <source>About</source>
         <translation>Om</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="406"/>
-        <location filename="../host/android/settings_widget.cc" line="419"/>
+        <location filename="../client/android/settings_widget.cc" line="345"/>
+        <location filename="../host/android/settings_widget.cc" line="347"/>
         <source>Interface</source>
         <translation>Gränssnitt</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="409"/>
-        <location filename="../host/android/settings_widget.cc" line="424"/>
+        <location filename="../client/android/settings_widget.cc" line="348"/>
+        <location filename="../host/android/settings_widget.cc" line="352"/>
         <source>Theme</source>
         <translation>Tema</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="422"/>
+        <location filename="../client/android/settings_widget.cc" line="361"/>
         <source>Display name when connected</source>
         <translation>Visningsnamn vid anslutning</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="435"/>
-        <location filename="../host/android/settings_widget.cc" line="446"/>
+        <location filename="../client/android/settings_widget.cc" line="374"/>
+        <location filename="../host/android/settings_widget.cc" line="374"/>
         <source>Security</source>
         <translation>Säkerhet</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="326"/>
-        <location filename="../client/android/settings_widget.cc" line="437"/>
+        <location filename="../client/android/settings_widget.cc" line="277"/>
+        <location filename="../client/android/settings_widget.cc" line="376"/>
         <source>Change Master Password</source>
         <translation>Byt huvudlösenord</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="285"/>
+        <location filename="../client/android/settings_widget.cc" line="240"/>
         <source>Change Database</source>
         <translation>Byt databas</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="307"/>
-        <location filename="../client/android/settings_widget.cc" line="503"/>
-        <location filename="../host/android/settings_widget.cc" line="339"/>
-        <location filename="../host/android/settings_widget.cc" line="499"/>
+        <location filename="../client/android/settings_widget.cc" line="258"/>
+        <location filename="../client/android/settings_widget.cc" line="442"/>
+        <location filename="../host/android/settings_widget.cc" line="279"/>
+        <location filename="../host/android/settings_widget.cc" line="427"/>
         <source>Add folder</source>
         <translation>Lägg till mapp</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="313"/>
-        <location filename="../client/android/settings_widget.cc" line="483"/>
-        <location filename="../client/android/settings_widget.cc" line="545"/>
-        <location filename="../host/android/settings_widget.cc" line="345"/>
-        <location filename="../host/android/settings_widget.cc" line="479"/>
-        <location filename="../host/android/settings_widget.cc" line="512"/>
+        <location filename="../client/android/settings_widget.cc" line="264"/>
+        <location filename="../client/android/settings_widget.cc" line="422"/>
+        <location filename="../client/android/settings_widget.cc" line="484"/>
+        <location filename="../host/android/settings_widget.cc" line="285"/>
+        <location filename="../host/android/settings_widget.cc" line="407"/>
+        <location filename="../host/android/settings_widget.cc" line="440"/>
         <source>File Transfer</source>
         <translation>Filöverföring</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="314"/>
-        <location filename="../host/android/settings_widget.cc" line="346"/>
+        <location filename="../client/android/settings_widget.cc" line="265"/>
+        <location filename="../host/android/settings_widget.cc" line="286"/>
         <source>This folder cannot be added. Choose a folder in the internal storage or on the SD card.</source>
         <translation>Den här mappen kan inte läggas till. Välj en mapp i den interna lagringen eller på SD-kortet.</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="445"/>
+        <location filename="../client/android/settings_widget.cc" line="384"/>
         <source>Unlock with biometrics</source>
         <translation>Lås upp med biometri</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="470"/>
+        <location filename="../client/android/settings_widget.cc" line="409"/>
         <source>Set up a fingerprint in the system settings to use this.</source>
         <translation>Konfigurera ett fingeravtryck i systeminställningarna för att använda detta.</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="472"/>
+        <location filename="../client/android/settings_widget.cc" line="411"/>
         <source>Biometrics are not available on this device.</source>
         <translation>Biometri är inte tillgängligt på den här enheten.</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="507"/>
-        <location filename="../host/android/settings_widget.cc" line="503"/>
+        <location filename="../client/android/settings_widget.cc" line="446"/>
+        <location filename="../host/android/settings_widget.cc" line="431"/>
         <source>Files can be transferred only in the folders added here.</source>
         <translation>Filer kan bara överföras i de mappar som har lagts till här.</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="274"/>
-        <location filename="../client/android/settings_widget.cc" line="287"/>
-        <location filename="../host/android/settings_widget.cc" line="226"/>
-        <location filename="../host/android/settings_widget.cc" line="255"/>
-        <source>Updates</source>
-        <translation>Uppdateringar</translation>
-    </message>
-    <message>
-        <location filename="../client/android/settings_widget.cc" line="531"/>
+        <location filename="../client/android/settings_widget.cc" line="470"/>
         <source>Enable biometric unlock</source>
         <translation>Aktivera biometrisk upplåsning</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="532"/>
+        <location filename="../client/android/settings_widget.cc" line="471"/>
         <source>Cancel</source>
         <translation>Avbryt</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="546"/>
-        <location filename="../host/android/settings_widget.cc" line="513"/>
+        <location filename="../client/android/settings_widget.cc" line="485"/>
+        <location filename="../host/android/settings_widget.cc" line="441"/>
         <source>Remove the folder %1 from file transfer?</source>
         <translation>Ta bort mappen %1 från filöverföringen?</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="546"/>
-        <location filename="../host/android/settings_widget.cc" line="513"/>
+        <location filename="../client/android/settings_widget.cc" line="485"/>
+        <location filename="../host/android/settings_widget.cc" line="441"/>
         <source>Remove</source>
         <translation>Ta bort</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="188"/>
-        <location filename="../host/android/settings_widget.cc" line="251"/>
+        <location filename="../host/android/settings_widget.cc" line="162"/>
+        <location filename="../host/android/settings_widget.cc" line="196"/>
         <source>Users</source>
         <translation>Användare</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="197"/>
+        <location filename="../host/android/settings_widget.cc" line="171"/>
         <source>Edit User</source>
         <translation>Redigera användare</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="197"/>
+        <location filename="../host/android/settings_widget.cc" line="171"/>
         <source>Add User</source>
         <translation>Lägg till användare</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="452"/>
+        <location filename="../host/android/settings_widget.cc" line="380"/>
         <source>Change password</source>
         <translation>Byt lösenord</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="456"/>
+        <location filename="../host/android/settings_widget.cc" line="384"/>
         <source>Disable password protection</source>
         <translation>Inaktivera lösenordsskydd</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="465"/>
+        <location filename="../host/android/settings_widget.cc" line="393"/>
         <source>Enable password protection</source>
         <translation>Aktivera lösenordsskydd</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="235"/>
-        <location filename="../host/android/settings_widget.cc" line="248"/>
+        <location filename="../host/android/settings_widget.cc" line="180"/>
+        <location filename="../host/android/settings_widget.cc" line="193"/>
         <source>Router</source>
         <translation>Router</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="280"/>
-        <location filename="../host/android/settings_widget.cc" line="301"/>
+        <location filename="../host/android/settings_widget.cc" line="220"/>
+        <location filename="../host/android/settings_widget.cc" line="241"/>
         <source>Error</source>
         <translation>Fel</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="280"/>
-        <location filename="../host/android/settings_widget.cc" line="301"/>
+        <location filename="../host/android/settings_widget.cc" line="220"/>
+        <location filename="../host/android/settings_widget.cc" line="241"/>
         <source>An error occurred while processing the password.</source>
         <translation>Ett fel uppstod vid bearbetning av lösenordet.</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="259"/>
-        <location filename="../host/android/settings_widget.cc" line="323"/>
+        <location filename="../host/android/settings_widget.cc" line="199"/>
+        <location filename="../host/android/settings_widget.cc" line="263"/>
         <source>Import</source>
         <translation>Importera</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="323"/>
+        <location filename="../host/android/settings_widget.cc" line="263"/>
         <source>JSON files (*.json)</source>
         <translation>JSON-filer (*.json)</translation>
     </message>
 </context>
 <context>
     <name>Sidebar</name>
-    <message>
-        <location filename="../client/desktop/management/search_widget.cc" line="109"/>
-        <location filename="../client/desktop/management/sidebar.cc" line="151"/>
-        <source>Local</source>
-        <translation>Lokal</translation>
-    </message>
     <message>
         <location filename="../client/desktop/management/sidebar.cc" line="176"/>
         <location filename="../client/desktop/management/sidebar.cc" line="231"/>
@@ -9415,12 +9737,12 @@ Ersätta den sparade nyckeln och ansluta?</translation>
         <translation>Det går inte att ta bort gruppen</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/sidebar.cc" line="1515"/>
+        <location filename="../client/desktop/management/sidebar.cc" line="1519"/>
         <source>A group with this name already exists in the selected parent group.</source>
         <translation>En grupp med detta namn finns redan i den valda överordnade gruppen.</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management/sidebar.cc" line="1625"/>
+        <location filename="../client/desktop/management/sidebar.cc" line="1629"/>
         <source>%n of the selected hosts were not moved because hosts with the same names already exist in the selected group.</source>
         <translation>
             <numerusform>%n av de valda värdarna flyttades inte eftersom en värd med samma namn redan finns i den valda gruppen.</numerusform>
@@ -9428,8 +9750,8 @@ Ersätta den sparade nyckeln och ansluta?</translation>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management/sidebar.cc" line="1633"/>
-        <location filename="../client/desktop/management/sidebar.cc" line="1825"/>
+        <location filename="../client/desktop/management/sidebar.cc" line="1637"/>
+        <location filename="../client/desktop/management/sidebar.cc" line="1829"/>
         <source>Failed to move %n of the selected hosts.</source>
         <translation>
             <numerusform>Det gick inte att flytta %n av de valda värdarna.</numerusform>
@@ -9437,28 +9759,34 @@ Ersätta den sparade nyckeln och ansluta?</translation>
         </translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/sidebar.cc" line="1505"/>
-        <location filename="../client/desktop/management/sidebar.cc" line="1524"/>
-        <location filename="../client/desktop/management/sidebar.cc" line="1728"/>
+        <location filename="../client/desktop/management/sidebar.cc" line="1509"/>
+        <location filename="../client/desktop/management/sidebar.cc" line="1528"/>
+        <location filename="../client/desktop/management/sidebar.cc" line="1732"/>
         <source>Failed to move the group.</source>
         <translation>Det gick inte att flytta gruppen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/sidebar.cc" line="1588"/>
+        <location filename="../client/desktop/management/sidebar.cc" line="1592"/>
         <source>Failed to move the hosts to the selected group.</source>
         <translation>Det gick inte att flytta värdarna till den valda gruppen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/sidebar.cc" line="1624"/>
+        <location filename="../client/desktop/management/sidebar.cc" line="1628"/>
         <source>A host with this name already exists in the selected group.</source>
         <translation>En värd med detta namn finns redan i den valda gruppen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/sidebar.cc" line="1587"/>
-        <location filename="../client/desktop/management/sidebar.cc" line="1632"/>
-        <location filename="../client/desktop/management/sidebar.cc" line="1824"/>
+        <location filename="../client/desktop/management/sidebar.cc" line="1591"/>
+        <location filename="../client/desktop/management/sidebar.cc" line="1636"/>
+        <location filename="../client/desktop/management/sidebar.cc" line="1828"/>
         <source>Failed to move the host to the selected group.</source>
         <translation>Det gick inte att flytta värden till den valda gruppen.</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/search_widget.cc" line="109"/>
+        <location filename="../client/desktop/management/sidebar.cc" line="151"/>
+        <source>Personal</source>
+        <translation>Personliga</translation>
     </message>
 </context>
 <context>
@@ -9496,7 +9824,7 @@ Ersätta den sparade nyckeln och ansluta?</translation>
 <context>
     <name>SidebarRouterQsHosts</name>
     <message>
-        <location filename="../client/desktop/management/sidebar_items.cc" line="225"/>
+        <location filename="../client/desktop/management/sidebar_items.cc" line="233"/>
         <source>Quick Support</source>
         <translation>Quick Support</translation>
     </message>
@@ -9504,7 +9832,7 @@ Ersätta den sparade nyckeln och ansluta?</translation>
 <context>
     <name>SidebarRouterRelays</name>
     <message>
-        <location filename="../client/desktop/management/sidebar_items.cc" line="209"/>
+        <location filename="../client/desktop/management/sidebar_items.cc" line="217"/>
         <source>Relays</source>
         <translation>Reläer</translation>
     </message>
@@ -9512,9 +9840,17 @@ Ersätta den sparade nyckeln och ansluta?</translation>
 <context>
     <name>SidebarRouterTempHosts</name>
     <message>
-        <location filename="../client/desktop/management/sidebar_items.cc" line="217"/>
+        <location filename="../client/desktop/management/sidebar_items.cc" line="225"/>
         <source>Unapproved Hosts</source>
         <translation>Ej godkända värdar</translation>
+    </message>
+</context>
+<context>
+    <name>SidebarRouterUpdates</name>
+    <message>
+        <location filename="../client/desktop/management/sidebar_items.cc" line="209"/>
+        <source>Updates</source>
+        <translation>Uppdateringar</translation>
     </message>
 </context>
 <context>
@@ -9523,6 +9859,32 @@ Ersätta den sparade nyckeln och ansluta?</translation>
         <location filename="../client/desktop/management/sidebar_items.cc" line="185"/>
         <source>Users</source>
         <translation>Användare</translation>
+    </message>
+</context>
+<context>
+    <name>StandaloneClient</name>
+    <message>
+        <location filename="../client/desktop/standalone_client.cc" line="56"/>
+        <source>Router</source>
+        <translation>Router</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/standalone_client.cc" line="215"/>
+        <source>The key of router %1 does not match the key saved at the first connection.
+
+This happens when the router is reinstalled or its keys are recreated. Otherwise someone may be impersonating the router to intercept the connection and your password.
+
+Replace the saved key and connect?</source>
+        <translation>Nyckeln för routern %1 matchar inte nyckeln som sparades vid den första anslutningen.
+
+Detta händer när routern installeras om eller dess nycklar skapas på nytt. Annars kan någon utge sig för att vara routern för att fånga upp anslutningen och ditt lösenord.
+
+Ersätta den sparade nyckeln och ansluta?</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/standalone_client.cc" line="233"/>
+        <source>Failed to save the router.</source>
+        <translation>Det gick inte att spara routern.</translation>
     </message>
 </context>
 <context>
@@ -13957,6 +14319,11 @@ Ersätta den sparade nyckeln och ansluta?</translation>
     </message>
     <message>
         <location filename="../client/desktop/unlock_dialog.ui" line="166"/>
+        <source>Default database</source>
+        <translation>Standarddatabas</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/unlock_dialog.ui" line="173"/>
         <source>Confirm password</source>
         <translation>Bekräfta lösenord</translation>
     </message>
@@ -13966,100 +14333,101 @@ Ersätta den sparade nyckeln och ansluta?</translation>
         <translation>Öppna databas</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="158"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="162"/>
         <source>The database is already open.</source>
         <translation>Databasen är redan öppen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="160"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="164"/>
         <source>The master password of this database is not set.</source>
         <translation>Huvudlösenordet för den här databasen har inte angetts.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="185"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="189"/>
         <source>The database is open in another window. Close it to rename the database.</source>
         <translation>Databasen är öppen i ett annat fönster. Stäng den för att byta namn på databasen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="193"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="198"/>
         <source>Enter the new name of the database.</source>
         <translation>Ange det nya namnet på databasen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="211"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="216"/>
         <source>The database is open in another window. Close it to delete the database.</source>
         <translation>Databasen är öppen i ett annat fönster. Stäng den för att ta bort databasen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="216"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="221"/>
         <source>The database &quot;%1&quot; with all its records and settings will be deleted.
 Delete the database?</source>
         <translation>Databasen &quot;%1&quot; med alla dess poster och inställningar kommer att tas bort.
 Ta bort databasen?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="217"/>
-        <location filename="../client/desktop/unlock_dialog.cc" line="266"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="222"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="534"/>
         <source>Unnamed database</source>
         <translation>Namnlös databas</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="224"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="229"/>
         <source>Unable to move the database to the trash. Delete it permanently?</source>
         <translation>Det går inte att flytta databasen till papperskorgen. Ta bort den permanent?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="233"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="238"/>
         <source>Unable to delete the database.</source>
         <translation>Det går inte att ta bort databasen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="271"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="538"/>
         <source>%1 (open)</source>
         <translation>%1 (öppen)</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="292"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="318"/>
         <source>Database #1</source>
         <translation>Databas #1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="333"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="366"/>
         <source>Unable to open the database.</source>
         <translation>Det går inte att öppna databasen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="363"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="396"/>
         <source>Invalid master password.</source>
         <translation>Ogiltigt huvudlösenord.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="370"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="403"/>
         <source>Unable to unlock the database.</source>
         <translation>Det går inte att låsa upp databasen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="387"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="420"/>
         <source>Passwords do not match.</source>
         <translation>Lösenorden stämmer inte överens.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="412"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="439"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="454"/>
         <source>Unable to create the database.</source>
         <translation>Det går inte att skapa databasen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="441"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="483"/>
         <source>Unable to rename the database.</source>
         <translation>Det går inte att byta namn på databasen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="454"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="496"/>
         <source>Name cannot be empty.</source>
         <translation>Namnet får inte vara tomt.</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/unlock_dialog.cc" line="461"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="503"/>
         <source>Too long name. The maximum length of the name is %n characters.</source>
         <translation>
             <numerusform>För långt namn. Namnets maximala längd är %n tecken.</numerusform>
@@ -14067,22 +14435,32 @@ Ta bort databasen?</translation>
         </translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="469"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="511"/>
         <source>A database with this name already exists.</source>
         <translation>En databas med detta namn finns redan.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="507"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="538"/>
+        <source>%1 (default, open)</source>
+        <translation>%1 (standard, öppen)</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/unlock_dialog.cc" line="540"/>
+        <source>%1 (default)</source>
+        <translation>%1 (standard)</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/unlock_dialog.cc" line="562"/>
         <source>Enter the name and the master password of the new database.</source>
         <translation>Ange namnet och huvudlösenordet för den nya databasen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="533"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="588"/>
         <source>Enter the master password to unlock the database.</source>
         <translation>Ange huvudlösenordet för att låsa upp databasen.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/unlock_dialog.cc" line="535"/>
+        <location filename="../client/desktop/unlock_dialog.cc" line="590"/>
         <source>The master password of this database is remembered on this computer.</source>
         <translation>Huvudlösenordet för den här databasen sparas på den här datorn.</translation>
     </message>
@@ -14252,12 +14630,13 @@ Ta bort databasen?</translation>
         <translation>Det går inte att ange huvudlösenordet.</translation>
     </message>
     <message>
-        <location filename="../client/android/unlock_widget.cc" line="673"/>
+        <location filename="../client/android/unlock_widget.cc" line="668"/>
+        <location filename="../client/android/unlock_widget.cc" line="680"/>
         <source>Unable to create the database.</source>
         <translation>Det går inte att skapa databasen.</translation>
     </message>
     <message>
-        <location filename="../client/android/unlock_widget.cc" line="705"/>
+        <location filename="../client/android/unlock_widget.cc" line="712"/>
         <source>Unable to rename the database.</source>
         <translation>Det går inte att byta namn på databasen.</translation>
     </message>
@@ -14270,7 +14649,7 @@ Ta bort databasen?</translation>
         <translation>Uppdatera</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="375"/>
+        <location filename="../common/desktop/update_dialog.cc" line="372"/>
         <source>Checking for updates</source>
         <translation>Söker efter uppdateringar</translation>
     </message>
@@ -14305,300 +14684,140 @@ Ta bort databasen?</translation>
         <translation>Uppdatera nu!</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="380"/>
+        <location filename="../common/desktop/update_dialog.cc" line="377"/>
         <source>Close</source>
         <translation>Stäng</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="72"/>
+        <location filename="../common/desktop/update_dialog.cc" line="71"/>
         <source>Receiving information...</source>
         <translation>Tar emot information...</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="159"/>
+        <location filename="../common/desktop/update_dialog.cc" line="156"/>
         <source>Install the update yourself: %1</source>
         <translation>Installera uppdateringen själv: %1</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="165"/>
+        <location filename="../common/desktop/update_dialog.cc" line="162"/>
         <source>An update will be downloaded. After the download is complete, the application will automatically close.</source>
         <translation>En uppdatering kommer att laddas ner. När nedladdningen är klar stängs programmet automatiskt.</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="167"/>
+        <location filename="../common/desktop/update_dialog.cc" line="164"/>
         <source>All connected sessions will be terminated. You cannot establish a connection until the update is complete.</source>
         <translation>Alla anslutna sessioner kommer att avslutas. Du kan inte upprätta en anslutning förrän uppdateringen är klar.</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="169"/>
+        <location filename="../common/desktop/update_dialog.cc" line="166"/>
         <source>All unsaved data will be lost.</source>
         <translation>Alla osparade data kommer att gå förlorade.</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="170"/>
+        <location filename="../common/desktop/update_dialog.cc" line="167"/>
         <source>Continue?</source>
         <translation>Fortsätta?</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="200"/>
-        <location filename="../common/desktop/update_dialog.cc" line="221"/>
-        <location filename="../common/desktop/update_dialog.cc" line="246"/>
-        <location filename="../common/desktop/update_dialog.cc" line="342"/>
+        <location filename="../common/desktop/update_dialog.cc" line="197"/>
+        <location filename="../common/desktop/update_dialog.cc" line="218"/>
+        <location filename="../common/desktop/update_dialog.cc" line="243"/>
+        <location filename="../common/desktop/update_dialog.cc" line="339"/>
         <source>An error occurred while installing the update.</source>
         <translation>Ett fel uppstod vid installation av uppdateringen.</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="315"/>
+        <location filename="../common/desktop/update_dialog.cc" line="312"/>
         <source>An error occurred while downloading the update: %1</source>
         <translation>Ett fel uppstod vid nedladdning av uppdateringen: %1</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="340"/>
+        <location filename="../common/desktop/update_dialog.cc" line="337"/>
         <source>The downloaded file is damaged.</source>
         <translation>Den nedladdade filen är skadad.</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="375"/>
+        <location filename="../common/desktop/update_dialog.cc" line="372"/>
         <source>Downloading the update</source>
         <translation>Laddar ner uppdateringen</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="380"/>
+        <location filename="../common/desktop/update_dialog.cc" line="377"/>
         <source>Cancel</source>
         <translation>Avbryt</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="292"/>
+        <location filename="../common/desktop/update_dialog.cc" line="289"/>
         <source>Unknown</source>
         <translation>Okänd</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="293"/>
+        <location filename="../common/desktop/update_dialog.cc" line="290"/>
         <source>Error retrieving update information.</source>
         <translation>Fel vid hämtning av uppdateringsinformation.</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="350"/>
+        <location filename="../common/desktop/update_dialog.cc" line="347"/>
         <source>Installing the update. Please wait.</source>
         <translation>Installerar uppdateringen. Vänligen vänta.</translation>
     </message>
     <message>
-        <location filename="../common/desktop/update_dialog.cc" line="268"/>
+        <location filename="../common/desktop/update_dialog.cc" line="265"/>
         <source>No updates available.</source>
         <translation>Inga uppdateringar tillgängliga.</translation>
     </message>
 </context>
 <context>
-    <name>UpdateServerDialog</name>
+    <name>UpdateSettingsDialog</name>
     <message>
-        <location filename="../client/desktop/update_server_dialog.ui" line="14"/>
-        <source>Update Server</source>
-        <translation>Uppdateringsserver</translation>
+        <location filename="../client/desktop/update_settings_dialog.ui" line="14"/>
+        <source>Update Settings</source>
+        <translation>Uppdateringsinställningar</translation>
     </message>
     <message>
-        <location filename="../client/desktop/update_server_dialog.ui" line="25"/>
-        <source>Update server:</source>
-        <translation>Uppdateringsserver:</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/update_server_dialog.ui" line="35"/>
-        <source>Public key:</source>
-        <translation>Offentlig nyckel:</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/update_server_dialog.ui" line="51"/>
-        <source>If the update server is not specified, the default one is used. If the public key is not specified, the built-in one is used.</source>
-        <translation>Om ingen uppdateringsserver anges används standardservern. Om ingen offentlig nyckel anges används den inbyggda nyckeln.</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/update_server_dialog.cc" line="76"/>
-        <source>An invalid update server address was entered.</source>
-        <translation>En ogiltig adress till uppdateringsservern angavs.</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/update_server_dialog.cc" line="84"/>
-        <source>Enter the update server address.</source>
-        <translation>Ange uppdateringsserverns adress.</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/update_server_dialog.cc" line="94"/>
-        <source>An invalid public key was entered.</source>
-        <translation>En ogiltig offentlig nyckel angavs.</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/update_server_dialog.cc" line="108"/>
-        <source>Failed to save the update server.</source>
-        <translation>Det gick inte att spara uppdateringsservern.</translation>
-    </message>
-</context>
-<context>
-    <name>UpdateSettingsWidget</name>
-    <message>
-        <location filename="../client/android/update_settings_widget.cc" line="65"/>
+        <location filename="../client/desktop/update_settings_dialog.ui" line="23"/>
         <source>Check for updates on startup</source>
         <translation>Sök efter uppdateringar vid start</translation>
     </message>
     <message>
-        <location filename="../client/android/update_settings_widget.cc" line="76"/>
-        <location filename="../host/android/update_settings_widget.cc" line="73"/>
-        <source>Update channel</source>
-        <translation>Uppdateringskanal</translation>
+        <location filename="../client/desktop/update_settings_dialog.ui" line="32"/>
+        <source>Server:</source>
+        <translation>Server:</translation>
     </message>
     <message>
-        <location filename="../client/android/update_settings_widget.cc" line="77"/>
-        <location filename="../host/android/update_settings_widget.cc" line="74"/>
+        <location filename="../client/desktop/update_settings_dialog.ui" line="42"/>
+        <source>Channel:</source>
+        <translation>Kanal:</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/update_settings_dialog.ui" line="54"/>
+        <source>If the update server is not specified, the official one is used. Any other server must be a mirror of the official updates.</source>
+        <translation>Om ingen uppdateringsserver anges används den officiella servern. Alla andra servrar måste vara speglar av de officiella uppdateringarna.</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/update_settings_dialog.cc" line="47"/>
         <source>Stable</source>
         <translation>Stabil</translation>
     </message>
     <message>
-        <location filename="../client/android/update_settings_widget.cc" line="78"/>
-        <location filename="../host/android/update_settings_widget.cc" line="75"/>
+        <location filename="../client/desktop/update_settings_dialog.cc" line="48"/>
         <source>Beta</source>
         <translation>Beta</translation>
     </message>
     <message>
-        <location filename="../client/android/update_settings_widget.cc" line="79"/>
-        <location filename="../host/android/update_settings_widget.cc" line="76"/>
+        <location filename="../client/desktop/update_settings_dialog.cc" line="49"/>
         <source>Alpha</source>
         <translation>Alfa</translation>
     </message>
     <message>
-        <location filename="../client/android/update_settings_widget.cc" line="81"/>
-        <location filename="../host/android/update_settings_widget.cc" line="78"/>
-        <source>Update server</source>
-        <translation>Uppdateringsserver</translation>
-    </message>
-    <message>
-        <location filename="../client/android/update_settings_widget.cc" line="83"/>
-        <location filename="../host/android/update_settings_widget.cc" line="80"/>
-        <source>Public key</source>
-        <translation>Offentlig nyckel</translation>
-    </message>
-    <message>
-        <location filename="../client/android/update_settings_widget.cc" line="86"/>
-        <location filename="../host/android/update_settings_widget.cc" line="83"/>
-        <source>If the update server is not specified, the default one is used. If the public key is not specified, the built-in one is used.</source>
-        <translation>Om ingen uppdateringsserver anges används standardservern. Om ingen offentlig nyckel anges används den inbyggda nyckeln.</translation>
-    </message>
-    <message>
-        <location filename="../client/android/update_settings_widget.cc" line="91"/>
-        <location filename="../host/android/update_settings_widget.cc" line="88"/>
-        <source>Check for updates</source>
-        <translation>Sök efter uppdateringar</translation>
-    </message>
-    <message>
-        <location filename="../client/android/update_settings_widget.cc" line="146"/>
-        <location filename="../client/android/update_settings_widget.cc" line="155"/>
-        <location filename="../client/android/update_settings_widget.cc" line="166"/>
-        <location filename="../host/android/update_settings_widget.cc" line="138"/>
-        <location filename="../host/android/update_settings_widget.cc" line="147"/>
-        <source>Error</source>
-        <translation>Fel</translation>
-    </message>
-    <message>
-        <location filename="../client/android/update_settings_widget.cc" line="146"/>
-        <location filename="../host/android/update_settings_widget.cc" line="138"/>
+        <location filename="../client/desktop/update_settings_dialog.cc" line="95"/>
         <source>An invalid update server address was entered.</source>
         <translation>En ogiltig adress till uppdateringsservern angavs.</translation>
     </message>
     <message>
-        <location filename="../client/android/update_settings_widget.cc" line="155"/>
-        <location filename="../host/android/update_settings_widget.cc" line="147"/>
-        <source>An invalid public key was entered.</source>
-        <translation>En ogiltig offentlig nyckel angavs.</translation>
-    </message>
-    <message>
-        <location filename="../client/android/update_settings_widget.cc" line="166"/>
-        <source>Failed to save the update server.</source>
-        <translation>Det gick inte att spara uppdateringsservern.</translation>
-    </message>
-</context>
-<context>
-    <name>UpdateWidget</name>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="76"/>
-        <location filename="../common/android/update_widget.cc" line="273"/>
-        <location filename="../common/android/update_widget.cc" line="282"/>
-        <location filename="../common/android/update_widget.cc" line="292"/>
-        <source>Update</source>
-        <translation>Uppdatera</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="82"/>
-        <source>Check again</source>
-        <translation>Sök igen</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="85"/>
-        <source>What&apos;s new</source>
-        <translation>Nyheter</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="210"/>
-        <location filename="../common/android/update_widget.cc" line="359"/>
-        <source>Installed version: %1</source>
-        <translation>Installerad version: %1</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="166"/>
-        <source>Receiving information...</source>
-        <translation>Tar emot information...</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="192"/>
-        <source>No updates available.</source>
-        <translation>Inga uppdateringar tillgängliga.</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="211"/>
-        <source>Error retrieving update information.</source>
-        <translation>Fel vid hämtning av uppdateringsinformation.</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="240"/>
-        <source>An error occurred while downloading the update: %1</source>
-        <translation>Ett fel uppstod vid nedladdning av uppdateringen: %1</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="261"/>
-        <source>The downloaded file is damaged.</source>
-        <translation>Den nedladdade filen är skadad.</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="263"/>
-        <location filename="../common/android/update_widget.cc" line="319"/>
-        <source>An error occurred while installing the update.</source>
-        <translation>Ett fel uppstod vid installation av uppdateringen.</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="274"/>
-        <source>Install the update yourself: %1</source>
-        <translation>Installera uppdateringen själv: %1</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="283"/>
-        <source>To install the update, allow this application to install unknown apps on the next screen.</source>
-        <translation>För att installera uppdateringen, tillåt det här programmet att installera okända appar på nästa skärm.</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="284"/>
-        <source>Allow</source>
-        <translation>Tillåt</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="293"/>
-        <source>An update will be downloaded. All connected sessions will be terminated and all unsaved data will be lost.</source>
-        <translation>En uppdatering kommer att laddas ner. Alla anslutna sessioner kommer att avslutas och alla osparade data kommer att gå förlorade.</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="294"/>
-        <source>Continue</source>
-        <translation>Fortsätt</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="333"/>
-        <source>Downloading the update. Please wait.</source>
-        <translation>Laddar ner uppdateringen. Vänligen vänta.</translation>
+        <location filename="../client/desktop/update_settings_dialog.cc" line="115"/>
+        <source>Failed to save the update settings.</source>
+        <translation>Det gick inte att spara uppdateringsinställningarna.</translation>
     </message>
 </context>
 <context>

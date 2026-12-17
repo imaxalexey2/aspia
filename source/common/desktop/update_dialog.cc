@@ -43,12 +43,11 @@ QString makeUrl(const QUrl& url)
 } // namespace
 
 //--------------------------------------------------------------------------------------------------
-UpdateDialog::UpdateDialog(const QString& server, const QByteArray& public_key,
-                           const QString& channel, const QString& package, const ProxySettings& proxy,
-                           const QVersionNumber& maximum_version, Action action, QWidget* parent)
+UpdateDialog::UpdateDialog(const QString& server, const QString& channel, const QString& package,
+                           const ProxySettings& proxy, const QVersionNumber& maximum_version, Action action,
+                           QWidget* parent)
     : QDialog(parent),
       ui(std::make_unique<Ui::UpdateDialog>()),
-      channel_(channel),
       proxy_(proxy),
       action_(action)
 {
@@ -75,8 +74,6 @@ UpdateDialog::UpdateDialog(const QString& server, const QByteArray& public_key,
     checker_->setServer(server);
     checker_->setProxy(proxy_);
     checker_->setMaximumVersion(maximum_version);
-    if (!public_key.isEmpty())
-        checker_->setPublicKeys({ public_key });
 
     connect(checker_.get(), &UpdateChecker::sig_checkFinished,
             this, &UpdateDialog::onUpdateCheckFinished);
@@ -223,7 +220,7 @@ void UpdateDialog::startPrivilegedInstance()
     }
 
     QStringList arguments;
-    arguments << "--channel=" + channel_;
+    arguments << "--update";
     arguments << "--locale=" + GuiApplication::instance()->locale();
 
     if (proxy_.enabled)

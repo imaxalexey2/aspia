@@ -25,6 +25,7 @@
 #include "proto/router_constants.h"
 #include "proto/router_host.h"
 #include "router/client_operator.h"
+#include "router/handlers/host_request_handler.h"
 #include "router/handlers/user_request_handler.h"
 #include "router/handlers/workspace_request_handler.h"
 #include "router/storage/access_log.h"
@@ -32,6 +33,7 @@
 #include "router/workers/client_worker.h"
 #include "router/workers/host_worker.h"
 #include "router/workers/relay_worker.h"
+#include "router/workers/update_worker.h"
 
 //--------------------------------------------------------------------------------------------------
 ClientAdmin::ClientAdmin(Database& database, AccessLog& access_log, TcpChannel* channel, QObject* parent)
@@ -94,6 +96,12 @@ void ClientAdmin::onSessionMessage(quint8 channel_id, const QByteArray& buffer)
         doHostTelemetryRequest(message.host_telemetry_request());
     else if (message.has_access_log_list_request())
         doAccessLogListRequest(message.access_log_list_request());
+    else if (message.has_update_state_request())
+        doUpdateStateRequest(message.update_state_request());
+    else if (message.has_update_progress_request())
+        doUpdateProgressRequest(message.update_progress_request());
+    else if (message.has_update_request())
+        doUpdateRequest(message.update_request());
     else
         CLOG(ERROR) << "Unhandled message from manager";
 }
@@ -131,6 +139,22 @@ void ClientAdmin::doUserListRequest(const proto::router::UserListRequest& reques
 }
 
 //--------------------------------------------------------------------------------------------------
+void ClientAdmin::doUserRequest(const proto::router::UserRequest& request)
+{
+    const RequestResult handled = handleUserRequest(database(), requestCaller(), request);
+
+    proto::router::RouterToAdmin message;
+    proto::router::UserResult* result = message.mutable_user_result();
+    result->set_request_id(request.request_id());
+    result->set_command_name(request.command_name());
+    result->set_error_code(handled.error_code);
+
+    sendMessage(proto::router::CHANNEL_ID_ADMIN, serialize(message));
+
+    applyRequestResult(handled);
+}
+
+//--------------------------------------------------------------------------------------------------
 void ClientAdmin::doUserTokenListRequest(const proto::router::UserTokenListRequest& request)
 {
     proto::router::RouterToAdmin message;
@@ -149,22 +173,6 @@ void ClientAdmin::doUserTokenRequest(const proto::router::UserTokenRequest& requ
 
     proto::router::RouterToAdmin message;
     proto::router::UserTokenResult* result = message.mutable_user_token_result();
-    result->set_request_id(request.request_id());
-    result->set_command_name(request.command_name());
-    result->set_error_code(handled.error_code);
-
-    sendMessage(proto::router::CHANNEL_ID_ADMIN, serialize(message));
-
-    applyRequestResult(handled);
-}
-
-//--------------------------------------------------------------------------------------------------
-void ClientAdmin::doUserRequest(const proto::router::UserRequest& request)
-{
-    const RequestResult handled = handleUserRequest(database(), requestCaller(), request);
-
-    proto::router::RouterToAdmin message;
-    proto::router::UserResult* result = message.mutable_user_result();
     result->set_request_id(request.request_id());
     result->set_command_name(request.command_name());
     result->set_error_code(handled.error_code);
@@ -256,6 +264,18 @@ void ClientAdmin::doHostRequest(const proto::router::HostRequest& request)
 
             send_result(error_code);
         });
+    }
+    else if (command_name == proto::router::kCommandHostChannel)
+    {
+        const RequestResult handled = handleHostChannelRequest(database(), request);
+        if (handled.error_code == proto::router::kErrorOk)
+        {
+            CLOG(INFO) << "Update channel of host" << host_id << "set to"
+                       << request.host().update_channel() << "by" << userName();
+        }
+
+        send_result(handled.error_code);
+        applyRequestResult(handled);
     }
     else
     {
@@ -411,4 +431,102 @@ void ClientAdmin::doAccessLogListRequest(const proto::router::AccessLogListReque
     accessLog().entries(request.filter(), request.max_entry_id(), request.offset(), request.count(), list);
 
     sendMessage(proto::router::CHANNEL_ID_ADMIN, serialize(message));
+}
+
+//--------------------------------------------------------------------------------------------------
+void ClientAdmin::doUpdateStateRequest(const proto::router::UpdateStateRequest& request)
+{
+    UpdateWorker* update_worker = CoreApplication::findWorker<UpdateWorker>();
+    CHECK(update_worker);
+
+    const auto request_id = request.request_id();
+
+    update_worker->requestUpdateState(this, [this, request_id](proto::router::UpdateState&& state)
+    {
+        proto::router::RouterToAdmin message;
+        proto::router::UpdateState* update_state = message.mutable_update_state();
+        update_state->Swap(&state);
+        update_state->set_request_id(request_id);
+        sendMessage(proto::router::CHANNEL_ID_ADMIN, serialize(message));
+    });
+}
+
+//--------------------------------------------------------------------------------------------------
+void ClientAdmin::doUpdateProgressRequest(const proto::router::UpdateProgressRequest& request)
+{
+    UpdateWorker* update_worker = CoreApplication::findWorker<UpdateWorker>();
+    CHECK(update_worker);
+
+    const auto request_id = request.request_id();
+
+    update_worker->requestUpdateProgress(this, [this, request_id](proto::router::UpdateProgress&& progress)
+    {
+        proto::router::RouterToAdmin message;
+        proto::router::UpdateProgress* update_progress = message.mutable_update_progress();
+        update_progress->Swap(&progress);
+        update_progress->set_request_id(request_id);
+        sendMessage(proto::router::CHANNEL_ID_ADMIN, serialize(message));
+    });
+}
+
+//--------------------------------------------------------------------------------------------------
+void ClientAdmin::doUpdateRequest(const proto::router::UpdateRequest& request)
+{
+    UpdateWorker* update_worker = CoreApplication::findWorker<UpdateWorker>();
+    CHECK(update_worker);
+
+    const auto request_id = request.request_id();
+    const std::string command_name = request.command_name();
+
+    auto send_result = [this, request_id, command_name](std::string_view error_code)
+    {
+        proto::router::RouterToAdmin message;
+        proto::router::UpdateResult* update_result = message.mutable_update_result();
+        update_result->set_request_id(request_id);
+        update_result->set_command_name(command_name);
+        update_result->set_error_code(error_code);
+        sendMessage(proto::router::CHANNEL_ID_ADMIN, serialize(message));
+    };
+
+    if (command_name == proto::router::kCommandUpdateApprove)
+    {
+        const QString version = QString::fromStdString(request.version());
+        const QString channel = QString::fromStdString(request.channel());
+
+        update_worker->approveVersion(version, channel, this,
+            [this, version, channel, send_result](std::string_view error_code)
+        {
+            if (error_code == proto::router::kErrorOk)
+                CLOG(INFO) << "Version" << version << "approved for channel" << channel << "by" << userName();
+
+            send_result(error_code);
+        });
+    }
+    else if (command_name == proto::router::kCommandUpdateRevoke)
+    {
+        const QString version = QString::fromStdString(request.version());
+        const QString channel = QString::fromStdString(request.channel());
+
+        update_worker->revokeVersion(version, channel, this,
+            [this, version, channel, send_result](std::string_view error_code)
+        {
+            if (error_code == proto::router::kErrorOk)
+                CLOG(INFO) << "Version" << version << "revoked for channel" << channel << "by" << userName();
+
+            send_result(error_code);
+        });
+    }
+    else if (command_name == proto::router::kCommandUpdateCheck)
+    {
+        update_worker->checkUpdates(this, [this, send_result](std::string_view error_code)
+        {
+            CLOG(INFO) << "Update check requested by" << userName();
+            send_result(error_code);
+        });
+    }
+    else
+    {
+        CLOG(ERROR) << "Unknown update request command:" << command_name;
+        send_result(proto::router::kErrorInvalidRequest);
+    }
 }

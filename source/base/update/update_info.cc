@@ -24,6 +24,7 @@
 #include <QJsonParseError>
 
 #include "base/logging.h"
+#include "base/update/update_server.h"
 
 namespace {
 
@@ -115,13 +116,12 @@ std::optional<QVersionNumber> UpdateInfo::targetVersion(
         return version;
     }
 
-    LOG(INFO) << "No rule for version" << current.toString();
     return QVersionNumber();
 }
 
 //--------------------------------------------------------------------------------------------------
 // static
-std::optional<UpdateInfo> UpdateInfo::fromManifest(const QByteArray& buffer,
+std::optional<UpdateInfo> UpdateInfo::fromManifest(const QByteArray& buffer, const QString& server,
                                                    const QString& package, const QString& os,
                                                    const QString& arch, const QString& format)
 {
@@ -150,16 +150,16 @@ std::optional<UpdateInfo> UpdateInfo::fromManifest(const QByteArray& buffer,
         }
     }
 
+    const QVersionNumber version = QVersionNumber::fromString(root.value("version").toString());
+
     // The files of a release lie in one directory, so the manifest names it once and an entry
     // names nothing but the file.
-    QString path = root.value("path").toString();
-    while (path.endsWith('/'))
-        path.chop(1);
+    const QString path = UpdateServer::filesPath(server, root.value("path").toString(), version);
 
     QString file_name = file.value("file").toString();
 
     UpdateInfo update_info;
-    update_info.version_ = QVersionNumber::fromString(root.value("version").toString());
+    update_info.version_ = version;
     update_info.description_ = root.value("description").toString();
     update_info.sha256_ = file.value("sha256").toString().toLower();
     update_info.format_ = file.value("format").toString();

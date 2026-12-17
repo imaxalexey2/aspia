@@ -52,11 +52,13 @@ collect_sources(SOURCE_CLIENT_CORE_DESKTOP
     quick_connect_dialog.cc
     quick_connect_dialog.h
     quick_connect_dialog.ui
+    standalone_client.cc
+    standalone_client.h
     status_overlay.cc
     status_overlay.h
     settings_tab.cc
     settings_tab.h
     settings_tab.ui
-    update_server_dialog.cc
-    update_server_dialog.h
-    update_server_dialog.ui)
+    update_settings_dialog.cc
+    update_settings_dialog.h
+    update_settings_dialog.ui)

@@ -207,7 +207,7 @@ MainWindow::MainWindow(QWidget* parent)
 
         SystemSettings settings;
         AutoQPointer<UpdateDialog> dialog(new UpdateDialog(
-            settings.updateServer(), settings.updatePublicKey(), UserSettings().updateChannel(), "client",
+            settings.updateServer(), settings.updateChannel(), "client",
             proxy.settings(), QVersionNumber(), UpdateDialog::Action::ASK, this));
         dialog->exec();
     }, Qt::QueuedConnection);
@@ -245,7 +245,7 @@ MainWindow::MainWindow(QWidget* parent)
     // Create default tabs.
     addTab(new ManagementTab(this), tr("Management"), QIcon(":/img/cms.svg"));
 
-    connect(&RouterController::instance(), &RouterController::sig_profilesChanged,
+    connect(RouterController::instance(), &RouterController::sig_profilesChanged,
             this, &MainWindow::onDesktopConfigChanged);
 
     app_lock_ = new AppLock(this);

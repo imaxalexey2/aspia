@@ -31,15 +31,18 @@
 #include "client/storage/user_settings.h"
 #include "client/workers/router_worker.h"
 #include "client/workers/sync_worker.h"
-#include "client/workers/update_worker.h"
 
 #if !defined(Q_OS_ANDROID)
 #include "client/mcp/mcp_worker.h"
+#include "client/workers/update_worker.h"
 #endif // !defined(Q_OS_ANDROID)
 
 namespace {
 
 const char kActivateWindow[] = "activate_window";
+const char kDirectInstanceId[] = "direct";
+
+Application::Mode g_mode = Application::Mode::STATIONARY;
 
 } // namespace
 
@@ -93,24 +96,25 @@ Application::Application(int& argc, char* argv[])
         return;
     }
 
-    addWorker(std::make_unique<RouterWorker>());
-    addWorker(std::make_unique<SyncWorker>());
-
-#if !defined(ASPIA_GOOGLE_PLAY)
-    addWorker(std::make_unique<UpdateWorker>());
-#endif // !defined(ASPIA_GOOGLE_PLAY)
-
 #if defined(Q_OS_ANDROID)
     const QList<Database::Info> list = Database::list();
 
     QString id = settings.lastDatabase();
     auto is_last = [&id](const Database::Info& info) { return info.id == id; };
     if (std::none_of(list.cbegin(), list.cend(), is_last))
-        id = list.isEmpty() ? QUuid::createUuid().toString(QUuid::WithoutBraces) : list.first().id;
+        id = list.isEmpty() ? QString() : list.first().id;
+
+    if (id.isEmpty())
+    {
+        id = QUuid::createUuid().toString(QUuid::WithoutBraces);
+
+        if (!Database::create(id))
+            LOG(ERROR) << "Unable to create the database";
+    }
 
     LOG(INFO) << "Selected database:" << id;
     Database::select(id);
-    loadSettings();
+    loadSettings(Mode::STATIONARY);
 #endif // defined(Q_OS_ANDROID)
 }
 
@@ -125,6 +129,13 @@ Application::~Application()
 Application* Application::instance()
 {
     return static_cast<Application*>(QApplication::instance());
+}
+
+//--------------------------------------------------------------------------------------------------
+// static
+Application::Mode Application::mode()
+{
+    return g_mode;
 }
 
 #if defined(Q_OS_ANDROID)
@@ -151,13 +162,27 @@ void Application::restart()
 #endif // defined(Q_OS_ANDROID)
 
 //--------------------------------------------------------------------------------------------------
-void Application::loadSettings()
+void Application::loadSettings(Mode mode)
 {
-    Database& db = Database::instance();
+    g_mode = mode;
 
-    InstanceSettings::select(db.guid());
+    if (mode == Mode::STANDALONE_DIRECT)
+    {
+        InstanceSettings::select(kDirectInstanceId);
+        return;
+    }
+
+    InstanceSettings::select(Database::instance().guid());
+
+    addWorker(std::make_unique<RouterWorker>());
+    if (mode == Mode::STANDALONE_ROUTER)
+        return;
+
+    addWorker(std::make_unique<SyncWorker>());
 
 #if !defined(Q_OS_ANDROID)
+    addWorker(std::make_unique<UpdateWorker>());
+
     if (UserSettings().isMcpEnabled())
         addWorker(std::make_unique<McpWorker>());
 #endif // !defined(Q_OS_ANDROID)

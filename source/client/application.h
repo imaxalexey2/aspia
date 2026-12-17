@@ -26,17 +26,21 @@ class Application final : public GuiApplication
     Q_OBJECT
 
 public:
+    enum class Mode { STATIONARY, STANDALONE_ROUTER, STANDALONE_DIRECT };
+    Q_ENUM(Mode)
+
     Application(int& argc, char* argv[]);
     virtual ~Application() final;
 
     static Application* instance();
+    static Mode mode();
 
 #if defined(Q_OS_ANDROID)
     static void restart();
 #endif // defined(Q_OS_ANDROID)
 
     bool isMigrationFailed() const { return migration_failed_; }
-    void loadSettings();
+    void loadSettings(Mode mode);
 
 public slots:
     void activateWindow();

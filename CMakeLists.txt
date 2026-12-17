@@ -31,8 +31,8 @@ if (WIN32)
 endif()
 
 set(ASPIA_VERSION_MAJOR 3)
-set(ASPIA_VERSION_MINOR 7)
-set(ASPIA_VERSION_PATCH 1)
+set(ASPIA_VERSION_MINOR 9)
+set(ASPIA_VERSION_PATCH 3)
 
 # On CI installed dir could be outside of vcpkg root
 if ("$ENV{VCPKG_INSTALLED_DIR}" STREQUAL "")

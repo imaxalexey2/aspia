@@ -16,39 +16,39 @@
 // along with this program. If not, see <https://www.gnu.org/licenses/>.
 //
 
-#ifndef HOST_ANDROID_UPDATE_SETTINGS_WIDGET_H
-#define HOST_ANDROID_UPDATE_SETTINGS_WIDGET_H
+#ifndef ROUTER_STORAGE_UPDATE_STORAGE_H
+#define ROUTER_STORAGE_UPDATE_STORAGE_H
 
-#include "common/android/scroll_area.h"
+#include <QVersionNumber>
 
-class ComboBox;
-class LineEdit;
-class TextArea;
+#include "base/sql/sql_database.h"
 
-class UpdateSettingsWidget final : public ScrollArea
+// The state of the update system of the router.
+class UpdateStorage
 {
-    Q_OBJECT
-
 public:
-    explicit UpdateSettingsWidget(QWidget* parent = nullptr);
-    ~UpdateSettingsWidget() final;
+    UpdateStorage() = default;
+    ~UpdateStorage() = default;
 
-    void load();
-    void save();
+    struct Approval
+    {
+        QVersionNumber version;
+        QString channel;
+    };
 
-signals:
-    void sig_saved();
-    void sig_channelChanged();
-    void sig_checkRequested();
+    static QString filePath();
+
+    bool open(const QString& file_path);
+    void close();
+    bool isValid() const;
+
+    std::optional<QList<Approval>> approvals() const;
+    bool setApprovals(const QList<Approval>& approvals);
 
 private:
-    bool writeSettings();
+    mutable SqlDatabase db_;
 
-    ComboBox* channel_ = nullptr;
-    LineEdit* server_ = nullptr;
-    TextArea* public_key_ = nullptr;
-
-    Q_DISABLE_COPY_MOVE(UpdateSettingsWidget)
+    Q_DISABLE_COPY_MOVE(UpdateStorage)
 };
 
-#endif // HOST_ANDROID_UPDATE_SETTINGS_WIDGET_H
+#endif // ROUTER_STORAGE_UPDATE_STORAGE_H

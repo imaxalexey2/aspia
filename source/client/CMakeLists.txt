@@ -84,6 +84,7 @@ list(APPEND SOURCE_CLIENT_TESTS
     router/router_session_unittest.cc
     router/router_test_fixture.h
     page_model_unittest.cc
+    password_hash_test_stub.cc
     search_page_model_unittest.cc
     storage/auto_backup_unittest.cc
     storage/backup_unittest.cc
@@ -272,10 +273,6 @@ if (ANDROID)
         QT_ANDROID_VERSION_NAME "${ASPIA_VERSION_MAJOR}.${ASPIA_VERSION_MINOR}.${ASPIA_VERSION_PATCH}.${GIT_COMMIT_COUNT}"
         QT_ANDROID_MIN_SDK_VERSION 33
         QT_ANDROID_PACKAGE_SOURCE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/android/packaging")
-
-    if (NOT ASPIA_GOOGLE_PLAY)
-        qt_add_android_permission(aspia_client NAME android.permission.REQUEST_INSTALL_PACKAGES)
-    endif()
 endif()
 
 if (WIN32)

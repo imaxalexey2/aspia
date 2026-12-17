@@ -77,6 +77,8 @@ AndroidMainWindow::AndroidMainWindow(QWidget* parent)
 
     permissions_ = new PermissionsWidget(this);
     content_->addWidget(permissions_);
+    connect(permissions_, &PermissionsWidget::sig_titleChanged,
+            this, &AndroidMainWindow::onPermissionsTitleChanged);
 
     connect(app_bar_, &AppBar::sig_backClicked, this, &AndroidMainWindow::onBackClicked);
 
@@ -113,8 +115,6 @@ AndroidMainWindow::AndroidMainWindow(QWidget* parent)
             server_, &ServerWorker::onShareStarted, Qt::QueuedConnection);
     connect(settings, &SettingsWidget::sig_routerSettingsChanged,
             server_, &ServerWorker::onRouterSettingsChanged, Qt::QueuedConnection);
-    connect(settings, &SettingsWidget::sig_updateSettingsChanged,
-            server_, &ServerWorker::onUpdateSettingsChanged, Qt::QueuedConnection);
     connect(settings, &SettingsWidget::sig_usersChanged,
             server_, &ServerWorker::onUsersChanged, Qt::QueuedConnection);
     connect(settings, &SettingsWidget::sig_passwordProtectionChanged,
@@ -272,8 +272,21 @@ void AndroidMainWindow::onSettingsActionsChanged()
 }
 
 //--------------------------------------------------------------------------------------------------
+void AndroidMainWindow::onPermissionsTitleChanged(const QString& title, bool back_visible)
+{
+    app_bar_->setTitle(title.isEmpty() ? tr("Permissions") : title);
+    app_bar_->setBackVisible(back_visible);
+}
+
+//--------------------------------------------------------------------------------------------------
 void AndroidMainWindow::onBackClicked()
 {
+    if (content_->currentWidget() == permissions_)
+    {
+        permissions_->goBack();
+        return;
+    }
+
     if (navigation_->currentIndex() != SECTION_SETTINGS)
         return;
 
@@ -353,8 +366,7 @@ void AndroidMainWindow::updatePermissions()
     {
         content_->setCurrentWidget(permissions_);
         navigation_->hide();
-        app_bar_->setBackVisible(false);
-        app_bar_->setTitle(tr("Permissions"));
+        permissions_->goBack();
         app_bar_->setActions({});
     }
     else if (granted && shown)

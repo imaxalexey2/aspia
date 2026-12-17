@@ -22,13 +22,15 @@
 #include <QDir>
 #include <QFileInfo>
 
+#include "base/build_config.h"
 #include "base/logging.h"
 #include "base/files/base_paths.h"
 
 namespace {
 
+const QString kCheckUpdatesParam = "update/check_updates";
 const QString kUpdateServerParam = "update/address";
-const QString kUpdatePublicKeyParam = "update/public_key";
+const QString kUpdateChannelParam = "update/channel";
 
 //--------------------------------------------------------------------------------------------------
 QString filePath()
@@ -75,6 +77,18 @@ bool SystemSettings::sync()
 }
 
 //--------------------------------------------------------------------------------------------------
+bool SystemSettings::isCheckUpdatesEnabled() const
+{
+    return settings_.value(kCheckUpdatesParam, true).toBool();
+}
+
+//--------------------------------------------------------------------------------------------------
+void SystemSettings::setCheckUpdatesEnabled(bool enable)
+{
+    settings_.setValue(kCheckUpdatesParam, enable);
+}
+
+//--------------------------------------------------------------------------------------------------
 QString SystemSettings::updateServer() const
 {
     return settings_.value(kUpdateServerParam).toString();
@@ -87,13 +101,16 @@ void SystemSettings::setUpdateServer(const QString& server)
 }
 
 //--------------------------------------------------------------------------------------------------
-QByteArray SystemSettings::updatePublicKey() const
+QString SystemSettings::updateChannel() const
 {
-    return QByteArray::fromHex(settings_.value(kUpdatePublicKeyParam).toString().toLatin1());
+    QString channel = settings_.value(kUpdateChannelParam).toString();
+    if (channel.isEmpty())
+        channel = kStableUpdateChannel;
+    return channel;
 }
 
 //--------------------------------------------------------------------------------------------------
-void SystemSettings::setUpdatePublicKey(const QByteArray& public_key)
+void SystemSettings::setUpdateChannel(const QString& channel)
 {
-    settings_.setValue(kUpdatePublicKeyParam, QString::fromLatin1(public_key.toHex()));
+    settings_.setValue(kUpdateChannelParam, channel);
 }

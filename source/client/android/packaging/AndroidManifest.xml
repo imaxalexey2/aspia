@@ -5,10 +5,9 @@
     android:versionName="-- %%INSERT_VERSION_NAME%% --">
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"  />
     <uses-permission android:name="android.permission.INTERNET"  />
-    <!-- %%INSERT_PERMISSIONS -->
-    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"  />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE"  />
-    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"  />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"  />
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"  />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"  />
     <uses-permission android:name="android.permission.USE_BIOMETRIC"  />
     <supports-screens
@@ -21,7 +20,6 @@
         android:hardwareAccelerated="true"
         android:label="@string/app_name"
         android:icon="@mipmap/ic_launcher"
-        android:requestLegacyExternalStorage="true"
         android:enableOnBackInvokedCallback="false"
         android:allowBackup="false"
         android:fullBackupOnly="false">
@@ -49,7 +47,7 @@
 
         <service
             android:name="org.aspia.client.SessionKeeperService"
-            android:foregroundServiceType="dataSync"
+            android:foregroundServiceType="connectedDevice"
             android:exported="false" />
 
         <provider

@@ -16,35 +16,21 @@
 // along with this program. If not, see <https://www.gnu.org/licenses/>.
 //
 
-#ifndef CLIENT_DESKTOP_UPDATE_SERVER_DIALOG_H
-#define CLIENT_DESKTOP_UPDATE_SERVER_DIALOG_H
+#ifndef BASE_UPDATE_UPDATE_PLATFORM_H
+#define BASE_UPDATE_UPDATE_PLATFORM_H
 
-#include <QDialog>
+#include <QString>
 
-#include <memory>
-
-namespace Ui {
-class UpdateServerDialog;
-} // namespace Ui
-
-class QAbstractButton;
-
-// Edits the update server of SystemSettings. Saving takes the privileges of an administrator.
-class UpdateServerDialog final : public QDialog
+// This system in the terms of the update manifest.
+class UpdatePlatform
 {
-    Q_OBJECT
-
 public:
-    explicit UpdateServerDialog(QWidget* parent = nullptr);
-    ~UpdateServerDialog() final;
-
-private slots:
-    void onButtonBoxClicked(QAbstractButton* button);
+    static QString os();
+    static QString arch();
+    static QString format();
 
 private:
-    std::unique_ptr<Ui::UpdateServerDialog> ui;
-
-    Q_DISABLE_COPY_MOVE(UpdateServerDialog)
+    Q_DISABLE_COPY_MOVE(UpdatePlatform)
 };
 
-#endif // CLIENT_DESKTOP_UPDATE_SERVER_DIALOG_H
+#endif // BASE_UPDATE_UPDATE_PLATFORM_H

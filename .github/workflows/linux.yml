@@ -31,6 +31,8 @@ jobs:
     strategy:
       fail-fast: true
       matrix:
+        # Only the hosted Ubuntu runner is used: the ARM and AlmaLinux jobs of upstream need
+        # self-hosted runners that are not available here.
         os: [ubuntu-22.04]
         build_type: [release]
         include:

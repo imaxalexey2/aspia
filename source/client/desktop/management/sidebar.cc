@@ -137,18 +137,18 @@ Sidebar::Sidebar(QWidget* parent)
     pending_timer_->setSingleShot(true);
     pending_timer_->setInterval(kPendingItemTimeout);
 
-    RouterController& controller = RouterController::instance();
-    connect(&controller, &RouterController::sig_statusChanged, this, &Sidebar::onRouterStatusChanged);
-    connect(&controller, &RouterController::sig_workspacesChanged, this, &Sidebar::onRefreshWorkspaces);
-    connect(&controller, &RouterController::sig_groupsChanged, this, &Sidebar::onRefreshHostGroups);
-    connect(&controller, &RouterController::sig_localGroupsChanged, this, &Sidebar::onLocalGroupsChanged);
+    RouterController* controller = RouterController::instance();
+    connect(controller, &RouterController::sig_statusChanged, this, &Sidebar::onRouterStatusChanged);
+    connect(controller, &RouterController::sig_workspacesChanged, this, &Sidebar::onRefreshWorkspaces);
+    connect(controller, &RouterController::sig_groupsChanged, this, &Sidebar::onRefreshHostGroups);
+    connect(controller, &RouterController::sig_localGroupsChanged, this, &Sidebar::onLocalGroupsChanged);
 
     const Database::ReadResult router_result = loadRouter();
 
     LocalGroupConfig local_root_data;
     local_root_data.setId(0);
     local_root_data.setParentId(0);
-    local_root_data.setName(tr("Local"));
+    local_root_data.setName(tr("Personal"));
 
     // Create local root after the router so it appears at the bottom.
     local_root_ = new SidebarLocalGroup(local_root_data, tree_widget_);
@@ -277,7 +277,7 @@ Database::ReadResult Sidebar::loadRouter()
         router->setExpanded(true);
     }
 
-    RouterController::instance().reload();
+    RouterController::instance()->reload();
     return result;
 }
 
@@ -314,7 +314,7 @@ void Sidebar::reloadRouter()
         tree_widget_->insertTopLevelItem(tree_widget_->indexOfTopLevelItem(local_root_), router);
     }
 
-    RouterController::instance().reload();
+    RouterController::instance()->reload();
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -603,7 +603,7 @@ void Sidebar::changeRouterPassword()
     // sessions, this one included, so a reply arrives only when it refuses. The client reconnects
     // with the new password, and the user is asked for a code again on the fresh session (handled
     // by the existing two-factor plumbing).
-    RouterController::instance().addEvent(RouterEvent::Severity::INFO,
+    RouterController::instance()->addEvent(RouterEvent::Severity::INFO,
         tr("Changing the password. Waiting for the session to sign in again..."));
 
     session->changePassword(dialog->password(), { this,
@@ -925,6 +925,7 @@ void Sidebar::onCurrentItemChanged(QTreeWidgetItem* current, QTreeWidgetItem* pr
         case SidebarItem::ROUTER_RELAYS:
         case SidebarItem::ROUTER_QS_HOSTS:
         case SidebarItem::ROUTER_ACCESS_LOG:
+        case SidebarItem::ROUTER_UPDATES:
             // Nothing
             break;
 
@@ -1156,6 +1157,9 @@ void Sidebar::buildRouterSections()
     RouterSession* session = RouterController::session();
     if (session && session->config().sessionType() == proto::router::SESSION_TYPE_ADMIN)
     {
+        if (session->version() >= kVersion_3_8_0)
+            move_to_top(new SidebarRouterUpdates(router));
+
         if (session->version() >= kVersion_3_2_0)
             move_to_top(new SidebarRouterAccessLog(router));
 
@@ -1184,7 +1188,7 @@ void Sidebar::removeRouterSections()
         if (type == SidebarItem::ROUTER_HOSTS || type == SidebarItem::ROUTER_USERS ||
             type == SidebarItem::ROUTER_CLIENTS || type == SidebarItem::ROUTER_RELAYS ||
             type == SidebarItem::ROUTER_TEMP_HOSTS || type == SidebarItem::ROUTER_QS_HOSTS ||
-            type == SidebarItem::ROUTER_ACCESS_LOG)
+            type == SidebarItem::ROUTER_ACCESS_LOG || type == SidebarItem::ROUTER_UPDATES)
         {
             delete router->takeChild(i);
         }
@@ -1228,7 +1232,7 @@ void Sidebar::startDrag()
     {
         SidebarLocalGroup* group_item = static_cast<SidebarLocalGroup*>(item);
 
-        // Don't allow dragging the root "Local" group.
+        // Don't allow dragging the root "Personal" group.
         if (group_item->groupId() == 0)
             return;
 
